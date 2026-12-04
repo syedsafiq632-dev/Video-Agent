@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(../../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:700;src:url(../../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:400;src:url(../../node_modules/@fontsource/cinzel/files/cinzel-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:400;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+:root{--gold:#F3D9A0;--gold2:#E8B95A;--glow:0 0 18px rgba(243,217,160,.75),0 0 42px rgba(232,185,90,.45)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#06281d}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;
+  background:radial-gradient(ellipse 90% 60% at 50% 42%,#1d5c43 0%,#0f3f2e 45%,#062419 100%);
+  font-family:Poppins,sans-serif;color:var(--gold)}
+#pattern{position:absolute;inset:-200px;opacity:.13}
+#mandala{position:absolute;left:50%;top:44%;width:1500px;height:1500px;margin:-750px 0 0 -750px;opacity:.16}
+#vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 50%,rgba(0,0,0,.55) 100%);pointer-events:none}
+.p{position:absolute;border-radius:50%;background:#f6e7bd;box-shadow:0 0 12px 4px rgba(246,231,189,.6)}
+.scene{position:absolute;inset:0;opacity:0}
+.center{position:absolute;left:0;right:0;text-align:center}
+.h-anton{font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:2px;line-height:1.02}
+.cinzel{font-family:Cinzel,serif}
+.glowtxt{color:var(--gold);text-shadow:var(--glow)}
+.white{color:#fffaf0;text-shadow:0 0 20px rgba(255,240,200,.35)}
+.ring{position:absolute;border-radius:50%;border:5px solid var(--gold);box-shadow:var(--glow),inset 0 0 30px rgba(243,217,160,.35);background:rgba(10,50,36,.85)}
+.ring svg{position:absolute;inset:0;margin:auto}
+svg .ln{fill:none;stroke:var(--gold);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.pill{display:inline-block;padding:14px 38px;border:3px solid var(--gold);border-radius:60px;box-shadow:var(--glow);background:rgba(8,40,29,.8)}
+.feat{position:absolute;left:90px;right:70px;height:230px;display:flex;align-items:center;gap:44px;opacity:0}
+.feat .ring{position:relative;width:200px;height:200px;flex:none}
+.feat h3{font-family:Anton,sans-serif;font-size:84px;letter-spacing:2px;color:var(--gold);text-shadow:var(--glow);line-height:1}
+.feat p{font-size:40px;color:#fffaf0;margin-top:10px;line-height:1.25}
+.page{position:absolute;width:420px;border-radius:14px;border:4px solid var(--gold);box-shadow:var(--glow),0 30px 60px rgba(0,0,0,.5);left:330px;top:520px}
+#rays{position:absolute;left:50%;top:50%;width:1800px;height:1800px;margin:-900px 0 0 -900px;
+  background:repeating-conic-gradient(from 0deg,rgba(243,217,160,.16) 0deg 4deg,transparent 4deg 15deg);
+  -webkit-mask:radial-gradient(circle,#000 0%,transparent 60%);mask:radial-gradient(circle,#000 0%,transparent 60%)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- geometric pattern background -->
+  <svg id="pattern" width="1480" height="2320">
+    <defs>
+      <pattern id="star" width="160" height="160" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="#F3D9A0" stroke-width="1.6">
+          <rect x="40" y="40" width="80" height="80"/>
+          <rect x="40" y="40" width="80" height="80" transform="rotate(45 80 80)"/>
+          <circle cx="80" cy="80" r="24"/>
+          <path d="M0 0L40 40M160 0L120 40M0 160L40 120M160 160L120 120"/>
+        </g>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#star)"/>
+  </svg>
+  <svg id="mandala" viewBox="-100 -100 200 200">
+    <g fill="none" stroke="#F3D9A0" stroke-width=".35">
+      <circle r="96"/><circle r="70"/><circle r="44"/>
+      <g id="petals"></g>
+    </g>
+  </svg>
+  <div id="particles"></div>
+
+  <!-- S1 hook -->
+  <div class="scene" id="s1">
+    <div class="ring" id="s1ring" style="left:390px;top:470px;width:300px;height:300px">
+      <svg width="190" height="190" viewBox="0 0 100 100"><path class="ln" style="stroke-width:3.2" d="M58 18a32 32 0 1 0 24 52 26 26 0 1 1-24-52z"/><path class="ln" style="stroke-width:3" d="M74 30l2.5 6 6 .5-4.6 4 1.5 6-5.4-3.3-5.4 3.3 1.5-6-4.6-4 6-.5z"/></svg>
+    </div>
+    <div class="center h-anton white" id="s1a" style="top:880px;font-size:112px">Solat setiap hari…</div>
+    <div class="center h-anton glowtxt" id="s1b" style="top:1030px;font-size:150px">tapi hati<br>ke mana?</div>
+  </div>
+
+  <!-- S2 problem -->
+  <div class="scene" id="s2">
+    <div class="ring" id="s2ring" style="left:390px;top:420px;width:300px;height:300px">
+      <svg width="180" height="180" viewBox="0 0 100 100"><path class="ln" style="stroke-width:3.4" d="M50 82S16 62 16 38a17 17 0 0 1 34-6 17 17 0 0 1 34 6c0 24-34 44-34 44z"/><path class="ln" style="stroke-width:3;stroke:#9fd8f0" d="M40 44h20M44 54h12"/></svg>
+    </div>
+    <div class="center white" id="s2a" style="top:820px;font-size:64px;font-weight:600">Ramai nak solat yang</div>
+    <div class="center h-anton glowtxt" id="s2b" style="top:910px;font-size:230px">KHUSYUK</div>
+    <div class="center white" id="s2c" style="top:1200px;font-size:58px;line-height:1.35">tapi tak tahu<br>nak mula dari mana.</div>
+  </div>
+
+  <!-- S3 book reveal -->
+  <div class="scene" id="s3">
+    <div id="rays"></div>
+    <div class="center cinzel glowtxt" id="s3t" style="top:170px;font-size:50px;letter-spacing:10px">BUKU</div>
+    <div class="center cinzel white" id="s3a" style="top:240px;font-size:76px;font-weight:700;line-height:1.1">Membina Khusyuk<br>Yang Sempurna</div>
+    <img id="cover" src="assets/cover_t.png" style="position:absolute;left:265px;top:500px;width:550px;filter:drop-shadow(0 0 40px rgba(243,217,160,.55)) drop-shadow(0 40px 50px rgba(0,0,0,.6))">
+    <div class="center" id="s3b" style="top:1400px"><span class="pill white" style="font-size:46px">Rahsia di sebalik hati yang kosong</span></div>
+  </div>
+
+  <!-- S4 features -->
+  <div class="scene" id="s4">
+    <div class="center h-anton glowtxt" id="s4t" style="top:230px;font-size:96px">Yang best buku ni</div>
+    <div class="feat" id="f1" style="top:520px">
+      <div class="ring"><svg width="120" height="120" viewBox="0 0 100 100"><path class="ln" d="M14 62l36 14 36-14M14 48l36 14 36-14M14 34l36-14 36 14-36 14z"/></svg></div>
+      <div><h3>TAK TEBAL</h3><p>Senang dibawa, senang baca.</p></div>
+    </div>
+    <div class="feat" id="f2" style="top:820px">
+      <div class="ring"><svg width="120" height="120" viewBox="0 0 100 100"><path class="ln" d="M52 14h30v30L46 80 18 52z"/><circle class="ln" cx="70" cy="27" r="5"/></svg></div>
+      <div><h3>MURAH</h3><p>Harga mampu milik,<br>semua boleh ada.</p></div>
+    </div>
+    <div class="feat" id="f3" style="top:1120px">
+      <div class="ring"><svg width="120" height="120" viewBox="0 0 100 100"><path class="ln" d="M8 40l42-18 42 18-42 18zM26 48v20c0 6 48 6 48 0V48M86 43v22"/></svg></div>
+      <div><h3 style="font-size:66px">ILMU SANGAT MAHAL</h3><p>Ilmu praktikal yang<br>ubah cara solat kita.</p></div>
+    </div>
+  </div>
+
+  <!-- S5 pages -->
+  <div class="scene" id="s5">
+    <div class="center h-anton glowtxt" id="s5t" style="top:200px;font-size:104px">Isi dalam buku</div>
+    <img class="page" id="pg1" src="assets/page1.png">
+    <img class="page" id="pg3" src="assets/page3.png">
+    <img class="page" id="pg2" src="assets/page2.png">
+    <div class="center" id="s5a" style="top:1300px;font-size:50px;line-height:1.7">
+      <div class="white s5l">✦ Topik lengkap &amp; teratur</div>
+      <div class="white s5l">✦ Penjelasan mudah &amp; praktikal</div>
+      <div class="white s5l">✦ Solusi + doa untuk setiap masalah</div>
+    </div>
+  </div>
+
+  <!-- S6 kid -->
+  <div class="scene" id="s6">
+    <div class="ring" id="kidring" style="left:240px;top:330px;width:600px;height:600px;overflow:hidden;background:#fff">
+      <img src="assets/kid.png" style="position:absolute;left:-40px;top:-10px;width:680px">
+    </div>
+    <div class="center white" id="s6a" style="top:1010px;font-size:66px;font-weight:600">Anak umur</div>
+    <div class="center h-anton glowtxt" id="s6b" style="top:1090px;font-size:260px">7 TAHUN</div>
+    <div class="center white" id="s6c" style="top:1400px;font-size:66px;font-weight:600">pun boleh faham!</div>
+  </div>
+
+  <!-- S7 CTA -->
+  <div class="scene" id="s7">
+    <img id="cover2" src="assets/cover_t.png" style="position:absolute;left:340px;top:200px;width:400px;filter:drop-shadow(0 0 40px rgba(243,217,160,.55))">
+    <div class="center white" id="s7a" style="top:880px;font-size:64px;font-weight:600">Harga bermula</div>
+    <div class="center h-anton glowtxt" id="s7b" style="top:960px;font-size:250px">RM20.90</div>
+    <div class="center" id="s7c" style="top:1320px">
+      <span class="pill" style="font-family:Anton;font-size:72px;letter-spacing:2px;background:linear-gradient(180deg,#F6DFA6,#D9A441);color:#0b3a2a;border-color:#fff3cf">
+        <svg width="70" height="62" viewBox="0 0 100 90" style="vertical-align:-8px;margin-right:14px"><path d="M4 8h16l12 50h50l10-36H28" fill="none" stroke="#0b3a2a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="76" r="7" fill="#0b3a2a"/><circle cx="76" cy="76" r="7" fill="#0b3a2a"/></svg>DAPATKAN SEKARANG</span>
+    </div>
+    <div class="center white" id="s7d" style="top:1500px;font-size:46px">Tekan beg kuning / link di bio</div>
+  </div>
+
+  <div id="vignette"></div>
+</div>
+
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+// mandala petals
+const pet=document.getElementById('petals');
+for(let i=0;i<16;i++){const e=document.createElementNS('http://www.w3.org/2000/svg','ellipse');
+  e.setAttribute('rx',14);e.setAttribute('ry',40);e.setAttribute('cy',-56);e.setAttribute('transform',`rotate(${i*22.5})`);pet.appendChild(e);}
+// deterministic particles
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=[];const pc=document.getElementById('particles');
+for(let i=0;i<46;i++){const d=document.createElement('div');d.className='p';const s=3+rnd()*7;
+  d.style.width=d.style.height=s+'px';pc.appendChild(d);
+  P.push({d,x:rnd()*1080,y:rnd()*1920,v:12+rnd()*30,ph:rnd()*6.28,a:.25+rnd()*.6});}
+function drawBg(t){
+  P.forEach(p=>{const y=((p.y-p.v*t)%1920+1920)%1920;const x=p.x+Math.sin(t*.6+p.ph)*25;
+    p.d.style.transform=`translate(${x}px,${y}px)`;p.d.style.opacity=p.a*(.6+.4*Math.sin(t*2+p.ph));});
+  document.getElementById('mandala').style.transform=`rotate(${t*3}deg)`;
+  document.getElementById('pattern').style.transform=`translateY(${-t*6}px)`;
+}
+
+const D=32.5;
+const tl=gsap.timeline({paused:true,onUpdate:()=>drawBg(tl.time())});
+const show=(id,at,dur)=>{tl.to(id,{opacity:1,duration:.35},at);tl.to(id,{opacity:0,duration:.35},at+dur-.35);};
+const pop={scale:.4,opacity:0,duration:.55,ease:'back.out(2)'};
+const up={y:60,opacity:0,duration:.5,ease:'power3.out'};
+
+// S1 0-4
+show('#s1',0,4);
+tl.from('#s1ring',pop,.1).from('#s1a',up,.5).from('#s1b',{...pop,duration:.6},1.4);
+tl.to('#s1ring',{rotation:10,yoyo:true,repeat:3,duration:.6,ease:'sine.inOut'},.6);
+// S2 4-8.5
+show('#s2',4,4.5);
+tl.from('#s2ring',pop,4.1).from('#s2a',up,4.4).from('#s2b',{scale:1.6,opacity:0,duration:.5,ease:'power4.out'},4.9).from('#s2c',up,5.8);
+tl.to('#s2ring',{scale:1.06,yoyo:true,repeat:5,duration:.35,ease:'sine.inOut'},5);
+// S3 8.5-13.5
+show('#s3',8.5,5);
+tl.from('#rays',{opacity:0,scale:.5,duration:1},8.6).to('#rays',{rotation:40,duration:5,ease:'none'},8.5);
+tl.from('#cover',{y:500,rotation:-8,opacity:0,duration:.9,ease:'back.out(1.4)'},8.7);
+tl.from('#s3t',up,9.3).from('#s3a',up,9.5).from('#s3b',pop,10.6);
+tl.to('#cover',{y:-18,duration:1.4,yoyo:true,repeat:1,ease:'sine.inOut'},10.2);
+// S4 13.5-19.5
+show('#s4',13.5,6);
+tl.from('#s4t',up,13.6);
+['#f1','#f2','#f3'].forEach((f,i)=>{const t0=14.2+i*1.5;
+  tl.to(f,{opacity:1,duration:.01},t0).from(f+' .ring',pop,t0).from(f+' h3',{x:80,opacity:0,duration:.45,ease:'power3.out'},t0+.15).from(f+' p',{x:80,opacity:0,duration:.45},t0+.3);});
+// S5 19.5-24
+show('#s5',19.5,4.5);
+tl.from('#s5t',up,19.6);
+tl.from('#pg2',{y:900,opacity:0,duration:.6,ease:'power3.out'},19.7)
+  .from('#pg1',{y:900,opacity:0,duration:.6,ease:'power3.out'},19.8).to('#pg1',{x:-250,rotation:-12,duration:.6,ease:'power2.out'},20.4)
+  .from('#pg3',{y:900,opacity:0,duration:.6,ease:'power3.out'},19.9).to('#pg3',{x:250,rotation:12,duration:.6,ease:'power2.out'},20.4);
+tl.from('.s5l',{x:-60,opacity:0,stagger:.45,duration:.4},20.9);
+// S6 24-27
+show('#s6',24,3);
+tl.from('#kidring',pop,24.1).from('#s6a',up,24.5).from('#s6b',{scale:1.7,opacity:0,duration:.45,ease:'power4.out'},24.9).from('#s6c',up,25.5);
+// S7 27-30
+tl.to('#s7',{opacity:1,duration:.35},27);
+tl.from('#cover2',{y:-300,opacity:0,duration:.6,ease:'back.out(1.5)'},27.05).from('#s7a',up,27.3)
+  .from('#s7b',{scale:.3,opacity:0,duration:.5,ease:'back.out(2.5)'},27.5).from('#s7c',pop,28.1).from('#s7d',up,28.4);
+tl.to('#s7b',{scale:1.07,yoyo:true,repeat:3,duration:.3,ease:'sine.inOut'},28.2);
+tl.set({},{},D);
+
+window.__seek=t=>{tl.seek(t,false);drawBg(t);};
+window.__dur=D;
+window.__seek(0);
+if(!navigator.webdriver){tl.play();}
+</script>
+</body>
+</html>
