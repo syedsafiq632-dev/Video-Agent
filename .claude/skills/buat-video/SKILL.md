@@ -10,7 +10,7 @@ Pengguna bercakap Bahasa Melayu santai. Balas dalam BM, ringkas.
 ## 1. Kumpul brief (tanya sekali sahaja, berkumpulan, kalau ada yang tiada)
 - Produk / topik + harga
 - Gambar produk / logo (attach dalam chat; fail muncul sebagai path imej tempatan)
-- Gaya: `islamik-hijau-emas` (ada templat) atau gaya baru (cth. kuning-merah poster, mewah hitam-emas, ceria pastel)
+- Gaya: `islamik-hijau-emas` atau `kuning-merah` (ada templat; contoh: `projects/khusyuk-sg`) atau gaya baru (cth. kuning-merah poster, mewah hitam-emas, ceria pastel)
 - Platform: default 9:16, 30–35 saat
 - Suara: default Brian (lelaki tenang). Hanya guna fakta/dakwaan yang pengguna beri — jangan reka harga, testimoni atau stok.
 

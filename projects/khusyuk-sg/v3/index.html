@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><link rel="stylesheet" href="../engine.css">
+<style>.pg{position:absolute;width:400px;border-radius:16px;border:6px solid #fff;box-shadow:0 26px 50px rgba(0,0,0,.3);left:340px;top:330px}</style></head>
+<body><div id="stage">
+<!-- V3: Skeptik (tebal-mahal-info biasa) -> lain dari yang lain -> S$30 -->
+<div class="scene" id="s1">
+  <div class="photo" id="s1p" style="left:170px;top:160px;width:740px;height:730px;border-radius:50%"><img src="../assets/shock.jpg" style="object-position:40% 10%"></div>
+  <div class="c A blk sh" id="s1a" style="top:980px;font-size:118px">Aku ingat buku ni</div>
+  <div class="c A red sh" id="s1b" style="top:1120px;font-size:130px">sama je macam<br>yang lain…</div>
+</div>
+<div class="scene" id="s2">
+  <div class="c A red it sh" id="w1" style="top:330px;font-size:280px">Tebal</div>
+  <div class="c A red it sh" id="w2" style="top:680px;font-size:280px">Mahal</div>
+  <div class="c A blk it sh" id="w3" style="top:1030px;font-size:220px">Info biasa</div>
+</div>
+<div class="scene" id="s3">
+  <div class="c A blk" id="s3a" style="top:150px;font-size:120px">Tapi bila baca…</div>
+  <img class="book" id="s3c" src="../assets/cover_t.png" style="left:230px;top:330px;width:620px">
+  <div class="c" id="s3d" style="top:1400px"><span class="badge" style="font-size:96px">Memang lain<br>dari yang lain!</span></div>
+</div>
+<div class="scene" id="s4">
+  <div class="c A blk" id="s4t" style="top:200px;font-size:100px">Yang best buku ni</div>
+  <div class="row" id="r1" style="top:470px"><div class="ic"><svg viewBox="0 0 100 100"><path class="ln" d="M14 62l36 14 36-14M14 48l36 14 36-14M14 34l36-14 36 14-36 14z"/></svg></div>
+    <div><h3>Tak tebal</h3><p>Senang dibawa,<br>senang baca.</p></div></div>
+  <div class="row" id="r2" style="top:830px"><div class="ic y"><svg viewBox="0 0 100 100"><path class="ln" style="stroke:#141414" d="M52 14h30v30L46 80 18 52z"/><circle class="ln" style="stroke:#141414" cx="70" cy="27" r="5"/></svg></div>
+    <div><h3>Murah</h3><p>Harga mampu milik,<br>semua boleh ada.</p></div></div>
+  <div class="row" id="r3" style="top:1190px"><div class="ic"><svg viewBox="0 0 100 100"><path class="ln" d="M8 40l42-18 42 18-42 18zM26 48v20c0 6 48 6 48 0V48M86 43v22"/></svg></div>
+    <div><h3 style="font-size:76px">Ilmu sangat mahal</h3><p>Ilmu praktikal yang<br>ubah cara solat kita.</p></div></div>
+</div>
+<div class="scene" id="s5">
+  <div class="c A red sh" id="s5t" style="top:140px;font-size:110px">Isi dalam buku</div>
+  <img class="pg" id="pg1" src="../assets/page1.png"><img class="pg" id="pg3" src="../assets/page3.png"><img class="pg" id="pg2" src="../assets/page2.png">
+  <div class="c" id="s5a" style="top:1180px;font-size:58px;font-weight:700;line-height:1.75">
+    <div class="s5l">✅ Topik lengkap &amp; teratur</div>
+    <div class="s5l">✅ Mudah difahami &amp; praktikal</div>
+    <div class="s5l">✅ Solusi + doa setiap masalah</div></div>
+</div>
+<div class="scene" id="s6">
+  <div class="photo" id="s6p" style="left:200px;top:180px;width:680px;height:760px;border-radius:50%"><img src="../assets/kid.png" style="object-position:75% 20%"></div>
+  <div class="c A blk" id="s6a" style="top:1010px;font-size:90px">Anak umur</div>
+  <div class="c A red it sh" id="s6b" style="top:1110px;font-size:260px">7 tahun</div>
+  <div class="c A blk" id="s6c" style="top:1420px;font-size:90px">pun boleh faham!</div>
+</div>
+<div class="scene" id="s7">
+  <img class="book" id="s7b" src="../assets/cover_t.png" style="left:330px;top:110px;width:420px;transform:rotate(-4deg)">
+  <div class="c" id="s7o" style="top:820px"><span class="old strike" style="font-size:80px">Harga asal S$39<i></i></span></div>
+  <div class="c A blk" id="s7s" style="top:940px;font-size:80px">Sekarang</div>
+  <div class="c price" id="s7p" style="top:1020px;font-size:290px"><small>S$</small>30 <small>je!</small></div>
+  <div class="c" id="s7c" style="top:1420px"><span class="cta">Tempah sekarang ▼</span></div>
+</div>
+</div>
+<script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+<script src="../engine.js"></script>
+<script>
+const D=29;
+show('#s1',0,3.15);
+tl.from('#s1p',POP,0).from('#s1a',UP,.3).from('#s1b',UP,1.2);
+show('#s2',3.15,2.3);
+tl.from('#w1',SLAM,3.3).from('#w2',SLAM,3.9).from('#w3',SLAM,4.5);
+tl.to('#stage',{x:12,yoyo:true,repeat:5,duration:.05},3.6).to('#stage',{x:0,duration:.01},3.9);
+show('#s3',5.45,3.5);
+tl.from('#s3a',UP,5.5).from('#s3c',{scale:.2,rotation:-20,opacity:0,duration:.7,ease:'back.out(1.6)'},6.1).from('#s3d',POP,7.2);
+tl.to('#s3c',{y:-20,duration:.8,yoyo:true,repeat:1,ease:'sine.inOut'},6.9);
+show('#s4',8.95,5.15);
+tl.from('#s4t',UP,9);
+[['#r1',9.1],['#r2',10.8],['#r3',12.3]].forEach(([r,t])=>{tl.to(r,{opacity:1,duration:.01},t).from(r+' .ic',POP,t).from(r+' h3',RIGHT,t+.1).from(r+' p',RIGHT,t+.2);});
+show('#s5',14.1,5.5);
+tl.from('#s5t',UP,14.15).from('#pg2',{y:1100,duration:.6,ease:'power3.out'},14.3)
+  .from('#pg1',{y:1100,duration:.6,ease:'power3.out'},14.4).to('#pg1',{x:-260,rotation:-10,duration:.5},15)
+  .from('#pg3',{y:1100,duration:.6,ease:'power3.out'},14.5).to('#pg3',{x:260,rotation:10,duration:.5},15)
+  .from('.s5l',{...LEFT,stagger:1.1},15.3);
+show('#s6',19.6,2.85);
+tl.from('#s6p',POP,19.6).from('#s6a',UP,19.8).from('#s6b',SLAM,20.4).from('#s6c',UP,21.2);
+show('#s7',22.4,6.6,true);
+tl.from('#s7b',{y:-500,opacity:0,duration:.55,ease:'back.out(1.5)'},22.4).from('#s7o',UP,22.6);
+strike('#s7o',24.2);
+tl.from('#s7s',UP,24.6).from('#s7p',{scale:.2,opacity:0,duration:.5,ease:'back.out(2.5)'},25.2).from('#s7c',POP,26.3);
+pulse('#s7p',25.9,3);pulse('#s7c',26.9,6);
+window.__snaps=[2.5,5,8.5,13.5,18.5,21.8,28];
+finish(D);
+</script></body></html>

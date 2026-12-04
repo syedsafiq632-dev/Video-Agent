@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><link rel="stylesheet" href="../engine.css">
+<style>
+.pk .books{position:absolute;left:0;right:0;top:250px;height:600px}
+.pk .books img{position:absolute;filter:drop-shadow(0 20px 26px rgba(90,40,0,.4))}
+.pk .q{top:880px;font-size:96px}
+.pk .f{top:1000px;font-size:62px}
+.pk .o{top:1100px}
+.pk .pr{top:1180px;font-size:230px}
+.mini{display:flex;justify-content:space-between;align-items:center;background:var(--cream);border-radius:24px;padding:18px 40px;margin:0 90px 18px;font-family:Anton;font-size:62px;text-transform:uppercase}
+.mini b{color:var(--r);font-weight:400}
+</style></head>
+<body><div id="stage">
+<!-- V4: Semua pakej promo (hard sell) -->
+<div class="scene" id="s1">
+  <img id="s1m" src="../assets/mega.png" style="position:absolute;left:250px;top:210px;width:580px;border-radius:50%;clip-path:circle(48%)">
+  <div class="c A blk it sh" id="s1a" style="top:870px;font-size:120px">Offer paling</div>
+  <div class="c A red it sh" id="s1b" style="top:1000px;font-size:230px">Berbaloi!</div>
+  <div class="c" id="s1c" style="top:1320px"><span class="hl A" style="font-size:60px">Membina Khusyuk Yang Sempurna</span></div>
+</div>
+<div id="packs"></div>
+<div class="scene" id="s6">
+  <img id="s6h" src="../assets/hourglass.png" style="position:absolute;left:380px;top:200px;width:320px;border-radius:30px">
+  <div class="c A blk sh" id="s6a" style="top:700px;font-size:100px">Harga yang korang<br>nampak hari ini</div>
+  <div class="c" id="s6b" style="top:990px"><span class="brush" style="font-size:130px">Takkan sama</span></div>
+  <div class="c A red sh" id="s6c" style="top:1210px;font-size:130px">selepas ni!</div>
+</div>
+<div class="scene" id="s7">
+  <div class="c A red sh" id="s7t" style="top:200px;font-size:130px">Pilih pakej anda</div>
+  <div id="s7l" style="position:absolute;left:0;right:0;top:430px">
+    <div class="mini">Pakej 1 · 1 buku <b>S$30</b></div>
+    <div class="mini">Pakej 2 · 2 buku + doa <b>S$49.90</b></div>
+    <div class="mini">Pakej 3 · 4 buku + doa <b>S$69.90</b></div>
+    <div class="mini">Sedekah · 10 + 3 doa <b>S$150</b></div>
+  </div>
+  <div class="c" id="s7c" style="top:1300px"><span class="cta">Tekan butang di bawah ▼</span></div>
+</div>
+</div>
+<script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+// pakej: [id, label, qty text, free text, old, price main, cents, nKhusyuk, nDoa, tag]
+const PK=[
+ ['p1','Pakej 1','1 Buku','','S$39','30','',1,0,''],
+ ['p2','Pakej 2','2 Buku','+ FREE buku 25 Doa','S$79','49','.90',2,1,'★ Paling laris'],
+ ['p3','Pakej 3','4 Buku','+ FREE buku 25 Doa','S$159','69','.90',4,1,''],
+ ['ps','Pakej Sedekah','10 Buku','+ FREE 3 buku 25 Doa','S$179','150','',10,3,'Premium'],
+];
+const host=document.getElementById('packs');
+PK.forEach(([id,lab,q,f,o,p,c,nk,nd,tag])=>{
+  let books='';const W=nk>4?300:(nk>1?360:390);const span=nd?560:700;
+  for(let i=0;i<nk;i++){const x=(nd?60:190)+ (nk>1? i*(span-W)/(nk-1):(span-W)/2);books+=`<img class="bk" src="../assets/cover_t.png" style="left:${x}px;top:${20+i%2*14}px;width:${W}px;transform:rotate(${(i-(nk-1)/2)*3}deg)">`;}
+  for(let i=0;i<nd;i++)books+=`<img class="dk" src="../assets/doa.png" style="left:${640+i*55}px;top:${180+i*30}px;width:${nd>1?230:270}px;transform:rotate(${4+i*3}deg)">`;
+  if(nd)books+=`<div class="A red plus" style="position:absolute;left:575px;top:260px;font-size:130px">+</div>`;
+  host.insertAdjacentHTML('beforeend',`<div class="scene pk" id="${id}">
+   ${tag?`<div class="tag" style="right:-60px;top:110px;transform:rotate(6deg)">${tag}</div>`:''}
+   <div class="card dash" style="left:50px;right:50px;top:200px;height:1520px">
+    <div class="c" style="top:60px"><span class="badge" style="font-size:96px">${lab}</span></div>
+    <div class="books">${books}</div>
+    <div class="c A blk q">${q}</div>
+    ${f?`<div class="c A red f">${f}</div>`:''}
+    <div class="c o"><span class="old strike">Harga asal ${o}<i></i></span></div>
+    <div class="c price pr"><small>S$</small>${p}${c?`<sup>${c}</sup>`:''}</div>
+   </div></div>`);
+});
+</script>
+<script src="../engine.js"></script>
+<script>
+const D=33.3;
+show('#s1',0,4.75);
+tl.from('#s1m',{scale:0,rotation:-40,duration:.6,ease:'back.out(1.8)'},0).to('#s1m',{scale:1.08,yoyo:true,repeat:7,duration:.2},.6)
+  .from('#s1a',LEFT,.4).from('#s1b',SLAM,1).from('#s1c',UP,2);
+const T=[[ '#p1',4.75,3.3],['#p2',8.05,6.35],['#p3',14.4,5.95],['#ps',20.35,5.35]];
+T.forEach(([id,t,d])=>{
+  show(id,t,d);
+  tl.from(id+' .card',{y:1500,duration:.55,ease:'power3.out'},t).from(id+' .badge',POP,t+.3)
+    .from(id+' .bk',{y:-700,opacity:0,stagger:.05,duration:.45,ease:'back.out(1.4)'},t+.4);
+  tl.from(id+' .q',UP,t+.6);
+  if(document.querySelector(id+' .dk'))tl.from(id+' .plus',POP,t+1.4).from(id+' .dk',{x:500,rotation:40,opacity:0,stagger:.12,duration:.45,ease:'back.out(1.5)'},t+1.5).from(id+' .f',UP,t+1.7);
+  if(document.querySelector(id+' .tag'))tl.from(id+' .tag',{x:600,duration:.4},t+.5);
+  tl.from(id+' .o',UP,t+d-2.2);strike(id+' .o',t+d-1.9);
+  tl.from(id+' .pr',{scale:.2,opacity:0,duration:.45,ease:'back.out(2.5)'},t+d-1.6);pulse(id+' .pr',t+d-1.1,1);
+});
+show('#s6',25.7,3.7);
+tl.from('#s6h',{rotation:180,opacity:0,duration:.7,ease:'back.out(1.5)'},25.7).from('#s6a',UP,25.9).from('#s6b',POP,27.1).from('#s6c',SLAM,27.6);
+show('#s7',29.4,3.9,true);
+tl.from('#s7t',SLAM,29.4).from('#s7l .mini',{x:-1100,stagger:.15,duration:.4,ease:'power3.out'},29.6).from('#s7c',POP,30.5);
+pulse('#s7c',31.1,5);
+window.__snaps=[3,7.6,13.5,19.5,25,28.5,32.5];
+finish(D);
+</script></body></html>
