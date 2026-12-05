@@ -119,7 +119,7 @@ const tl=gsap.timeline({paused:true,onUpdate:()=>drawBg(tl.time())});
 const show=(id,a,d,last)=>{tl.to(id,{opacity:1,duration:.5},a);if(!last)tl.to(id,{opacity:0,duration:.5},a+d-.5);};
 const FADE={opacity:0,y:30,duration:.9,ease:'power2.out'};
 // ===== masa babak (dilaras ikut suara) =====
-const T=[0,4,9,14,19,25,30];const D=35;
+const T=[0,3.95,8.4,13.85,17.95,25.15,30.05];const D=36;
 show('#s1',T[0],T[1]-T[0]);
 tl.from('#s1a',FADE,.3).from('#s1b',{opacity:0,filter:'blur(12px)',duration:1.2},1.3);
 show('#s2',T[1],T[2]-T[1]);
