@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cinzel;font-weight:400;src:url(../../../node_modules/@fontsource/cinzel/files/cinzel-latin-400-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:700;src:url(../../../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:400;src:url(../../../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+:root{--g:#EBCB8B;--g2:#C9973F;--glow:0 0 20px rgba(235,203,139,.7),0 0 50px rgba(201,151,63,.45)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#040917}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif;color:#EEF1F8;
+  background:radial-gradient(ellipse 120% 70% at 50% 0%,#16285a 0%,#0b1636 45%,#040917 100%)}
+#stars,#bokeh{position:absolute;inset:0}
+.st{position:absolute;border-radius:50%;background:#fff}
+.bk{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(235,203,139,.9),rgba(235,203,139,0) 70%)}
+#moon{position:absolute;right:70px;top:70px;width:140px;height:140px;filter:drop-shadow(0 0 30px rgba(255,236,190,.8)) drop-shadow(0 0 80px rgba(235,203,139,.5))}
+#fog{position:absolute;left:0;right:0;bottom:0;height:700px;background:linear-gradient(0deg,rgba(40,60,120,.45),transparent)}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.7) 100%)}
+.scene{position:absolute;inset:0;opacity:0}
+.c{position:absolute;left:0;right:0;text-align:center}
+.cz{font-family:Cinzel,serif}
+.gold{color:var(--g);text-shadow:var(--glow)}
+.soft{color:#DCE3F2;text-shadow:0 0 18px rgba(150,180,255,.35)}
+.w{display:inline-block}
+.line{width:420px;height:2px;margin:0 auto;background:linear-gradient(90deg,transparent,var(--g),transparent)}
+.pg{position:absolute;width:400px;border-radius:12px;box-shadow:0 0 30px rgba(235,203,139,.35),0 30px 60px rgba(0,0,0,.6);border:3px solid rgba(235,203,139,.7);left:340px;top:430px}
+.pill{display:inline-block;padding:20px 60px;border:3px solid var(--g);border-radius:80px;box-shadow:var(--glow),inset 0 0 25px rgba(235,203,139,.3);background:rgba(10,20,50,.6)}
+.btn{display:inline-block;padding:30px 80px;border-radius:90px;background:linear-gradient(180deg,#F5DDA3,#C9973F);color:#0b1636;font-family:Cinzel;font-weight:700;font-size:72px;box-shadow:0 0 40px rgba(235,203,139,.7),0 20px 40px rgba(0,0,0,.5)}
+</style></head>
+<body><div id="stage">
+<div id="stars"></div>
+<svg id="moon" viewBox="0 0 100 100"><path d="M62 8a44 44 0 1 0 30 70A36 36 0 1 1 62 8z" fill="#FFF1C9"/></svg>
+<div id="bokeh"></div>
+<div id="fog"></div>
+
+<!-- S1 hook -->
+<div class="scene" id="s1">
+  <div class="c cz soft" id="s1a" style="top:720px;font-size:84px">Bila kali terakhir…</div>
+  <div class="c soft" id="s1b" style="top:880px;font-size:60px">solat kita terasa</div>
+  <div class="c cz gold" id="s1c" style="top:960px;font-size:230px;font-weight:700;letter-spacing:8px">HIDUP?</div>
+</div>
+<!-- S2 rutin tanpa hati -->
+<div class="scene" id="s2">
+  <div id="s2img" style="position:absolute;left:-60px;right:-60px;top:120px;height:1050px;background:url(../assets/think.jpg) center 20%/cover;
+    filter:saturate(.35) brightness(.75) sepia(.2) hue-rotate(185deg);-webkit-mask:radial-gradient(ellipse 60% 55% at 50% 45%,#000 40%,transparent 75%)"></div>
+  <div class="c cz soft" id="s2w" style="top:1080px;font-size:74px;letter-spacing:4px">
+    <span class="w">Takbir.</span> <span class="w">Rukuk.</span><br><span class="w">Sujud.</span> <span class="w">Salam.</span></div>
+  <div class="c gold" id="s2b" style="top:1330px;font-size:64px;font-style:italic">…tapi hati, entah ke mana.</div>
+</div>
+<!-- S3 3 punca -->
+<div class="scene" id="s3">
+  <div class="c soft" id="s3a" style="top:330px;font-size:56px">Rupanya, khusyuk bermula</div>
+  <div class="c cz gold" id="s3b" style="top:410px;font-size:110px;font-weight:700">dari awal</div>
+  <div class="line" id="s3l" style="position:absolute;left:330px;top:580px"></div>
+  <div class="c" style="top:700px">
+    <div class="pt" id="p1"><div class="cz gold" style="font-size:120px;font-weight:700">Rohani</div><div class="soft" style="font-size:44px">hati kita</div></div>
+    <div class="pt" id="p2" style="margin-top:70px"><div class="cz gold" style="font-size:120px;font-weight:700">Fizikal</div><div class="soft" style="font-size:44px">badan kita</div></div>
+    <div class="pt" id="p3" style="margin-top:70px"><div class="cz gold" style="font-size:120px;font-weight:700">Persekitaran</div><div class="soft" style="font-size:44px">sekeliling kita</div></div>
+  </div>
+</div>
+<!-- S4 buku -->
+<div class="scene" id="s4">
+  <div id="burst" style="position:absolute;left:50%;top:52%;width:1400px;height:1400px;margin:-700px;
+    background:radial-gradient(circle,rgba(255,226,160,.55) 0%,rgba(235,203,139,.15) 35%,transparent 62%)"></div>
+  <img id="cover" src="../assets/cover_t.png" style="position:absolute;left:250px;top:530px;width:580px;filter:drop-shadow(0 0 50px rgba(235,203,139,.6)) drop-shadow(0 40px 60px rgba(0,0,0,.7))">
+  <div class="c cz gold" id="s4a" style="top:250px;font-size:86px;font-weight:700;line-height:1.15">Membina Khusyuk<br>Yang Sempurna</div>
+  <div class="c" id="s4b" style="top:1400px"><span class="pill soft" style="font-size:46px;font-style:italic">Rahsia di sebalik hati yang kosong</span></div>
+</div>
+<!-- S5 isi -->
+<div class="scene" id="s5">
+  <div class="c cz gold" id="s5t" style="top:250px;font-size:84px;font-weight:700">Di dalamnya…</div>
+  <img class="pg" id="pg1" src="../assets/page1.png"><img class="pg" id="pg3" src="../assets/page3.png"><img class="pg" id="pg2" src="../assets/page2.png">
+  <div class="c soft" id="s5a" style="top:1240px;font-size:58px;line-height:1.8">
+    <div class="s5l"><span class="gold">✦</span> 4 tahap khusyuk</div>
+    <div class="s5l"><span class="gold">✦</span> Solusi + doa setiap masalah</div>
+    <div class="s5l"><span class="gold">✦</span> Berserta bacaan rumi</div></div>
+</div>
+<!-- S6 offer: stok terhad -->
+<div class="scene" id="s6">
+  <svg id="hg" viewBox="0 0 100 140" style="position:absolute;left:390px;top:260px;width:300px;filter:drop-shadow(0 0 20px rgba(235,203,139,.6))">
+    <defs><clipPath id="top"><path d="M22 18h56c0 22-22 32-26 52h-4c-4-20-26-30-26-52z"/></clipPath>
+      <clipPath id="bot"><path d="M22 122h56c0-22-22-32-26-52h-4c-4 20-26 30-26 52z"/></clipPath></defs>
+    <rect x="12" y="8" width="76" height="10" rx="4" fill="#C9973F"/><rect x="12" y="122" width="76" height="10" rx="4" fill="#C9973F"/>
+    <path d="M22 18h56c0 22-22 32-26 52 4 20 26 30 26 52H22c0-22 22-32 26-52-4-20-26-30-26-52z" fill="rgba(200,220,255,.08)" stroke="#EBCB8B" stroke-width="2"/>
+    <rect id="sandT" x="20" y="30" width="60" height="45" fill="#EBCB8B" clip-path="url(#top)"/>
+    <rect id="sandB" x="20" y="112" width="60" height="12" fill="#EBCB8B" clip-path="url(#bot)"/>
+    <rect id="stream" x="49" y="68" width="2" height="50" fill="#EBCB8B"/>
+  </svg>
+  <div class="c" id="s6a" style="top:820px"><span class="pill cz gold" style="font-size:96px;font-weight:700;padding:24px 70px">STOK TERHAD</span></div>
+  <div class="c soft" id="s6b" style="top:1060px;font-size:62px">Harga promo ni <span class="gold">tak lama.</span></div>
+  <div class="c soft" id="s6c" style="top:1170px;font-size:52px;opacity:.9">Bila stok habis,<br>harga kembali asal.</div>
+</div>
+<!-- S7 CTA -->
+<div class="scene" id="s7">
+  <img id="cover2" src="../assets/cover_t.png" style="position:absolute;left:340px;top:330px;width:400px;filter:drop-shadow(0 0 40px rgba(235,203,139,.6))">
+  <div class="c soft" id="s7a" style="top:960px;font-size:58px">Mulakan langkah pertama</div>
+  <div class="c cz gold" id="s7b" style="top:1040px;font-size:110px;font-weight:700">malam ini</div>
+  <div class="c" id="s7c" style="top:1280px"><span class="btn">Tempah Sekarang</span></div>
+  <div class="c soft" id="s7d" style="top:1480px;font-size:46px">Tekan butang di bawah ▼</div>
+</div>
+<div id="vig"></div>
+</div>
+<script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+let seed=5;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const S=[],B=[];
+for(let i=0;i<110;i++){const d=document.createElement('div');d.className='st';const s=1+rnd()*3.2;d.style.width=d.style.height=s+'px';
+  d.style.left=rnd()*1080+'px';d.style.top=rnd()*1300+'px';stars.appendChild(d);S.push({d,ph:rnd()*6.28,sp:.8+rnd()*2.5,a:.3+rnd()*.7});}
+for(let i=0;i<22;i++){const d=document.createElement('div');d.className='bk';const s=10+rnd()*40;d.style.width=d.style.height=s+'px';
+  bokeh.appendChild(d);B.push({d,x:rnd()*1080,y:rnd()*1920,v:10+rnd()*25,ph:rnd()*6.28,a:.15+rnd()*.4});}
+function drawBg(t){
+  S.forEach(s=>s.d.style.opacity=s.a*(.5+.5*Math.sin(t*s.sp+s.ph)));
+  B.forEach(b=>{const y=((b.y-b.v*t)%2000+2000)%2000-40;b.d.style.transform=`translate(${b.x+Math.sin(t*.4+b.ph)*30}px,${y}px)`;b.d.style.opacity=b.a;});
+  stars.style.transform=`translateY(${t*2}px)`;moon.style.transform=`translateY(${t*1.5}px)`;
+}
+const tl=gsap.timeline({paused:true,onUpdate:()=>drawBg(tl.time())});
+const show=(id,a,d,last)=>{tl.to(id,{opacity:1,duration:.6},a);if(!last)tl.to(id,{opacity:0,duration:.6},a+d-.6);};
+const RISE={y:40,opacity:0,duration:1.1,ease:'power2.out'};
+const BLUR={opacity:0,filter:'blur(16px)',duration:1.1,ease:'power2.out'};
+// ===== masa babak (akan dilaras ikut suara) =====
+const T=[0,4,8,13,18,23,27];const D=30.5;
+show('#s1',T[0],T[1]-T[0]);
+tl.from('#moon',{opacity:0,duration:1.5},0).from('#s1a',BLUR,.3).from('#s1b',RISE,1.6).from('#s1c',{...BLUR,scale:.85,duration:1.3},2.2);
+show('#s2',T[1],T[2]-T[1]);
+tl.fromTo('#s2img',{scale:1.15},{scale:1,duration:T[2]-T[1],ease:'none'},T[1]);
+tl.from('#s2w .w',{...BLUR,duration:.6,stagger:.55},T[1]+.4).from('#s2b',RISE,T[1]+2.7);
+show('#s3',T[2],T[3]-T[2]);
+tl.from('#s3a',RISE,T[2]+.1).from('#s3b',BLUR,T[2]+.6).from('#s3l',{scaleX:0,duration:1},T[2]+1);
+tl.from('#p1',BLUR,T[2]+2).from('#p2',BLUR,T[2]+2.8).from('#p3',BLUR,T[2]+3.6);
+show('#s4',T[3],T[4]-T[3]);
+tl.from('#burst',{scale:.2,opacity:0,duration:1.5,ease:'power2.out'},T[3]).to('#burst',{scale:1.15,duration:5,ease:'none'},T[3]+1.5);
+tl.from('#cover',{y:120,opacity:0,scale:.85,duration:1.6,ease:'power2.out'},T[3]+.3).to('#cover',{y:-15,duration:1.6,yoyo:true,repeat:1,ease:'sine.inOut'},T[3]+1.9);
+tl.from('#s4a',BLUR,T[3]+1).from('#s4b',RISE,T[3]+2.4);
+show('#s5',T[4],T[5]-T[4]);
+tl.from('#s5t',BLUR,T[4]+.1).from('#pg2',{y:200,opacity:0,duration:1.2,ease:'power2.out'},T[4]+.3)
+  .from('#pg1',{opacity:0,duration:.8},T[4]+.8).to('#pg1',{x:-250,rotation:-9,duration:1.2,ease:'power2.out'},T[4]+.8)
+  .from('#pg3',{opacity:0,duration:.8},T[4]+.8).to('#pg3',{x:250,rotation:9,duration:1.2,ease:'power2.out'},T[4]+.8)
+  .from('.s5l',{...RISE,stagger:.9},T[4]+1.6);
+show('#s6',T[5],T[6]-T[5]);
+tl.from('#hg',{opacity:0,rotation:180,duration:1,ease:'power2.out'},T[5]);
+tl.to('#sandT',{attr:{y:68,height:7},duration:3.5,ease:'none'},T[5]+.6).to('#sandB',{attr:{y:82,height:42},duration:3.5,ease:'none'},T[5]+.6);
+tl.from('#s6a',{scale:.6,...BLUR},T[5]+.5).to('#s6a .pill',{boxShadow:'0 0 40px rgba(235,203,139,1),0 0 90px rgba(201,151,63,.8),inset 0 0 25px rgba(235,203,139,.5)',yoyo:true,repeat:5,duration:.45},T[5]+1.4);
+tl.from('#s6b',RISE,T[5]+1.2).from('#s6c',RISE,T[5]+2.3);
+show('#s7',T[6],D-T[6],true);
+tl.from('#cover2',{y:60,opacity:0,duration:1.2,ease:'power2.out'},T[6]).from('#s7a',RISE,T[6]+.3).from('#s7b',BLUR,T[6]+.8)
+  .from('#s7c',{scale:.7,opacity:0,duration:.8,ease:'back.out(1.6)'},T[6]+1.3).from('#s7d',RISE,T[6]+1.8);
+tl.to('#s7c .btn',{scale:1.05,yoyo:true,repeat:5,duration:.45,ease:'sine.inOut'},T[6]+2.2);
+tl.set({},{},D);
+window.__seek=t=>{tl.seek(t,false);drawBg(t);};window.__dur=D;window.__seek(0);
+window.__snaps=[3,7,12,16.5,21.5,25.6,29.5];
+if(!navigator.webdriver)tl.play();
+</script></body></html>
