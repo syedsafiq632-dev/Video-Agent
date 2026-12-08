@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(../../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:700;src:url(../../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:400;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+#p{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:Poppins,'Noto Color Emoji',sans-serif;background:var(--bg);color:var(--fg)}
+#deco{position:absolute;inset:0;pointer-events:none}
+.banner{position:absolute;left:50%;top:38px;transform:translateX(-50%);display:flex;align-items:center;gap:22px;white-space:nowrap;
+  background:var(--ban);color:var(--banfg);font-family:Anton;font-size:66px;letter-spacing:1px;padding:14px 50px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.banner svg{width:78px;height:58px}
+.book{position:absolute;filter:drop-shadow(0 26px 40px rgba(0,0,0,.45))}
+.hl{position:absolute;font-family:var(--hf);line-height:1.04;color:var(--hlc)}
+.hl b{color:var(--acc);font-weight:inherit}
+.sub{position:absolute;font-size:34px;font-weight:600;line-height:1.3;color:var(--subc)}
+.list{position:absolute;background:var(--card);border-radius:30px;padding:26px 36px;border:var(--cardb)}
+.li{display:flex;align-items:center;gap:22px;font-size:35px;font-weight:600;line-height:1.25;padding:8px 0;color:var(--lic)}
+.ck{width:50px;height:50px;flex:none;border-radius:50%;background:var(--ck);display:flex;align-items:center;justify-content:center}
+.ck svg{width:30px;height:30px}
+.q{position:absolute;left:40px;right:40px;text-align:center;font-size:28px;font-style:italic;line-height:1.35;color:var(--qc)}
+.q span{font-style:normal;font-size:26px;opacity:.85}
+.cta{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--btn);color:var(--btnfg);font-family:Anton;font-size:70px;letter-spacing:1px;padding:10px 90px;border-radius:80px;box-shadow:0 10px 0 var(--btnsh),0 18px 36px rgba(0,0,0,.3)}
+.ft{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:29px;font-weight:600;color:var(--ftc)}
+</style></head>
+<body><div id="p"><div id="deco"></div><div id="c"></div></div>
+<script>
+const T={
+ hijau:{bg:'radial-gradient(ellipse at 50% 30%,#2f7a55,#174a33 70%)',fg:'#fff',ban:'#3fbf74',banfg:'#fff',hf:'Anton',hlc:'#fff',acc:'#FFD54A',subc:'#d8f0e1',card:'rgba(255,255,255,.12)',cardb:'2px solid rgba(255,255,255,.25)',lic:'#fff',ck:'#3fbf74',qc:'#e3f3e9',btn:'#3fbf74',btnfg:'#fff',btnsh:'#23874e',ftc:'#cfe8da'},
+ malam:{bg:'radial-gradient(ellipse 120% 70% at 50% 0%,#1d336c,#0b1636 55%,#040917)',fg:'#fff',ban:'linear-gradient(180deg,#F5DDA3,#C9973F)',banfg:'#0b1636',hf:'Cinzel',hlc:'#F3E3BE',acc:'#F5C96A',subc:'#cfd8ee',card:'rgba(255,255,255,.07)',cardb:'2px solid rgba(235,203,139,.55)',lic:'#eef1f8',ck:'#C9973F',qc:'#dfe5f3',btn:'linear-gradient(180deg,#F5DDA3,#C9973F)',btnfg:'#0b1636',btnsh:'#8a6424',ftc:'#c2cbe4'},
+ kuning:{bg:'radial-gradient(ellipse at 50% 40%,#FFE874,#FFD21F 50%,#F5B400)',fg:'#141414',ban:'#B30F0F',banfg:'#fff',hf:'Anton',hlc:'#141414',acc:'#B30F0F',subc:'#3a2a00',card:'#FFF4CF',cardb:'4px dashed #B30F0F',lic:'#141414',ck:'#B30F0F',qc:'#3a2a00',btn:'linear-gradient(180deg,#E8251F,#A30D0D)',btnfg:'#fff',btnsh:'#6d0808',ftc:'#5a3a00'},
+ krim:{bg:'#F6F0E6',fg:'#2f3a33',ban:'#5E7D63',banfg:'#fff',hf:'Cinzel',hlc:'#2f3a33',acc:'#5E7D63',subc:'#5b6660',card:'#fff',cardb:'2px solid #dfe6dc',lic:'#2f3a33',ck:'#8BA889',qc:'#5b6660',btn:'#5E7D63',btnfg:'#fff',btnsh:'#3f5a44',ftc:'#6c776f'},
+ chat:{bg:'#E9E1D6',fg:'#111',ban:'#0F5E54',banfg:'#fff',hf:'Poppins',hlc:'#111',acc:'#0F5E54',subc:'#333',card:'#fff',cardb:'none',lic:'#111',ck:'#25C26E',qc:'#444',btn:'#25C26E',btnfg:'#fff',btnsh:'#178a4c',ftc:'#555'},
+ senja:{bg:'radial-gradient(ellipse 80% 55% at 70% 25%,#7a4519,#2e1a0e 55%,#0c0705)',fg:'#fff',ban:'linear-gradient(180deg,#FFD08A,#D98A2B)',banfg:'#2b1608',hf:'Cinzel',hlc:'#fff',acc:'#FFC978',subc:'#ecd9c2',card:'rgba(255,220,170,.08)',cardb:'2px solid rgba(255,201,120,.45)',lic:'#fff',ck:'#D98A2B',qc:'#ecd9c2',btn:'linear-gradient(180deg,#FFD08A,#D98A2B)',btnfg:'#2b1608',btnsh:'#8a5216',ftc:'#cdb69a'},
+};
+const truck='<svg viewBox="0 0 64 46"><path fill="currentColor" d="M2 6h36v26H2zM40 14h12l10 10v8H40zM46 18v6h10l-6-6z"/><circle cx="14" cy="36" r="7" fill="currentColor" stroke="var(--ban0,#0003)" stroke-width="3"/><circle cx="50" cy="36" r="7" fill="currentColor"/></svg>';
+const tick=c=>`<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="${c}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ALL={m:'Maksud bacaan dalam solat',t:'4 tahap khusyuk & cara hadirkan hati',w:'20 punca was-was & solusinya',z:'Zikir & amalan selepas solat',r:'Berserta bacaan rumi',n:'Nipis, bahasa mudah difahami'};
+const Q={a:['Mudah dibaca, senang difahami. Pembelian yang berbaloi.','pembeli'],b:['Sangat membantu menyelesaikan masalah dalam solat saya.','pembeli'],c:['Kandungan sangat bermanfaat untuk diamal & dihayati.','pembeli']};
+const P=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+const th=T[P.theme];for(const k in th)document.getElementById('p').style.setProperty('--'+k,th[k]);
+const deco=document.getElementById('deco'),c=document.getElementById('c');
+if(P.theme==='malam'){let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;let h='';for(let i=0;i<90;i++)h+=`<div style="position:absolute;left:${r()*1080}px;top:${r()*1350}px;width:${1+r()*3}px;height:${1+r()*3}px;border-radius:50%;background:#fff;opacity:${.3+r()*.7}"></div>`;
+  deco.innerHTML=h+'<svg viewBox="0 0 100 100" style="position:absolute;right:60px;top:190px;width:110px;filter:drop-shadow(0 0 24px rgba(255,236,190,.8))"><path d="M62 8a44 44 0 1 0 30 70A36 36 0 1 1 62 8z" fill="#FFF1C9"/></svg>';}
+if(P.theme==='kuning')deco.innerHTML='<div style="position:absolute;left:50%;top:40%;width:2400px;height:2400px;margin:-1200px;background:repeating-conic-gradient(rgba(255,255,255,.22) 0 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(circle,#000,transparent 60%)"></div>';
+if(P.theme==='hijau')deco.innerHTML='<div style="position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(45deg,#fff 0 2px,transparent 2px 40px),repeating-linear-gradient(-45deg,#fff 0 2px,transparent 2px 40px)"></div>';
+if(P.theme==='krim')deco.innerHTML='<div style="position:absolute;right:-180px;top:180px;width:620px;height:620px;border-radius:50%;background:#E6EDE2"></div><div style="position:absolute;left:-120px;bottom:120px;width:360px;height:360px;border-radius:50%;background:#EFE6D6"></div>';
+if(P.theme==='senja')deco.innerHTML='<div style="position:absolute;right:-200px;top:-100px;width:900px;height:1300px;background:linear-gradient(200deg,rgba(255,190,110,.3),transparent 60%);transform:skewX(-12deg)"></div>';
+let html=`<div class="banner">${truck}<span>49% Offer – COD JE</span></div>`;
+const list=`${P.list.map(k=>`<div class="li"><div class="ck">${tick(th.ck==='#FFD54A'?'#141414':'#fff')}</div>${ALL[k]}</div>`).join('')}`;
+const q=P.q?`“${Q[P.q][0]}” <span>— ${Q[P.q][1]}</span>`:'';
+if(P.layout==='A'){ // buku tengah atas
+  html+=`<img class="book" src="assets/cover_t.png" style="left:${540-120}px;top:168px;width:240px;transform:rotate(${P.rot||0}deg)">
+  <div class="hl" style="left:40px;right:40px;top:${P.hlTop||535}px;text-align:center;font-size:${P.hs||84}px">${P.hl}</div>
+  <div class="sub" style="left:60px;right:60px;top:${P.subTop||718}px;text-align:center">${P.sub}</div>
+  <div class="list" style="left:90px;right:90px;top:${P.listTop||788}px">${list}</div>
+  <div class="q" style="top:${P.qTop||1040}px">${q}</div>
+  <div class="cta" style="top:1150px">${P.cta||'Tempah Sekarang'}</div>`;
+}else{ // buku kiri, teks kanan
+  html+=`<img class="book" src="assets/cover_t.png" style="left:60px;top:205px;width:400px;transform:rotate(-5deg)">
+  <div class="hl" style="left:505px;right:45px;top:${P.hlTop||220}px;font-size:${P.hs||92}px">${P.hl}</div>
+  <div class="sub" style="left:505px;right:45px;top:${P.subTop||600}px">${P.sub}</div>
+  <div class="list" style="left:60px;right:60px;top:${P.listTop||810}px">${list}</div>
+  <div class="q" style="top:${P.qTop||1135}px">${q}</div>
+  <div class="cta" style="top:1150px">${P.cta||'Tempah Sekarang'}</div>`;
+}
+if(P.chat)html+=P.chat;
+html+=`<div class="ft">Stok terhad • Harga promo tak lama • COD JE</div>`;
+c.innerHTML=html;
+</script></body></html>

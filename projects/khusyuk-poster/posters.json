@@ -1,0 +1,93 @@
+[
+ {
+  "name": "1-hijau-ingat-tak",
+  "theme": "hijau",
+  "layout": "A",
+  "hl": "Lepas Salam, <b>Ingat Tak</b><br>Apa Yang Dibaca?",
+  "hs": 82,
+  "sub": "Fahami bacaan, rasa solat hidup semula",
+  "list": [
+   "m",
+   "t",
+   "r"
+  ],
+  "q": "a"
+ },
+ {
+  "name": "2-malam-terasa-hidup",
+  "theme": "malam",
+  "layout": "B",
+  "hl": "Bila Kali Terakhir Solat <b>Terasa Hidup?</b>",
+  "hs": 74,
+  "hlTop": 215,
+  "subTop": 610,
+  "sub": "Khusyuk bermula dari awal: hati, badan & persekitaran",
+  "list": [
+   "t",
+   "m",
+   "w",
+   "z"
+  ]
+ },
+ {
+  "name": "3-kuning-solat-laju",
+  "theme": "kuning",
+  "layout": "B",
+  "hl": "Solat <b>Laju</b>,<br>Hati <b>Melayang?</b>",
+  "hs": 100,
+  "hlTop": 225,
+  "subTop": 590,
+  "sub": "Kenali 20 punca was-was & cara atasinya",
+  "list": [
+   "w",
+   "t",
+   "m",
+   "z"
+  ]
+ },
+ {
+  "name": "4-krim-bermula-dari-hati",
+  "theme": "krim",
+  "layout": "A",
+  "hl": "Khusyuk Itu<br><b>Bermula Dari Hati</b>",
+  "hs": 72,
+  "sub": "Panduan ringkas & praktikal untuk solat yang dihayati",
+  "list": [
+   "t",
+   "z",
+   "n"
+  ],
+  "q": "c"
+ },
+ {
+  "name": "5-chat-kau-ingat-tak",
+  "theme": "chat",
+  "layout": "A",
+  "hl": "",
+  "sub": "Nipis, mudah faham, siap bacaan rumi",
+  "list": [
+   "m",
+   "w",
+   "r"
+  ],
+  "q": "b",
+  "chat": "<div style='position:absolute;left:50px;top:540px;background:#fff;border-radius:30px;border-top-left-radius:6px;padding:14px 28px;font-size:36px;font-weight:600;white-space:nowrap;box-shadow:0 2px 4px rgba(0,0,0,.15)'>Bro, lepas salam kau ingat tak apa kau baca? 😅</div><div style='position:absolute;right:50px;top:635px;background:#D7F7C2;border-radius:30px;border-top-right-radius:6px;padding:14px 28px;font-size:36px;font-weight:600;white-space:nowrap;box-shadow:0 2px 4px rgba(0,0,0,.15)'>Tak… 😔 Sebab tu aku baca buku ni</div>",
+  "subTop": 728
+ },
+ {
+  "name": "6-senja-ajar-anak",
+  "theme": "senja",
+  "layout": "B",
+  "hl": "Ajar Anak Khusyuk,<br><b>Mula Dari Kita</b>",
+  "hs": 70,
+  "hlTop": 230,
+  "subTop": 590,
+  "sub": "Bahasa mudah, sesuai dibaca satu keluarga",
+  "list": [
+   "t",
+   "m",
+   "z",
+   "r"
+  ]
+ }
+]
