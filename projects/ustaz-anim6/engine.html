@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(../../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Amiri;font-weight:700;src:url(../../node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff2)}
+:root{--y:#FFC21A;--ink:#151515;--cream:#FFF7E3;--g:#1E9E5A;--r:#D7352B;--tx:#151515;--bg:radial-gradient(ellipse 80% 55% at 50% 48%,#FFF1C4 0%,#FFD860 55%,#F5B514 100%);--arch:#7a5200}
+.dark{--tx:#fff;--bg:radial-gradient(ellipse 80% 60% at 50% 45%,#2f2a1c 0%,#16140f 60%,#0a0a0a 100%);--arch:#FFC21A}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins;color:var(--tx);background:var(--bg)}
+#arch{position:absolute;left:50%;top:330px;width:900px;margin-left:-450px;opacity:.16}
+.scene{position:absolute;inset:0;opacity:0}
+.c{position:absolute;left:0;right:0;text-align:center}
+.anton{font-family:Anton;letter-spacing:1px;line-height:1}
+.pill{display:inline-block;padding:10px 34px;border-radius:50px;background:var(--ink);color:var(--y);font-weight:800;font-size:40px;letter-spacing:2px}
+.dark .pill{background:var(--y);color:var(--ink)}
+.tag{display:inline-block;font-family:Anton;color:var(--ink);background:var(--y);padding:6px 40px;border-radius:18px;border:6px solid var(--ink);box-shadow:0 10px 0 var(--ink)}
+.dark .tag{border-color:#fff;box-shadow:0 10px 0 rgba(255,255,255,.25)}
+.em{background:var(--ink);color:var(--y);padding:0 18px;border-radius:12px}.dark .em{background:var(--y);color:var(--ink)}
+.card{position:absolute;left:70px;right:70px;border-radius:40px;background:#fff;color:var(--ink);box-shadow:0 24px 50px rgba(0,0,0,.3);overflow:hidden}
+.card .hd{height:130px;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:84px;color:#fff;letter-spacing:2px}
+.ok .hd{background:var(--g)} .no .hd{background:var(--r)}
+.ar{font-family:Amiri;font-weight:700;direction:rtl;line-height:1.5}
+.verse{position:absolute;left:40px;right:40px;text-align:center;border-radius:28px;background:var(--cream);padding:14px 10px;color:var(--ink)}
+.no .verse{background:#FDE3E0}
+.stamp{position:absolute;font-family:Anton;border:8px solid;border-radius:20px;padding:4px 34px;transform:rotate(-8deg);background:rgba(255,255,255,.94)}
+#hdr{position:absolute;left:0;right:0;top:60px;text-align:center}
+.bar{position:absolute;bottom:0;width:26px;border-radius:13px;background:var(--r)}
+#man{position:absolute;left:260px;top:700px}
+.pose{opacity:0}
+</style></head><body>
+<div id="stage">
+  <svg id="arch" viewBox="0 0 900 1000"><path d="M60 1000V430C60 220 250 90 450 20c200 70 390 200 390 410v570" fill="none" stroke="var(--arch)" stroke-width="22"/><path d="M180 1000V470c0-140 120-240 270-300 150 60 270 160 270 300v530" fill="none" stroke="var(--arch)" stroke-width="12"/></svg>
+  <div id="hdr"></div>
+  <div id="charwrap">
+  <svg id="man" width="560" height="760" viewBox="0 0 280 380" >
+    <ellipse cx="140" cy="372" rx="120" ry="10" fill="rgba(90,60,0,.25)"/>
+    <rect x="40" y="352" width="200" height="22" rx="6" fill="#2E6B4F"/><rect x="50" y="357" width="180" height="12" rx="4" fill="none" stroke="#F3D9A0" stroke-width="2"/>
+    <path d="M78 352 L92 170 Q140 140 188 170 L202 352 Z" fill="#F7F5EF" stroke="#151515" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M120 165 L140 200 L160 165" fill="none" stroke="#151515" stroke-width="4"/>
+    <path d="M100 215 Q140 240 180 215 Q186 236 172 246 Q140 262 108 246 Q94 236 100 215Z" fill="#F7F5EF" stroke="#151515" stroke-width="5"/>
+    <ellipse cx="128" cy="232" rx="16" ry="11" fill="#E9B98F" stroke="#151515" stroke-width="4"/><ellipse cx="152" cy="232" rx="16" ry="11" fill="#E9B98F" stroke="#151515" stroke-width="4"/>
+    <circle cx="140" cy="110" r="52" fill="#E9B98F" stroke="#151515" stroke-width="5"/>
+    <path d="M88 96 Q90 52 140 50 Q190 52 192 96 Z" fill="#fff" stroke="#151515" stroke-width="5"/>
+    <g id="brows" fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round"><path d="M110 100 L126 95"/><path d="M170 100 L154 95"/></g>
+    <g fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round"><path d="M110 114 Q118 120 126 114"/><path d="M154 114 Q162 120 170 114"/></g>
+    <path id="mouth" d="M128 140 Q140 134 152 140" fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round"/>
+    <path id="tear1" d="M122 122 q-5 9 0 13 q5 -4 0 -13z" fill="#5BC0F0" stroke="#2E86B8" stroke-width="1.5"/>
+    <path id="tear2" d="M162 122 q-5 9 0 13 q5 -4 0 -13z" fill="#5BC0F0" stroke="#2E86B8" stroke-width="1.5"/>
+  </svg>
+  <!-- pose overlays -->
+  <svg class="pose" id="p_silent" width="300" height="220" viewBox="0 0 300 220" style="position:absolute;left:640px;top:560px">
+    <path d="M40 120 Q20 40 120 30 Q220 10 260 70 Q300 140 200 160 Q120 175 70 150 Z" fill="#fff" stroke="#151515" stroke-width="5"/>
+    <circle cx="40" cy="185" r="14" fill="#fff" stroke="#151515" stroke-width="4"/><circle cx="18" cy="212" r="8" fill="#fff" stroke="#151515" stroke-width="3"/>
+    <text x="150" y="112" text-anchor="middle" font-family="Amiri" font-weight="700" font-size="46" fill="#151515">الْحَمْدُ لِلَّهِ</text>
+  </svg>
+  <svg class="pose" id="p_loud" width="260" height="200" viewBox="0 0 260 200" style="position:absolute;left:640px;top:760px">
+    <g fill="none" stroke="#1E9E5A" stroke-width="9" stroke-linecap="round"><path class="w1" d="M20 60 Q50 100 20 140"/><path class="w2" d="M60 35 Q110 100 60 165"/><path class="w3" d="M100 10 Q170 100 100 190"/></g>
+  </svg>
+  <div class="pose" id="p_fast" style="position:absolute;left:0;top:700px;width:1080px;height:600px">
+    <div class="ar fl" style="position:absolute;left:120px;top:40px;font-size:110px;color:var(--r)">ح</div>
+    <div class="ar fl" style="position:absolute;left:830px;top:80px;font-size:110px;color:var(--r)">ذ</div>
+    <div class="ar fl" style="position:absolute;left:150px;top:330px;font-size:110px;color:var(--r)">ض</div>
+    <div class="ar fl" style="position:absolute;left:840px;top:360px;font-size:110px;color:var(--r)">ط</div>
+    <svg width="1080" height="600" style="position:absolute;left:0;top:0"><g stroke="var(--tx)" stroke-width="8" stroke-linecap="round" opacity=".5"><path d="M300 160h-90M290 220h-140M300 280h-90M780 160h90M790 220h140M780 280h90"/></g></svg>
+  </div>
+  <div id="wave" class="pose" style="position:absolute;left:70px;top:960px;width:180px;height:160px"></div>
+  </div>
+  <div id="scenes"></div>
+</div>
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+const CFG=/*CFG*/;
+if(CFG.theme==='dark')document.getElementById('stage').classList.add('dark');
+const $=s=>document.querySelector(s), H=(h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild;};
+const em=s=>s.replace(/\*(.+?)\*/g,'<span class="em">$1</span>');
+$('#hdr').innerHTML=`<span class="anton" style="font-size:${CFG.hdrSize||60}px">${CFG.header[0]}</span> <span class="tag anton" style="font-size:${(CFG.hdrSize||60)-6}px;padding:0 24px;border-width:5px;box-shadow:0 6px 0 var(--ink)">${CFG.header[1]}</span>`;
+const W=$('#wave');for(let i=0;i<5;i++){const b=document.createElement('div');b.className='bar';b.style.left=(i*38)+'px';b.style.height='40px';W.appendChild(b);}
+const tl=gsap.timeline({paused:true});
+const up={y:60,opacity:0,duration:.45,ease:'power3.out'}, pop={scale:.3,opacity:0,duration:.5,ease:'back.out(2.2)'}, slam={scale:2,opacity:0,duration:.4,ease:'power4.out'};
+gsap.set('#tear1,#tear2',{opacity:0,transformOrigin:'50% 0%'});gsap.set('#hdr',{opacity:0});
+tl.from('#man',{y:300,opacity:0,duration:.7,ease:'back.out(1.4)'},0.05);
+const cry=(t0,t1,big)=>{for(let t=t0;t<t1-.9;t+=1.1){['#tear1','#tear2'].forEach((id,j)=>{const s=t+j*.4;
+  tl.fromTo(id,{opacity:0,y:0,scale:.6},{opacity:1,scale:big?1.5:1,duration:.2},s).to(id,{y:big?70:46,duration:.8,ease:'power1.in'},s+.2).to(id,{opacity:0,duration:.15},s+.85);});}};
+const POSES=['silent','loud','fast'];
+let n=0;
+CFG.scenes.forEach(S=>{
+  const id='sc'+(n++), a=S.a, b=S.b, root=H(`<div class="scene" id="${id}"></div>`); $('#scenes').appendChild(root);
+  tl.to('#'+id,{opacity:1,duration:.25},a);tl.to('#'+id,{opacity:0,duration:.25},b-.25);
+  const add=(h)=>{const e=H(h);root.appendChild(e);return e;};
+  // character visibility & pose
+  const showMan=S.type!=='quote'&&S.type!=='fact';
+  tl.to('#charwrap',{opacity:showMan?1:0,duration:.25},a);
+  POSES.forEach(p=>tl.to('#p_'+p,{opacity:S.pose===p?1:0,duration:.25},a));
+  tl.to('#wave',{opacity:S.pose==='sob'?1:0,duration:.2},a);
+  if(S.pose==='cry'||S.pose==='sob')cry(a+.3,b,S.pose==='sob');
+  if(S.pose==='loud')tl.fromTo('#p_loud path',{opacity:.2},{opacity:1,stagger:.15,yoyo:true,repeat:Math.floor((b-a)/.45),duration:.15},a);
+  if(S.pose==='fast'){tl.to('.fl',{y:-30,rotation:15,yoyo:true,repeat:Math.floor((b-a)/.3),duration:.15,stagger:.05},a);tl.to('#man',{x:6,yoyo:true,repeat:Math.floor((b-a)/.1),duration:.05},a);}
+  if(S.pose==='sob'){document.querySelectorAll('#wave .bar').forEach((x,i)=>tl.to(x,{height:150,yoyo:true,repeat:Math.floor((b-a)/.25),duration:.11+i*.02,ease:'sine.inOut'},a+.4+i*.03));tl.to('#man',{x:8,yoyo:true,repeat:Math.floor((b-a)/.14),duration:.07},a+.4);}
+  if(S.type!=='hook')tl.to('#hdr',{opacity:1,duration:.3},a);
+  if(S.type==='hook'){
+    const p=add(`<div class="c" style="top:80px"><span class="pill">${S.pill}</span></div>`);
+    const l1=add(`<div class="c anton" style="top:165px;font-size:${S.s1||120}px">${S.l1}</div>`);
+    const l2=add(`<div class="c anton" style="top:${165+(S.s1||120)+5}px;font-size:${S.s2||96}px">${S.l2||''}</div>`);
+    const tg=add(`<div class="c" style="top:405px"><span class="tag" style="font-size:100px">${S.tag}</span></div>`);
+    tl.from(p,pop,a+.1).from(l1,up,a+.3).from(l2,up,a+.6).from(tg,slam,a+(S.tagAt!=null?S.tagAt-a:1.2)).to(tg,{x:10,yoyo:true,repeat:5,duration:.05},(S.tagAt||a+1.2)+.4);
+  }
+  if(S.type==='headline'){
+    const p=add(`<div class="c" style="top:230px"><span class="pill" ${S.green?'style="background:var(--g);color:#fff"':''}>${S.pill}</span></div>`);
+    const t=add(`<div class="c anton" style="top:330px;font-size:${S.size||96}px;line-height:1.15">${em(S.text)}</div>`);
+    tl.from(p,pop,a+.1).from(t,up,S.textAt||a+.6);
+    if(S.sub){const s=add(`<div class="c" style="top:${S.subTop||480}px"><span class="pill" style="background:#fff;color:var(--ink);font-size:44px;border:4px solid ${S.subColor||'var(--g)'}">${em(S.sub)}</span></div>`);tl.from(s,pop,S.subAt||a+1.6);}
+  }
+  if(S.type==='card'){
+    const c=add(`<div class="card ${S.kind}" style="top:220px;height:500px"><div class="hd">${S.kind==='ok'?'✓':'✗'} ${S.title}</div>
+      <div class="c" style="top:160px;font-size:44px;font-weight:800">${S.sub}</div></div>`);
+    tl.from(c,{y:-80,opacity:0,duration:.5,ease:'power3.out'},a+.05);
+    const vs=(S.verses||[]);vs.forEach((v,i)=>{const e=H(`<div class="verse ar" style="top:240px;font-size:${v.size||88}px">${v.ar}</div>`);c.appendChild(e);
+      gsap.set(e,{opacity:0});tl.to(e,{opacity:1,duration:.01},v.at).from(e,{scale:.6,duration:.45,ease:'back.out(2)'},v.at);
+      const nx=vs[i+1];if(nx)tl.to(e,{opacity:0,duration:.25},nx.at-.25);
+      if(v.shake)tl.to(e,{x:12,yoyo:true,repeat:Math.floor(v.shake/.1),duration:.05},v.at+.5);});
+    if(S.stamp){const s=add(`<div class="stamp" style="left:${S.kind==='ok'?560:600}px;top:600px;font-size:84px;color:var(--${S.kind==='ok'?'g':'r'});border-color:var(--${S.kind==='ok'?'g':'r'})">${S.stamp}</div>`);
+      tl.from(s,{scale:3,opacity:0,duration:.35,ease:'power4.in'},S.stampAt).to(s,{x:8,yoyo:true,repeat:5,duration:.05},S.stampAt+.35);}
+  }
+  if(S.type==='quote'){
+    const p=add(`<div class="c" style="top:230px"><span class="pill">${S.pill}</span></div>`);
+    const c=add(`<div class="card" style="top:340px;height:${S.h||820}px;padding:50px 50px"><div class="ar" style="text-align:center;font-size:${S.arSize||86}px;color:var(--ink)">${S.ar}</div>
+      <div class="qt" style="margin-top:40px;text-align:center;font-size:52px;font-weight:800;line-height:1.3">“${S.tr}”</div>
+      <div class="qs" style="margin-top:30px;text-align:center;font-size:34px;font-weight:600;color:#8a6200">${S.src}</div></div>`);
+    tl.from(p,pop,a+.1).from(c,{y:80,opacity:0,duration:.5,ease:'power3.out'},a+.2).from(c.querySelector('.ar'),{scale:.7,opacity:0,duration:.6,ease:'back.out(2)'},S.arAt||a+.6)
+      .from(c.querySelector('.qt'),up,S.trAt).from(c.querySelector('.qs'),up,S.trAt+.4);
+  }
+  if(S.type==='fact'){
+    const p=add(`<div class="c" style="top:230px"><span class="pill">${S.pill}</span></div>`);
+    const big=add(`<div class="c anton" style="top:330px;font-size:440px;color:var(--y);text-shadow:0 12px 0 var(--ink)"><span class="num">${S.big}</span></div>`);
+    const u=add(`<div class="c anton" style="top:800px;font-size:130px">${S.unit}</div>`);
+    const s=add(`<div class="c" style="top:990px"><span class="pill" style="background:#fff;color:var(--ink);font-size:46px;border:4px solid var(--r)">${em(S.sub)}</span></div>`);
+    tl.from(p,pop,a+.1).from(big,slam,S.bigAt||a+.4).from(u,up,(S.bigAt||a+.4)+.3).from(s,pop,S.subAt||(S.bigAt||a+.4)+1);
+    if(/^\d+$/.test(S.big)){const o={v:0},el=big.querySelector('.num');tl.to(o,{v:+S.big,duration:.8,ease:'power2.out',onUpdate:()=>el.textContent=Math.round(o.v)},S.bigAt||a+.4);}
+  }
+});
+tl.set({},{},CFG.dur);
+window.__seek=t=>{tl.seek(t,false);};window.__dur=CFG.dur;window.__seek(0);
+if(!navigator.webdriver)tl.play();
+</script></body></html>
