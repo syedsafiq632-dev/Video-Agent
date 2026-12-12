@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();
+await p.goto('file:///home/user/Video-Agent/projects/sop/sop.html');await p.evaluate(()=>document.fonts.ready.then(()=>0));await p.waitForTimeout(300);
+await p.pdf({path:'/home/user/Video-Agent/projects/sop/SOP-Jenis-Video.pdf',format:'A4',printBackground:true,preferCSSPageSize:true});await b.close();})();
