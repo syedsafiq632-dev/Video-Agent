@@ -1,13 +1,34 @@
-# Copy Iklan — Buku "Buat Ni Batal Solat Anda"
+# Setup Ads Manager — Buku "Buat Ni Batal Solat Anda"
 
-Struktur Ads Manager: 1 kempen = 1 angle → 1 ad set → 1 iklan setiap video (copy sama, headline berbilang).
-Butang: **Get Offer** · Penerangan (description): *84 perkara yang membatalkan solat · Mazhab Syafie*
+## Tetapan sama untuk SEMUA 3 kempen
+| Ruangan | Isi |
+|---|---|
+| Ad account | Fighter ads (syed 01) |
+| Objective | **Sales** |
+| Budget | **RM30 / hari** setiap kempen (Advantage campaign budget) |
+| Conversion location | Website |
+| Pixel | **AGR ONPAY PUBLICATION** (1713654459650644) · Event: **Purchase** |
+| Lokasi | Malaysia |
+| Umur / jantina | 25–65+ · semua (Advantage+ audience ON) |
+| Placement | Advantage+ placements |
+| Facebook Page | **Bookstore ilmiah** |
+| Instagram | @bookstore.ilmiah |
+| Format iklan | Single video (pilih dari Media Library) |
+| Butang (CTA) | **Get Offer** |
+| Description | `84 perkara yang membatalkan solat · Mazhab Syafie` |
+| URL parameters | `utm_source=meta&utm_medium=paid&utm_campaign={{campaign.name}}&utm_content={{ad.name}}` |
+
+Struktur setiap kempen: **1 kempen → 1 ad set → 1 iklan setiap video**. Primary text & headline SAMA untuk semua iklan dalam kempen (masukkan semua headline sebagai pilihan headline).
+
 
 ---
 
 ## KEMPEN 1 — BACA FATIHAH LAJU
-- Nama kempen: `BSA | Fatihah Laju`
-- Video: `projects/fatihah-tak-betul/final_v1.mp4` (ceramah + suara AI), `final_v2.mp4` (100% suara ustaz)
+- Nama kempen: `BSA | Fatihah Laju | Sales`
+- Nama ad set: `MY | 25-65 | Adv+`
+- Iklan:
+  - `FL-V1 Ceramah+AI` → video **Fatihah tak betul v1** (ceramah + suara AI, 51s)
+  - `FL-V2 Suara Ustaz` → video **Fatihah tak betul v2** (100% suara ustaz, 48s)
 - Landing page: https://agrpublication.bcl.my/form/batal-solat-fatihah-1-imported
 
 **Primary text**
@@ -23,21 +44,24 @@ Maksudnya, ramai yang solat bertahun-tahun dengan bacaan yang tak pernah disemak
 
 📖 Buku Buat Ni Batal Solat Anda tunjuk 7 tempat bacaan Fatihah selalu tergelincir, ayat demi ayat. Ini baru 1 daripada 84 perkara yang membatalkan solat.
 
-🎁 RM29.90 sahaja (harga asal RM59.90) + FREE ebook 10 Doa
+🎁 RM29.90 sahaja (harga asal RM49.90) + FREE ebook 10 Doa
 🚚 COD sahaja: barang sampai, baru bayar.
 👉 Klik "Get Offer" sekarang
 ```
 
 **Headline**
-1. Offer RM29.90 (Harga Asal RM59.90)
+1. Offer RM29.90 (Harga Asal RM49.90)
 2. FREE Ebook 10 Doa
 3. COD Je, Barang Sampai Baru Bayar
 
 ---
 
 ## KEMPEN 2 — BACA FATIHAH DALAM HATI
-- Nama kempen: `BSA | Fatihah Dalam Hati`
-- Video: `projects/fatihah-dalam-hati/final.mp4` (ceramah + suara AI), `projects/fatihah-suara-ustaz/final.mp4` (100% suara ustaz)
+- Nama kempen: `BSA | Fatihah Dalam Hati | Sales`
+- Nama ad set: `MY | 25-65 | Adv+`
+- Iklan:
+  - `FDH-V1 Ceramah+AI` → video **Fatihah dalam hati** (ceramah + suara AI, 58s)
+  - `FDH-V2 Suara Ustaz` → video **Fatihah suara ustaz** (100% suara ustaz, 53s)
 - Landing page: https://agrpublication.bcl.my/form/baca-fatihah-dalam-hati-syed-imported
 
 **Primary text**
@@ -66,8 +90,12 @@ Maksudnya, ramai yang dah bertahun-tahun solat macam ni tanpa sedar. 💔
 ---
 
 ## KEMPEN 3 — MENANGIS BATAL SOLAT
-- Nama kempen: `BSA | Menangis Solat`
-- Video: `projects/menangis-solat/final.mp4` (motion graphic), `projects/menangis-ustaz/final.mp4` (animasi + suara ustaz), `projects/menangis-ustaz/final_video.mp4` (video ustaz + raw buku)
+- Nama kempen: `BSA | Menangis Solat | Sales`
+- Nama ad set: `MY | 25-65 | Adv+`
+- Iklan:
+  - `MS-V1 Motion AI` → video **Menangis solat** (motion graphic hijau-emas, 40s)
+  - `MS-V2 Animasi Ustaz` → video **Menangis animasi** (animasi kuning + suara ustaz, 40s)
+  - `MS-V3 Video Ustaz` → video **Menangis video ustaz** (ustaz + raw buku di tengah, 37s)
 - Landing page: https://agrpublication.bcl.my/form/menangis-ketika-solat-syed-imported
 
 **Primary text**
@@ -93,3 +121,13 @@ Ramai tak tahu batasnya, dan terus solat macam biasa. 💔
 2. 84 Perkara Batalkan Solat + FREE Ebook
 3. COD + FREE Ebook
 4. FREE Ebook 10 Doa
+
+---
+
+## Langkah cepat dalam Ads Manager
+1. **Create** → Sales → nama kempen → Advantage campaign budget **RM30/hari**.
+2. Ad set: Website · pixel **AGR ONPAY PUBLICATION** · Purchase · Malaysia · Advantage+ audience · Advantage+ placements.
+3. Ad: Page **Bookstore ilmiah** + IG @bookstore.ilmiah → Single video → pilih video dari Library.
+4. Tampal **primary text**, tambah semua **headline**, description, CTA **Get Offer**, URL landing page + URL parameters.
+5. Iklan kedua/ketiga: **Duplicate** iklan pertama → tukar video & nama iklan sahaja.
+6. Semak preview Reels/Feed → Publish.
