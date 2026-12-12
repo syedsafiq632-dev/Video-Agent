@@ -43,11 +43,17 @@ V = {
    dict(type='card', a=20.9, b=24.9, kind='no', title='BATAL', sub='Teresak sampai huruf rosak', verses=[dict(ar='مَالِكِ يَوْمِ الدِّينِ', at=21.4, shake=2)], stamp='BATAL!', stampAt=23.85, pose='sob')],
    raw=[(1, 227.1, 229.95, 7851, .3, COVER), (1, 230.05, 232.85, 7848, 0, ISI), (2, 33.2, 35.8, 7854, .5, 'PERKARA NO. 17'), (2, 53.9, 55.7, 7851, 1.0, 'CTA', 2.6)]),
 }
+# v2: konsep animasi berbeza (2B 3D huruf & gelombang suara, 3A kuiz, 3B 3D air mata)
+V['2b']['html'] = 'anim_2b.html'
+V['3b']['html'] = 'anim_3b.html'
+V['3a'] = dict(html='anim_3a.html', story=[(3, 1.9, 26.8)],
+   raw=[(1, 227.1, 229.95, 7851, .3, COVER), (1, 230.05, 232.85, 7848, 0, ISI), (2, 33.2, 35.8, 7854, .5, 'PERKARA NO. 17'), (3, 27.1, 28.5, 7855, .5, 'PERKARA NO. 18', .8), (2, 53.9, 55.7, 7851, 1.0, 'CTA', 2.6)])
 def run(*a): subprocess.run(a, check=True)
 def story_html(vid, B):
     c = V[vid]; dur = sum(b - a for _, a, b in c['story'])
-    cfg = dict(theme=c['theme'], header=c['header'], hdrSize=60, scenes=c['scenes'], dur=round(dur, 3))
-    s = open(f'{H}/engine.html').read().replace('../../node_modules', f'file://{ROOT}/node_modules').replace('/*CFG*/', json.dumps(cfg, ensure_ascii=False))
+    cfg = dict(theme=c.get('theme'), header=c.get('header'), hdrSize=60, scenes=c.get('scenes'), dur=round(dur, 3))
+    s = open(f'{H}/{c.get("html", "engine.html")}').read().replace('/*FONTS*/', open(f'{H}/fonts.css.txt').read())
+    s = s.replace('../../node_modules', f'file://{ROOT}/node_modules').replace('/*CFG*/', json.dumps(cfg, ensure_ascii=False))
     open(f'{B}/story.html', 'w').write(s); return f'{B}/story.html'
 def build(vid, prev=None):
     B = f'{H}/build/{vid}'; os.makedirs(f'{B}/ov', exist_ok=True); c = V[vid]

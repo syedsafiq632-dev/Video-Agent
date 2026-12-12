@@ -1,0 +1,107 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+/*FONTS*/
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins;color:#fff;background:radial-gradient(ellipse 90% 60% at 50% 35%,#6b2bd1 0%,#3b0f8a 55%,#1c0548 100%)}
+#rays{position:absolute;left:50%;top:40%;width:3000px;height:3000px;margin:-1500px 0 0 -1500px;background:repeating-conic-gradient(rgba(255,255,255,.05) 0 8deg,transparent 8deg 16deg)}
+.sp{position:absolute;width:14px;height:14px;background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.sc{position:absolute;inset:0;opacity:0}
+.c{position:absolute;left:0;right:0;text-align:center}
+.anton{font-family:Anton;letter-spacing:1px;line-height:1.05}
+#logo{position:absolute;top:60px;left:0;right:0;text-align:center}
+#logo span{display:inline-block;font-family:Anton;font-size:64px;padding:6px 40px;border-radius:20px;background:linear-gradient(#FFD84A,#FFAE00);color:#2a0a5e;box-shadow:0 8px 0 #b36b00,0 0 40px rgba(255,200,0,.5)}
+.card{position:absolute;left:60px;right:60px;background:#fff;color:#1d0a45;border-radius:40px;box-shadow:0 14px 0 #2a0a6e,0 30px 60px rgba(0,0,0,.35)}
+.opt{position:absolute;left:60px;right:60px;height:150px;border-radius:80px;display:flex;align-items:center;font-family:Anton;font-size:76px;padding-left:40px;color:#fff;overflow:hidden;box-shadow:0 10px 0 rgba(0,0,0,.35)}
+.opt .l{width:100px;height:100px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;margin-right:36px;font-size:60px}
+.opt .fill{position:absolute;left:0;top:0;bottom:0;background:rgba(255,255,255,.22);width:0}
+.opt .pc{position:absolute;right:50px;font-size:60px}
+.A{background:#ff3d8b}.A .l{color:#ff3d8b}.B{background:#18b4d8}.B .l{color:#18b4d8}.C{background:linear-gradient(90deg,#FFD84A,#FFAE00);color:#2a0a5e}.C .l{color:#d98a00}
+.tag{display:inline-block;font-family:Anton;font-size:70px;padding:4px 40px;border-radius:18px}
+.meter{position:absolute;left:100px;right:100px;height:70px;border-radius:40px;background:rgba(0,0,0,.35);border:5px solid rgba(255,255,255,.6);overflow:hidden}
+.meter i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:40px}
+.ml{position:absolute;left:100px;font-weight:800;font-size:36px;letter-spacing:2px;color:#e8dcff}
+.chip{position:absolute;left:90px;right:90px;height:150px;border-radius:30px;background:#fff;color:#1d0a45;display:flex;align-items:center;justify-content:center;font-family:Amiri;font-weight:700;font-size:72px;direction:rtl}
+.chip b{position:absolute;left:24px;direction:ltr;font-family:Poppins;font-weight:800;font-size:34px;padding:6px 20px;border-radius:30px;color:#fff}
+.verd{position:absolute;left:60px;right:60px;border-radius:36px;text-align:center;font-family:Anton;padding:20px 0 26px}
+</style></head><body>
+<div id="st">
+ <div id="rays"></div>
+ <div id="sps"></div>
+ <div id="logo"><span>KUIZ SOLAT</span></div>
+ <!-- scene 1: soalan -->
+ <div class="sc" id="s1">
+  <div class="card" id="q" style="top:200px;height:440px;padding:56px 60px 0">
+   <div style="font-weight:800;font-size:34px;color:#8a5cf0;letter-spacing:3px">SOALAN</div>
+   <div id="qt" style="font-weight:800;font-size:56px;line-height:1.25;margin-top:10px"></div>
+   <div id="qb" class="anton" style="font-size:100px;color:#ff3d8b;margin-top:16px">BATAL ATAU TAK?</div>
+  </div>
+  <svg id="tm" width="190" height="190" viewBox="0 0 100 100" style="position:absolute;right:40px;top:140px">
+   <circle cx="50" cy="50" r="44" fill="#2a0a6e" stroke="#fff" stroke-width="5"/><circle id="tmr" cx="50" cy="50" r="36" fill="none" stroke="#FFD84A" stroke-width="10" stroke-dasharray="226" stroke-dashoffset="0" transform="rotate(-90 50 50)"/>
+   <text id="tmn" x="50" y="64" text-anchor="middle" font-family="Anton" font-size="40" fill="#fff">3</text></svg>
+  <div class="opt A" id="oA" style="top:700px"><div class="fill" id="fA"></div><div class="l">A</div>BATAL<span class="pc" id="pA">0%</span></div>
+  <div class="opt B" id="oB" style="top:880px"><div class="fill" id="fB"></div><div class="l">B</div>TAK BATAL<span class="pc" id="pB">0%</span></div>
+  <div class="opt C" id="oC" style="top:1060px"><div class="l">C</div>TENGOK JENIS!</div>
+  <div class="c" id="ans" style="top:1235px"><span class="tag" style="background:#fff;color:#2a0a5e;font-size:54px">✓ JAWAPAN: BERGANTUNG JENIS MENANGIS</span></div>
+ </div>
+ <!-- scene 2: jenis 1 -->
+ <div class="sc" id="s2">
+  <div class="c" style="top:200px"><span class="tag" id="j1" style="background:#18b4d8">JENIS 1</span></div>
+  <div class="c anton" id="j1t" style="top:310px;font-size:120px">MENANGIS SEDIKIT</div>
+  <div class="ml" style="top:470px">TAHAP TANGISAN</div>
+  <div class="meter" id="m1" style="top:520px"><i id="m1f" style="background:linear-gradient(90deg,#3ee07a,#a6f04a)"></i></div>
+  <div class="chip" id="c1" style="top:650px">مَالِكِ يَوْمِ الدِّينِ<b style="background:#1faa5a">✓ jelas</b></div>
+  <div class="chip" id="c2" style="top:830px;font-size:58px">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ<b style="background:#1faa5a">✓ jelas</b></div>
+  <div class="verd" id="v1" style="top:1040px;background:#1faa5a;box-shadow:0 12px 0 #0d6b35"><div style="font-size:120px">✓ TAK BATAL</div><div style="font-family:Poppins;font-weight:800;font-size:44px">Sedikit · dimaafkan</div></div>
+ </div>
+ <!-- scene 3: jenis 2 -->
+ <div class="sc" id="s3">
+  <div id="flash" style="position:absolute;inset:0;background:#ff1f4b;opacity:0"></div>
+  <div class="c" style="top:200px"><span class="tag" id="j2" style="background:#ff3d8b">JENIS 2</span></div>
+  <div class="c anton" id="j2t" style="top:310px;font-size:120px">TERESAK-ESAK</div>
+  <div class="ml" style="top:470px">TAHAP TANGISAN</div>
+  <div class="meter" id="m2" style="top:520px"><i id="m2f" style="background:linear-gradient(90deg,#ffb02e,#ff1f4b)"></i></div>
+  <div class="chip" id="c3" style="top:650px;background:#ffe1ea">مَالِكِ يَوْمِ الدِّينِ<b style="background:#ff1f4b">✗ rosak</b></div>
+  <div class="verd" id="v2" style="top:880px;background:#ff1f4b;box-shadow:0 12px 0 #8a0022"><div style="font-size:150px">✗ BATAL!</div><div style="font-family:Poppins;font-weight:800;font-size:44px">Huruf & sebutan rosak</div></div>
+ </div>
+</div>
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+const DUR=24.9, tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+let seed=3;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+for(let i=0;i<40;i++){const d=document.createElement('div');d.className='sp';d.style.left=rnd()*1060+'px';d.style.top=rnd()*1900+'px';const s=.6+rnd()*1.6;d.style.transform=`scale(${s})`;$('#sps').appendChild(d);
+ tl.fromTo(d,{opacity:.1},{opacity:.9,duration:.6+rnd(),yoyo:true,repeat:30,ease:'sine.inOut'},rnd()*2);}
+tl.to('#rays',{rotation:120,duration:DUR,ease:'none'},0);
+const pop={scale:.3,opacity:0,duration:.5,ease:'back.out(2.2)'},up={y:60,opacity:0,duration:.45,ease:'power3.out'};
+const show=(id,a,b)=>{tl.to(id,{opacity:1,duration:.2},a);tl.to(id,{opacity:0,duration:.25},b-.25);};
+tl.from('#logo span',{y:-150,duration:.6,ease:'bounce.out'},0);
+// s1
+show('#s1',0,8.7);
+tl.from('#q',{scale:.6,opacity:0,duration:.5,ease:'back.out(1.8)'},.05);
+const Q='Menangis masa solat sebab teringat dosa yang banyak...';const qt=$('#qt');
+[...Q].forEach((ch,i)=>{const s=document.createElement('span');s.textContent=ch;s.style.opacity=0;qt.appendChild(s);tl.set(s,{opacity:1},.3+i*(2.9/Q.length));});
+tl.from('#qb',{scale:2,opacity:0,duration:.4,ease:'power4.out'},3.2);
+tl.from('#oA',{x:-1100,duration:.5,ease:'power3.out'},.9).from('#oB',{x:1100,duration:.5,ease:'power3.out'},1.1).from('#tm',pop,1.0);
+tl.to('#tmr',{attr:{'stroke-dashoffset':226},duration:3,ease:'none'},1.3);
+['3','2','1','0'].forEach((n,i)=>tl.set('#tmn',{textContent:n},1.3+i));tl.to('#tm',{scale:1.2,yoyo:true,repeat:1,duration:.15},4.3);
+const pa={a:0,b:0};tl.to(pa,{a:47,b:53,duration:1.6,ease:'power2.out',onUpdate:()=>{$('#pA').textContent=Math.round(pa.a)+'%';$('#pB').textContent=Math.round(pa.b)+'%';$('#fA').style.width=pa.a+'%';$('#fB').style.width=pa.b+'%';}},2.4);
+tl.to('#oA,#oB',{filter:'grayscale(1)',opacity:.45,scale:.94,duration:.4},4.5);
+tl.from('#oC',{scale:0,opacity:0,duration:.55,ease:'back.out(2.4)'},5.2).to('#oC',{boxShadow:'0 0 60px 10px rgba(255,216,74,.9)',yoyo:true,repeat:5,duration:.3},5.7);
+tl.from('#ans',pop,6.7);
+// s2
+show('#s2',8.7,20.9);
+tl.from('#j1',pop,8.75).from('#j1t',up,9.0).from('#m1',{scaleX:0,duration:.4},9.3).to('#m1f',{width:'24%',duration:.6},9.6);
+for(let t=10.2;t<20.8;t+=.4)tl.to('#m1f',{width:(18+rnd()*12)+'%',duration:.35,ease:'sine.inOut'},t);
+tl.from('#c1',{x:1100,duration:.5,ease:'back.out(1.4)'},10.2).from('#c1 b',pop,11.6);
+tl.from('#c2',{x:-1100,duration:.5,ease:'back.out(1.4)'},14.3).from('#c2 b',pop,17.4);
+tl.from('#v1',{scale:2.5,opacity:0,duration:.4,ease:'power4.out'},19.75).to('#v1',{scale:1.05,yoyo:true,repeat:3,duration:.12},20.15);
+// s3
+show('#s3',20.9,DUR+1);
+tl.from('#j2',pop,20.95).from('#j2t',up,21.1).from('#m2',{scaleX:0,duration:.3},21.0).to('#m2f',{width:'96%',duration:.5,ease:'power2.out'},21.2);
+tl.to('#m2',{x:8,yoyo:true,repeat:40,duration:.05},21.6).to('#j2t',{x:-6,yoyo:true,repeat:30,duration:.05},21.6);
+tl.from('#c3',{scale:0,duration:.4,ease:'back.out(2)'},21.4).to('#c3',{x:14,rotation:1.5,yoyo:true,repeat:24,duration:.05},21.9).to('#c3',{filter:'blur(3px)',duration:.6},22.3).from('#c3 b',pop,22.6);
+tl.to('#flash',{opacity:.55,duration:.08},23.85).to('#flash',{opacity:0,duration:.4},23.95);
+tl.from('#v2',{scale:3,opacity:0,rotation:-8,duration:.35,ease:'power4.in'},23.85).to('#v2',{x:10,yoyo:true,repeat:5,duration:.05},24.2);
+tl.set({},{},DUR);
+window.__seek=t=>{tl.seek(t,false);};window.__dur=DUR;window.__seek(0);
+</script></body></html>

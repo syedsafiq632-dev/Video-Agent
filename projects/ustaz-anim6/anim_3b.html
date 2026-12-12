@@ -1,0 +1,109 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+/*FONTS*/
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#030a18}
+#gl{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0;font-family:Poppins;color:#fff;perspective:1400px}
+.sc{position:absolute;inset:0;opacity:0}
+.c{position:absolute;left:0;right:0;text-align:center}
+.anton{font-family:Anton;letter-spacing:1px;line-height:1.03;text-shadow:0 6px 30px rgba(0,0,0,.7)}
+.pill{display:inline-block;padding:10px 36px;border-radius:50px;background:#8fd3ff;color:#031228;font-weight:800;font-size:42px;letter-spacing:2px}
+.gold{color:#FFC21A;text-shadow:0 0 40px rgba(255,194,26,.5)}
+.glass{position:absolute;left:80px;right:80px;border-radius:36px;background:rgba(160,210,255,.14);border:3px solid rgba(180,225,255,.55);backdrop-filter:blur(6px);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.ar{font-family:Amiri;font-weight:700;direction:rtl}
+.verd{display:inline-block;font-family:Anton;font-size:120px;padding:4px 50px;border-radius:26px}
+.lab{position:absolute;font-family:Anton;font-size:60px;padding:2px 26px;border-radius:14px}
+</style></head><body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="ui">
+ <div class="sc" id="s1">
+  <div class="c" style="top:150px"><span class="pill" id="s1p">MENANGIS KETIKA SOLAT</span></div>
+  <div class="c anton" id="s1a" style="top:250px;font-size:120px">SEBAB INGAT DOSA</div>
+  <div class="c anton gold" id="s1b" style="top:390px;font-size:190px">BATAL TAK?</div>
+ </div>
+ <div class="sc" id="s2">
+  <div class="c" style="top:150px"><span class="pill" id="s2p">JAWAPANNYA</span></div>
+  <div class="c anton" id="s2a" style="top:250px;font-size:110px">TENGOK</div>
+  <div class="c anton gold" id="s2b" style="top:370px;font-size:150px">JENIS MENANGIS</div>
+  <div class="lab" id="l1" style="left:150px;top:620px;background:#3ee07a;color:#03220f">SEDIKIT</div>
+  <div class="lab" id="l2" style="right:130px;top:620px;background:#ff4b5c">TERESAK</div>
+ </div>
+ <div class="sc" id="s3">
+  <div class="c" style="top:150px"><span class="pill" id="s3p" style="background:#3ee07a">MENANGIS SEDIKIT</span></div>
+  <div class="glass" id="g1" style="top:260px;height:330px">
+   <div class="ar c" id="a1" style="top:50px;font-size:96px">مَالِكِ يَوْمِ الدِّينِ</div>
+   <div class="ar c" id="a2" style="top:60px;font-size:74px">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ</div>
+   <div class="c" style="top:235px;font-size:40px;font-weight:800;color:#bfffd6">✓ Sebutan masih jelas</div>
+  </div>
+  <div class="c" id="v1" style="top:660px"><span class="verd" style="background:#1faa5a;box-shadow:0 10px 0 #0d6b35">✓ TAK BATAL</span></div>
+ </div>
+ <div class="sc" id="s4">
+  <div id="fl" style="position:absolute;inset:0;background:#ff1f3b;opacity:0"></div>
+  <div class="c" style="top:150px"><span class="pill" id="s4p" style="background:#ff4b5c;color:#fff">TERESAK-ESAK</span></div>
+  <div class="glass" id="g2" style="top:260px;height:330px;background:rgba(255,60,80,.18);border-color:rgba(255,120,130,.7)">
+   <div class="ar c" id="a3" style="top:50px;font-size:96px">مَالِكِ يَوْمِ الدِّينِ</div>
+   <div class="c" style="top:235px;font-size:40px;font-weight:800;color:#ffc2c8">✗ Huruf jadi rosak</div>
+  </div>
+  <div class="c" id="v2" style="top:660px"><span class="verd" style="background:#ff1f3b;box-shadow:0 10px 0 #7a0016;font-size:160px">✗ BATAL!</span></div>
+ </div>
+</div>
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script type="module">
+import * as THREE from '../../node_modules/three/build/three.module.min.js';
+await document.fonts.load('700 100px Amiri'); await document.fonts.ready;
+const DUR=24.9;
+const R=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(1080,1920,false);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x030a18);scene.fog=new THREE.Fog(0x030a18,9,26);
+const cam=new THREE.PerspectiveCamera(50,1080/1920,.1,100);
+scene.add(new THREE.AmbientLight(0x6688aa,.6));
+const moon=new THREE.DirectionalLight(0xcfe6ff,2.2);moon.position.set(-2,6,-5);scene.add(moon);
+const pl=new THREE.PointLight(0x5fc8ff,38,16);pl.position.set(0,3,3);scene.add(pl);
+const warm=new THREE.PointLight(0xffc21a,0,14);warm.position.set(0,2.5,1);scene.add(warm);
+// moon disc + stars
+const md=new THREE.Mesh(new THREE.CircleGeometry(.8,48),new THREE.MeshBasicMaterial({color:0xeaf4ff,fog:false}));md.position.set(3.4,3.4,-16);scene.add(md);
+let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+{const g=new THREE.BufferGeometry(),p=[];for(let i=0;i<500;i++)p.push((rnd()-.5)*50,4+rnd()*20,-14-rnd()*6);g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
+ scene.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xbfd8ff,size:.07,fog:false})));}
+// water
+const N=150,SZ=22;const wg=new THREE.PlaneGeometry(SZ,SZ,N,N);wg.rotateX(-Math.PI/2);
+const wm=new THREE.MeshPhongMaterial({color:0x0b2a4c,specular:0x9fd6ff,shininess:90,emissive:0x02081a});const water=new THREE.Mesh(wg,wm);scene.add(water);
+const pos=wg.attributes.position;const X=new Float32Array(pos.count),Z=new Float32Array(pos.count);for(let i=0;i<pos.count;i++){X[i]=pos.getX(i);Z[i]=pos.getZ(i);}
+// drops: [tHit,x,z,A,size]
+const E=[[1.25,0,1,.5,1.7],[2.7,-1.6,2,.12,.6],[3.5,1.8,0,.12,.6],[6.9,-1.9,2.2,.12,.7],[7.5,1.9,2.2,.45,1.5]];
+for(let t=9.4;t<20.8;t+=1.55)E.push([t,(rnd()-.5)*4,rnd()*3,.1,.55]);
+for(let t=21.0;t<24.9;t+=.2)E.push([t,(rnd()-.5)*5,rnd()*3.5-.5,.28,1.0+rnd()*.5]);
+const prof=[];for(let i=0;i<=30;i++){const th=Math.PI*(1-i/30);prof.push(new THREE.Vector2(Math.sin(th)*Math.sin(th/2)*.9,Math.cos(th)));}
+const dg=new THREE.LatheGeometry(prof,32);const dm=new THREE.MeshPhongMaterial({color:0xa8dcff,emissive:0x1a4f8a,specular:0xffffff,shininess:140,transparent:true,opacity:.92});
+const drops=E.map(e=>{const m=new THREE.Mesh(dg,dm);m.scale.setScalar(.22*e[4]);scene.add(m);return m;});
+const S={storm:0,shake:0,red:0,camY:7,warm:0};
+const sky=new THREE.Color(0x030a18),skyR=new THREE.Color(0x2a0610);
+function draw(t){
+  for(let i=0;i<pos.count;i++){const x=X[i],z=Z[i];
+    let h=.035*Math.sin(x*1.3+t*1.1)+.03*Math.sin(z*1.7-t*.8)+S.storm*.16*Math.sin(x*2.1+t*4.2)*Math.sin(z*1.8-t*3.4);
+    for(const e of E){const a=t-e[0];if(a<0||a>6)continue;const dx=x-e[1],dz=z-e[2];const r=Math.sqrt(dx*dx+dz*dz);const d=r-2.4*a;if(d>1.5||d<-6)continue;
+      h+=e[3]*Math.exp(-.75*a)*Math.exp(-d*d*.9)*Math.cos(d*5.5)*(1/(1+r*.35));}
+    pos.setY(i,h);}
+  pos.needsUpdate=true;wg.computeVertexNormals();
+  E.forEach((e,k)=>{const m=drops[k],a=e[0]-t;if(a<0||a>1.0){m.visible=false;return;}m.visible=true;const f=a/1.0;m.position.set(e[1],.15+8*f*f,e[2]);m.scale.set(.22*e[4]*(1-.15*f),.22*e[4]*(1+.25*f),.22*e[4]*(1-.15*f));});
+  const sh=S.shake*(.08*Math.sin(t*61)+.05*Math.sin(t*47));
+  cam.position.set(Math.sin(t*.15)*1.2+sh,S.camY+sh*.6,9.5);cam.lookAt(0,1.6,-1.5);
+  scene.background.copy(sky).lerp(skyR,S.red);scene.fog.color.copy(scene.background);
+  wm.color.setRGB(.043+.25*S.red,.165-.1*S.red,.3-.2*S.red);warm.intensity=S.warm*40;
+  R.render(scene,cam);
+}
+const tl=gsap.timeline({paused:true});
+const pop={scale:.3,opacity:0,duration:.5,ease:'back.out(2.2)'},flip={rotationX:-90,opacity:0,duration:.55,ease:'back.out(1.6)',transformOrigin:'50% 100%'},slam={scale:2.2,opacity:0,duration:.4,ease:'power4.out'};
+const show=(id,a,b)=>{tl.to(id,{opacity:1,duration:.2},a);tl.to(id,{opacity:0,duration:.25},b-.25);};
+tl.to(S,{camY:4.6,duration:3,ease:'power2.out'},0);
+show('#s1',0,4.3);tl.from('#s1p',pop,.1).from('#s1a',flip,.4).from('#s1b',slam,1.9).to('#s1b',{x:10,yoyo:true,repeat:5,duration:.05},2.3);
+show('#s2',4.3,8.7);tl.from('#s2p',pop,4.35).from('#s2a',flip,4.8).from('#s2b',slam,5.3).from('#l1',pop,6.7).from('#l2',pop,7.3);
+show('#s3',8.7,20.9);tl.from('#s3p',pop,8.75).from('#g1',{y:60,opacity:0,rotationX:30,duration:.6,ease:'power3.out'},9.0);
+tl.set('#a1,#a2',{opacity:0},0).fromTo('#a1',{opacity:0,scale:.6},{opacity:1,scale:1,duration:.45,ease:'back.out(2)'},10.2).to('#a1',{opacity:0,duration:.25},14.05).fromTo('#a2',{opacity:0,scale:.6},{opacity:1,scale:1,duration:.45,ease:'back.out(2)'},14.3);
+tl.to('#g1',{y:-10,yoyo:true,repeat:10,duration:.55,ease:'sine.inOut'},9.6);
+tl.to(S,{warm:1,duration:.6},19.6).from('#v1',{scale:2.6,opacity:0,duration:.4,ease:'power4.out'},19.75).to(S,{warm:0,duration:.3},20.6);
+show('#s4',20.9,DUR+1);tl.to(S,{storm:1,shake:1,red:.6,duration:.8},20.95).from('#s4p',pop,20.95).from('#g2',{scale:.6,opacity:0,duration:.4,ease:'back.out(2)'},21.1);
+tl.from('#a3',{opacity:0,duration:.3},21.4).to('#g2',{x:14,rotation:1.2,yoyo:true,repeat:40,duration:.05},21.8).to('#a3',{filter:'blur(4px)',duration:.8},22.2);
+tl.to('#fl',{opacity:.5,duration:.08},23.85).to('#fl',{opacity:0,duration:.4},23.95).from('#v2',{scale:3,opacity:0,rotation:-8,duration:.35,ease:'power4.in'},23.85).to('#v2',{x:10,yoyo:true,repeat:5,duration:.05},24.2);
+tl.set({},{},DUR);
+window.__seek=t=>{tl.seek(t,false);draw(t);};window.__seek(0);window.__dur=DUR;
+</script></body></html>

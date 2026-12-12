@@ -2,9 +2,9 @@
 const { chromium } = require('playwright'); const { spawn } = require('child_process');
 (async () => {
   const [html, mode, dir, ts] = process.argv.slice(2);
-  const b = await chromium.launch({ args: ['--allow-file-access-from-files'] });
+  const b = await chromium.launch({ args: ['--allow-file-access-from-files', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
-  await p.goto('file://' + html); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(500);
+  p.on('pageerror', e => console.error('PAGEERR', e.message)); await p.goto('file://' + html); await p.waitForFunction(() => window.__dur !== undefined, null, { timeout: 60000 }); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(500);
   if (mode === 'preview') {
     for (const t of ts.split(',').map(Number)) { await p.evaluate(t => window.__seek(t), t); await p.screenshot({ path: `${dir}/st_${t}.png` }); }
   } else {
