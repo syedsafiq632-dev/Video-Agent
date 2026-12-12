@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(../../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Amiri;font-weight:700;src:url(../../node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff2)}
+:root{--y:#FFC21A;--ink:#151515;--cream:#FFF7E3;--g:#1E9E5A;--r:#D7352B}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins;color:var(--ink);
+  background:radial-gradient(ellipse 80% 55% at 50% 48%,#FFF1C4 0%,#FFD860 55%,#F5B514 100%)}
+#arch{position:absolute;left:50%;top:330px;width:900px;margin-left:-450px;opacity:.16}
+.scene{position:absolute;inset:0;opacity:0}
+.c{position:absolute;left:0;right:0;text-align:center}
+.anton{font-family:Anton;letter-spacing:1px;line-height:1}
+.pill{display:inline-block;padding:10px 34px;border-radius:50px;background:var(--ink);color:var(--y);font-weight:800;font-size:40px;letter-spacing:2px}
+.tag{display:inline-block;font-family:Anton;color:var(--ink);background:var(--y);padding:6px 40px;border-radius:18px;border:6px solid var(--ink);box-shadow:0 10px 0 var(--ink)}
+.card{position:absolute;left:70px;right:70px;border-radius:40px;background:#fff;box-shadow:0 24px 50px rgba(90,60,0,.25);overflow:hidden}
+.card .hd{height:130px;display:flex;align-items:center;justify-content:center;gap:24px;font-family:Anton;font-size:84px;color:#fff;letter-spacing:2px}
+.ok .hd{background:var(--g)} .no .hd{background:var(--r)}
+.ar{font-family:Amiri;font-weight:700;direction:rtl;color:var(--ink);line-height:1.5}
+.verse{position:absolute;left:40px;right:40px;text-align:center;border-radius:28px;background:var(--cream);padding:14px 10px}
+.stamp{position:absolute;font-family:Anton;border:8px solid;border-radius:20px;padding:4px 34px;transform:rotate(-8deg);background:rgba(255,255,255,.92)}
+#hdr{position:absolute;left:0;right:0;top:60px;text-align:center}
+.bar{position:absolute;bottom:0;width:26px;border-radius:13px;background:var(--r)}
+</style></head><body>
+<div id="stage">
+  <svg id="arch" viewBox="0 0 900 1000"><path d="M60 1000V430C60 220 250 90 450 20c200 70 390 200 390 410v570" fill="none" stroke="#7a5200" stroke-width="22"/><path d="M180 1000V470c0-140 120-240 270-300 150 60 270 160 270 300v530" fill="none" stroke="#7a5200" stroke-width="12"/></svg>
+
+  <!-- persistent small header (after hook) -->
+  <div id="hdr"><span class="anton" style="font-size:60px">MENANGIS KETIKA SOLAT</span> <span class="tag anton" style="font-size:54px;padding:0 24px;border-width:5px;box-shadow:0 6px 0 var(--ink)">BATAL KE?</span></div>
+
+  <!-- character (shared) -->
+  <svg id="man" width="560" height="760" viewBox="0 0 280 380" style="position:absolute;left:260px;top:640px">
+    <ellipse cx="140" cy="372" rx="120" ry="10" fill="rgba(90,60,0,.25)"/>
+    <rect x="40" y="352" width="200" height="22" rx="6" fill="#2E6B4F"/><rect x="50" y="357" width="180" height="12" rx="4" fill="none" stroke="#F3D9A0" stroke-width="2"/>
+    <path d="M78 352 L92 170 Q140 140 188 170 L202 352 Z" fill="#F7F5EF" stroke="#151515" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M120 165 L140 200 L160 165" fill="none" stroke="#151515" stroke-width="4"/>
+    <path d="M100 215 Q140 240 180 215 Q186 236 172 246 Q140 262 108 246 Q94 236 100 215Z" fill="#F7F5EF" stroke="#151515" stroke-width="5"/>
+    <ellipse cx="128" cy="232" rx="16" ry="11" fill="#E9B98F" stroke="#151515" stroke-width="4"/><ellipse cx="152" cy="232" rx="16" ry="11" fill="#E9B98F" stroke="#151515" stroke-width="4"/>
+    <circle cx="140" cy="110" r="52" fill="#E9B98F" stroke="#151515" stroke-width="5"/>
+    <path d="M88 96 Q90 52 140 50 Q190 52 192 96 Z" fill="#fff" stroke="#151515" stroke-width="5"/>
+    <g id="brows" fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round"><path d="M110 100 L126 95"/><path d="M170 100 L154 95"/></g>
+    <g fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round"><path d="M110 114 Q118 120 126 114"/><path d="M154 114 Q162 120 170 114"/></g>
+    <path id="mouth" d="M128 140 Q140 134 152 140" fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round"/>
+    <path id="tear1" d="M122 122 q-5 9 0 13 q5 -4 0 -13z" fill="#5BC0F0" stroke="#2E86B8" stroke-width="1.5"/>
+    <path id="tear2" d="M162 122 q-5 9 0 13 q5 -4 0 -13z" fill="#5BC0F0" stroke="#2E86B8" stroke-width="1.5"/>
+  </svg>
+
+  <!-- S1 hook -->
+  <div class="scene" id="s1">
+    <div class="c" id="s1p" style="top:80px"><span class="pill">SOALAN LAZIM</span></div>
+    <div class="c anton" id="s1a" style="top:165px;font-size:120px;color:var(--ink)">MENANGIS</div>
+    <div class="c anton" id="s1b" style="top:290px;font-size:96px;color:var(--ink)">KETIKA SOLAT</div>
+    <div class="c" id="s1c" style="top:405px"><span class="tag" style="font-size:100px">BATAL KE?</span></div>
+  </div>
+
+  <!-- S2 answer -->
+  <div class="scene" id="s2">
+    <div class="c" id="s2p" style="top:230px"><span class="pill" style="background:var(--g);color:#fff">JAWAPANNYA</span></div>
+    <div class="c anton" id="s2a" style="top:330px;font-size:96px">TENGOK <span style="background:var(--ink);color:var(--y);padding:0 18px;border-radius:12px">JENIS</span> MENANGIS</div>
+    <div class="c" id="s2b" style="top:470px"><span class="pill" style="background:#fff;color:var(--ink);font-size:46px;border:4px solid var(--g)">Menangis sedikit = <b style="color:var(--g)">TAK BATAL</b></span></div>
+  </div>
+
+  <!-- S3 tak batal -->
+  <div class="scene" id="s3">
+    <div class="card ok" id="c3" style="top:220px;height:500px">
+      <div class="hd">✓ TAK BATAL</div>
+      <div class="c" style="top:160px;font-size:44px;font-weight:800">Menangis sedikit, bacaan tetap jelas</div>
+      <div class="verse ar" id="v1" style="top:240px;font-size:92px">مَالِكِ يَوْمِ الدِّينِ</div>
+      <div class="verse ar" id="v2" style="top:240px;font-size:76px">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ</div>
+    </div>
+    <div class="stamp" id="st3" style="left:600px;top:1240px;font-size:80px;color:var(--g);border-color:var(--g)">DIMAAFKAN</div>
+  </div>
+
+  <!-- S4 batal -->
+  <div class="scene" id="s4">
+    <div class="card no" id="c4" style="top:220px;height:500px">
+      <div class="hd">✗ BATAL</div>
+      <div class="c" style="top:160px;font-size:44px;font-weight:800">Teresak sampai terkeluar bunyi huruf</div>
+      <div class="verse ar" id="v3" style="top:240px;font-size:92px;background:#FDE3E0">مَالِكِ يَوْمِ الدِّينِ</div>
+    </div>
+    <div id="wave" style="position:absolute;left:70px;top:960px;width:180px;height:160px"></div>
+    <div class="stamp" id="st4" style="left:620px;top:1240px;font-size:96px;color:var(--r);border-color:var(--r)">BATAL!</div>
+  </div>
+
+  
+</div>
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+const W=document.getElementById('wave');for(let i=0;i<5;i++){const b=document.createElement('div');b.className='bar';b.style.left=(i*38)+'px';b.style.height='40px';W.appendChild(b);}
+const D=24.9;
+const tl=gsap.timeline({paused:true});
+const up={y:60,opacity:0,duration:.45,ease:'power3.out'}, pop={scale:.3,opacity:0,duration:.5,ease:'back.out(2.2)'};
+const show=(id,a,b)=>{tl.to(id,{opacity:1,duration:.25},a);tl.to(id,{opacity:0,duration:.25},b-.25);};
+gsap.set('#tear1,#tear2',{opacity:0,transformOrigin:'50% 0%'});gsap.set('#hdr',{opacity:0});
+// character entrance
+tl.from('#man',{y:300,opacity:0,duration:.7,ease:'back.out(1.4)'},0.05);
+const cry=(t0,n,big)=>{for(let k=0;k<n;k++){['#tear1','#tear2'].forEach((id,j)=>{const t=t0+k*1.1+j*.4;
+  tl.fromTo(id,{opacity:0,y:0,scale:.6},{opacity:1,scale:big?1.5:1,duration:.2},t).to(id,{y:big?70:46,duration:.8,ease:'power1.in'},t+.2).to(id,{opacity:0,duration:.15},t+.85);});}};
+cry(.9,3,false);
+// S1 0-4.3
+show('#s1',0,4.3);
+tl.from('#s1p',pop,.1).from('#s1a',up,.3).from('#s1b',up,.6).from('#s1c',{scale:2,opacity:0,duration:.4,ease:'power4.out'},1.3);
+tl.to('#s1c',{x:10,yoyo:true,repeat:5,duration:.05},1.7);
+// header + man move down for later scenes
+tl.to('#hdr',{opacity:1,duration:.3},4.3);
+// S2 4.3-8.6
+show('#s2',4.3,8.6);
+tl.from('#s2p',pop,4.4).from('#s2a',up,5.4).from('#s2b',pop,6.7);
+tl.to('#man',{scale:.9,y:40,duration:.5},4.3);
+// S3 8.6-20.9
+show('#s3',8.6,20.9);
+tl.from('#c3',{y:-80,opacity:0,duration:.5,ease:'power3.out'},8.65);
+gsap.set('#v2',{opacity:0});
+tl.from('#v1',{scale:.6,opacity:0,duration:.5,ease:'back.out(2)'},10.2);
+tl.to('#v1',{opacity:0,duration:.3},14.0).to('#v2',{opacity:1,duration:.4},14.25).from('#v2',{scale:.6,duration:.5,ease:'back.out(2)'},14.25);
+cry(10.3,8,false);
+tl.from('#st3',{scale:3,opacity:0,duration:.35,ease:'power4.in'},19.75);
+// S4 20.9-24.9
+show('#s4',20.9,24.9);
+tl.from('#c4',{y:-80,opacity:0,duration:.5,ease:'power3.out'},20.95);
+tl.from('#v3',{scale:.6,opacity:0,duration:.4,ease:'back.out(2)'},21.4).to('#v3',{x:12,yoyo:true,repeat:21,duration:.05},22.0);
+tl.to('#mouth',{attr:{d:'M126 144 Q140 128 154 144 Q140 152 126 144Z'},duration:.2},21.4);
+tl.to('#man',{x:8,yoyo:true,repeat:15,duration:.07},22.0);
+cry(21.4,3,true);
+document.querySelectorAll('#wave .bar').forEach((b,i)=>{tl.to(b,{height:150,yoyo:true,repeat:9,duration:.11+i*.02,ease:'sine.inOut'},21.9+i*.03);});
+tl.from('#st4',{scale:3,opacity:0,duration:.35,ease:'power4.in'},23.85);
+tl.to('#st4',{x:8,yoyo:true,repeat:5,duration:.05},24.2);
+tl.set({},{},D);
+const MAP=[[0,0],[6.3,4.3],[10.9,8.6],[18.6,20.9],[24.4,24.9]];
+const remap=t=>{for(let i=1;i<MAP.length;i++){const[a,x]=MAP[i-1],[b,y]=MAP[i];if(t<=b)return x+(t-a)*(y-x)/(b-a);}return 24.9;};
+window.__seek=t=>{tl.seek(remap(t),false);};window.__dur=24.4;window.__seek(0);
+if(!navigator.webdriver)tl.play();
+</script></body></html>

@@ -1,2 +1,5 @@
 build/
 
+build_ai/
+build_video/
+vo_ai/*.mp3
