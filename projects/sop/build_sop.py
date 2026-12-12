@@ -85,7 +85,7 @@ out.append('''<div class="page"><div class="cover"><div style="font-weight:800;l
 <h1 style="margin-top:4mm">5 JENIS VIDEO<br>BUKU "BUAT NI BATAL<br>SOLAT ANDA"</h1>
 <div class="sub">Panduan jenis video, struktur dan bahan yang perlu disediakan — berdasarkan video yang telah dihasilkan.</div>
 <div style="margin-top:10mm;font-size:10.5pt;line-height:1.9">''' + ''.join(f'<div><span class="k" style="width:9mm;height:9mm;font-size:15pt;margin-right:3mm">{s["k"]}</span><b>{E(s["name"])}</b> — {E(s["tag"])}</div>' for s in SOPS) +
-'''</div><div style="margin-top:12mm;font-size:9pt">DRAF UNTUK SEMAKAN</div></div></div>''')
+'''</div><div style="margin-top:12mm;font-size:9pt">VERSI 1.0 · DISEMBER 2026</div></div></div>''')
 # ringkasan / pilih jenis
 out.append('''<div class="page"><div class="hd"><h2>CARA PILIH JENIS VIDEO</h2></div>
 <table><tr><th>Jenis</th><th>Suara</th><th>Visual</th><th>Bahan wajib</th><th>Sesuai bila</th></tr>
