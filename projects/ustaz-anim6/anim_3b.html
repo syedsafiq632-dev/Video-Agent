@@ -60,7 +60,7 @@ const moon=new THREE.DirectionalLight(0xcfe6ff,2.2);moon.position.set(-2,6,-5);s
 const pl=new THREE.PointLight(0x5fc8ff,38,16);pl.position.set(0,3,3);scene.add(pl);
 const warm=new THREE.PointLight(0xffc21a,0,14);warm.position.set(0,2.5,1);scene.add(warm);
 // moon disc + stars
-const md=new THREE.Mesh(new THREE.CircleGeometry(.8,48),new THREE.MeshBasicMaterial({color:0xeaf4ff,fog:false}));md.position.set(3.4,3.4,-16);scene.add(md);
+const md=new THREE.Mesh(new THREE.CircleGeometry(.8,48),new THREE.MeshBasicMaterial({color:0xeaf4ff,fog:false}));md.visible=false;
 let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
 {const g=new THREE.BufferGeometry(),p=[];for(let i=0;i<500;i++)p.push((rnd()-.5)*50,4+rnd()*20,-14-rnd()*6);g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
  scene.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xbfd8ff,size:.07,fog:false})));}
