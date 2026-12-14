@@ -84,7 +84,16 @@ def build(v, prev=None):
         run('ffmpeg', '-v', 'error', '-y', '-ss', str(a), '-t', str(ln), '-i', SRC, '-af', f'aresample=44100,afade=t=in:d=0.03,afade=t=out:st={ln - .06}:d=0.06', '-ac', '2', o)
     open(f'{B}/al.txt', 'w').write(''.join(f"file '{x}'\n" for x in parts))
     run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{B}/al.txt', '-af', f'apad,atrim=0:{dur},loudnorm=I=-14:TP=-1.5', '-ar', '44100', f'{B}/audio.wav')
-    run('ffmpeg', '-v', 'error', '-y', '-i', f'{B}/story.mp4', '-i', f'{B}/audio.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{H}/khusyuk-{v}.mp4')
+    mix(v, B, dur)
+def mix(v, B, dur):
+    # lagu latar (ElevenLabs Music, sekali jana untuk kedua-dua video): perlahan bawah suara, naik masa CTA
+    fc = (f"[1:a]aresample=44100,volume='if(gte(t,{dur - 3.2:.2f}),0.55,0.16)':eval=frame,afade=t=in:d=0.8,afade=t=out:st={dur - 1.2:.2f}:d=1.2,atrim=0:{dur}[m];"
+          f"[0:a]asplit[v1][v2];[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[md];[v1][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+    run('ffmpeg', '-v', 'error', '-y', '-i', f'{B}/audio.wav', '-stream_loop', '1', '-i', f'{H}/build/music.mp3', '-filter_complex', fc, '-map', '[a]', '-ar', '44100', f'{B}/mix.wav')
+    run('ffmpeg', '-v', 'error', '-y', '-i', f'{B}/story.mp4', '-i', f'{B}/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{H}/khusyuk-{v}.mp4')
     print(f'OK {v} {dur:.1f}s', flush=True)
 if __name__ == '__main__':
-    for v in (['v1', 'v2'] if sys.argv[1] == 'all' else [sys.argv[1]]): build(v, sys.argv[3] if len(sys.argv) > 3 else None)
+    for v in (['v1', 'v2'] if sys.argv[1] == 'all' else [sys.argv[1]]):
+        if len(sys.argv) > 2 and sys.argv[2] == 'mix':
+            d = {'v1': V1, 'v2': V2}[v]()[2]; mix(v, f'{H}/build/{v}', d); print('OK mix', v)
+        else: build(v, sys.argv[3] if len(sys.argv) > 3 else None)
