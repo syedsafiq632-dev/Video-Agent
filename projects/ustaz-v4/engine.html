@@ -62,6 +62,7 @@ function scene(S){const id='s'+(n++);const r=H(`<div class="sc" id="${id}"></div
 function man(S){ // pose watak
  const a=S.a,b=S.b,p=S.man||'none';
  tl.to('#man',{opacity:p==='none'?0:1,duration:.2},a);
+ tl.to('#beam',{opacity:(p==='heart'||p==='doa')?1:0,duration:.4},a);
  if(p==='none')return;
  tl.to('#man',{y:S.manY||0,scale:S.manS||1,duration:.35,ease:'power2.out'},a);
  tl.to('#eO',{opacity:(p==='distract'||p==='shock')?1:0,duration:.1},a).to('#eC',{opacity:(p==='distract'||p==='shock')?0:1,duration:.1},a);
