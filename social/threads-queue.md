@@ -16,7 +16,9 @@ Autopost (3x sehari: 8:43 pagi, 12:43 tengah hari, 8:43 malam) ambil yang pertam
     Kalau korang buat 100 hari , apa yang korang akan buat ?
 
 ## 2
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/Dg-DrGom0ch
+- masa: 15/12/2026 20:44
 - teks: |
     Kau beria cakap "nak capai" , tapi sibuk duk scroll phone .
 
