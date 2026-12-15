@@ -3,7 +3,9 @@
 Autopost (3x sehari: 8:43 pagi, 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
 
 ## 1
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/Dg9u-ShFlz4
+- masa: 15/12/2026 17:43
 - teks: |
     Alex Hormozi pernah share satu rule yang dia guna masa mula² bina bisnes : "Rule of 100" .
 
