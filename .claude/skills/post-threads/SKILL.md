@@ -17,8 +17,13 @@ tools/threads-post.sh "teks"     # maks 500 aksara
 - Gaya penulisan Threads: ayat pertama hook kuat, perenggan pendek, nada santai BM, CTA di hujung, maks 1–2 hashtag (atau tiada). Hanya fakta yang pengguna beri. Jangan reka testimoni/stok.
 - SENTIASA tunjuk caption akhir dan minta pengguna setuju sebelum post (post adalah awam).
 
-## Autopost berjadual
-Bila pengguna minta autopost (cth. "post setiap hari pukul 8 malam"):
-1. Sediakan senarai post dalam `social/threads-queue.md` (satu bahagian setiap post: teks, status `belum`/`dah post`). Pengguna setuju senarai dulu.
-2. Cipta scheduled task (`create_trigger`, `create_new_session_on_fire: true`, zon masa `Asia/Kuala_Lumpur`) dengan prompt: "Ambil post pertama berstatus `belum` dalam social/threads-queue.md, post dengan tools/threads-post.sh, tanda `dah post` + link, commit & push."
-3. Beritahu pengguna jadual dan cara hentikan.
+## Autopost berjadual (sudah aktif)
+Scheduled task "Autopost Threads" berjalan setiap hari ~7:43 malam (Asia/Kuala_Lumpur) dalam sesi ini. Setiap kali:
+1. `git pull`, ambil post pertama `status: belum` dalam `social/threads-queue.md`. Tiada → berhenti senyap (tiada notifikasi).
+2. Post dengan `tools/threads-post.sh "<teks>"`.
+3. Berjaya → tukar kepada `status: dah post`, tambah `- link:` dan `- masa:`, commit & push, kemudian `PushNotification`: "✅ Threads dah post: <ayat pertama> <link>".
+4. Gagal kerana token (401/403, OAuthException, code 190) → JANGAN ubah status; `PushNotification`: "⚠️ Token Threads tamat — jana semula (langkah 4) & beritahu Claude". Ralat lain → notifikasi ringkas dengan sebab.
+Token tamat ~60 hari (dijana 15/12/2026). Peringatan dijadualkan 2/2/2027. Ganti token: `request_credential` host `graph.threads.net`, kemudian semak `GET /v1.0/me?fields=username`.
+
+## Analisis prestasi
+`GET /v1.0/me/threads?fields=id,text,timestamp,media_type` kemudian `GET /v1.0/<id>/insights?metric=views,likes,replies,reposts,quotes,shares`. Akaun: `/me/threads_insights?metric=views,followers_count`.
