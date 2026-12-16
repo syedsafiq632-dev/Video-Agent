@@ -43,7 +43,9 @@ Autopost (3x sehari: 8:43 pagi, 12:43 tengah hari, 8:43 malam) ambil yang pertam
     Yang paling susah korang nak buat , nombor berapa ?
 
 ## 4
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/Dg_xhDCEcLO
+- masa: 16/12/2026 12:44
 - teks: |
     Alex Hormozi cakap : buat offer yang terlalu bagus sampai orang rasa BODOH kalau tolak .
 
