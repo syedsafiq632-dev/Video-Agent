@@ -56,7 +56,9 @@ Autopost (3x sehari: 8:43 pagi, 12:43 tengah hari, 8:43 malam) ambil yang pertam
     Korang pernah beli benda mahal sebab rasa berbaloi ? Apa dia ?
 
 ## 5
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhAodlCIB1c
+- masa: 16/12/2026 20:44
 - teks: |
     Kau kata gaji tak cukup , tapi setiap bulan ada je duit untuk kopi RM15 , Shopee & makan luar .
 
