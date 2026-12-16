@@ -29,7 +29,9 @@ Autopost (3x sehari: 8:43 pagi, 12:43 tengah hari, 8:43 malam) ambil yang pertam
     Sekarang ni , apa 1 habit yang korang buat untuk berhenti scroll ?
 
 ## 3
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/Dg_WEJAEW7a
+- masa: 16/12/2026 08:44
 - teks: |
     Ramai tak tahu , orang yang cepat stabil duit selalunya bukan sebab gaji besar .
 
