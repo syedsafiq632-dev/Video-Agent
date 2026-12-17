@@ -333,6 +333,34 @@ textarea:focus{border-color:var(--g)}
 .kq button{background:#FFF3DC;border-radius:14px;padding:14px;font-size:15px;font-weight:800;color:#3B2A12;text-align:left}
 .kq button.right{background:var(--g);color:#fff} .kq button.wrong{background:#F6D5CB}
 .doa{font-size:24px;text-align:center;direction:rtl;margin:12px 0 4px;color:var(--ink2);font-family:'Amiri','Traditional Arabic',serif}
+.lt[hidden]{display:none}
+.lhead{display:flex;justify-content:space-between;align-items:center;margin:14px 0 4px}
+.lblock{margin-top:16px}
+.lb-h{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.lb-n{width:28px;height:28px;border-radius:9px;background:var(--g);color:#fff;font-weight:800;display:grid;place-items:center;font-size:14px;flex:none}
+.lb-h small{display:block;font-size:10.5px;font-weight:800;color:var(--mut);letter-spacing:.3px}
+.lb-h b{font-size:16px;color:var(--ink2)}
+.lrow{display:flex;gap:12px;align-items:center;cursor:pointer}
+.lrow .info{flex:1;min-width:0} .lrow .meta{font-size:12px;color:var(--mut)}
+.lrow .bar{height:6px;background:var(--grey);border-radius:3px;margin-top:6px;overflow:hidden} .lrow .bar i{display:block;height:100%;background:var(--g)}
+.lnote{font-size:11.5px;color:var(--mut);margin-top:6px}
+.kgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kgrid button{background:#FFF6E8;border-radius:16px;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px}
+.kgrid span{font-size:22px} .kgrid b{font-size:14px;color:#3B2A12}
+.kgrid i{display:block;height:6px;background:#F6E2C4;border-radius:3px;overflow:hidden} .kgrid em{display:block;height:100%;background:#F4A259}
+.cweeks{padding:6px 14px}
+.cweeks div{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #F0F1EE}
+.cweeks div:last-child{border:0}
+.cweeks b{font-size:12px;width:84px;flex:none;color:var(--mut)} .cweeks span{flex:1;font-size:13.5px;font-weight:600;color:var(--ink2)}
+.cweeks em{font-style:normal;font-weight:800;font-size:13px;color:#C2541F}
+.cweeks .on b{color:#C2541F}
+.tier{background:#fff;border-radius:18px;padding:14px;margin-top:10px;box-shadow:0 1px 3px rgba(40,60,40,.06)}
+.tr-h{display:flex;gap:10px;align-items:center}
+.tr-n{width:34px;height:34px;border-radius:50%;background:var(--ink2);color:#fff;font-weight:800;display:grid;place-items:center;flex:none}
+.tr-h b{display:block;font-size:15px} .tr-h small{font-size:12px;color:var(--mut)}
+.tr-t{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.tr-t span{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:12px;font-weight:600;display:flex;justify-content:space-between;gap:4px}
+.tr-t span b{color:var(--g2)}
 .kscore{display:block;width:100%;text-align:left;margin-top:10px;background:linear-gradient(135deg,#FFD27A,#F4A259);border-radius:22px;padding:14px 16px;color:#3B2A12;box-shadow:0 8px 22px rgba(244,162,89,.35)}
 .ks-top{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:800}
 .ks-link{font-size:12px;font-weight:700;background:rgba(255,255,255,.55);padding:4px 10px;border-radius:12px}
@@ -489,11 +517,56 @@ textarea:focus{border-color:var(--g)}
     <!-- 3. BELAJAR -->
     <section class="screen" id="learn">
       <h2>Belajar</h2>
-      <p class="sub">Laluan berstruktur, 5 minit setiap pelajaran.</p>
-      <div class="seg"><button class="on">Laluan saya</button><button>Semua topik</button></div>
+      <p class="sub">Dua struktur: belajar sekeluarga, dan belajar untuk diri sendiri.</p>
+      <div class="seg" id="ltabs"><button class="on" data-lt="fam">👨‍👩‍👧‍👦 Keluarga</button><button data-lt="ind">🙋 Saya</button></div>
 
+      <div class="lt" data-ltp="fam">
+        <div class="lhead"><span class="tag" style="background:var(--g);color:#1F2A22">PAKEJ KELUARGA</span><span class="sub" style="font-size:12px">Ayah, Ibu, Aisyah (7), Umar (10)</span></div>
+
+        <div class="lblock">
+          <div class="lb-h"><span class="lb-n">1</span><div><small>SETIAP MALAM · SEMUA</small><b>Sesi Keluarga</b></div></div>
+          <div class="card lrow" data-go="sesi"><div class="thumb" style="background:#2E3B31;color:#fff">🌙</div><div class="info"><b>Siri Kisah 25 Nabi</b><div class="meta">Minggu 3 daripada 25 · Malam ini: Nabi Yunus</div><div class="bar"><i style="width:12%"></i></div></div></div>
+          <p class="lnote">Selepas 25 Nabi: Siri Sahabat, kemudian Siri Adab Rumah.</p>
+        </div>
+
+        <div class="lblock">
+          <div class="lb-h"><span class="lb-n" style="background:#F4A259">2</span><div><small>UNTUK ANAK · IKUT TURUTAN</small><b>Ruang Anak</b></div></div>
+          <div class="kgrid">
+            <button data-go="kids"><span>🕌</span><b>1 · Solat</b><i><em style="width:60%"></em></i></button>
+            <button data-go="kids"><span>🤲</span><b>2 · Adab</b><i><em style="width:45%"></em></i></button>
+            <button data-go="kids"><span>💛</span><b>3 · Akhlak</b><i><em style="width:30%"></em></i></button>
+            <button data-go="kids"><span>🌙</span><b>4 · Pemahaman</b><i><em style="width:20%"></em></i></button>
+          </div>
+        </div>
+
+        <div class="lblock">
+          <div class="lb-h"><span class="lb-n" style="background:#7FA4C9">3</span><div><small>UNTUK IBU BAPA · SEBAGAI PENDIDIK</small><b>Didik anak cara Islam</b></div></div>
+          <div class="card">
+            <div class="steps">
+              <div class="step done"><div class="n">✓</div><div><b>Ajak anak solat dari umur 7</b><span>Selesai · Cara tanpa paksa</span></div></div>
+              <div class="step cur"><div class="n">2</div><div><b>Tegur anak tanpa marah</b><span>Sedang belajar · 5 minit</span></div></div>
+              <div class="step"><div class="n">3</div><div><b>Rumah yang hidup dengan adab</b><span>Salam, doa, makan bersama</span></div></div>
+              <div class="step"><div class="n">4</div><div><b>Nafkah & tanggungjawab ketua keluarga</b><span>5 minit</span></div></div>
+              <div class="step"><div class="n">5</div><div><b>Hibah, wasiat & faraid untuk anak-anak</b><span>Lindungi keluarga selepas kita</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lblock">
+          <div class="lb-h"><span class="lb-n" style="background:#C2541F">4</span><div><small>SETIAP MINGGU · AMALKAN</small><b>Cabaran keluarga</b></div></div>
+          <div class="card cweeks">
+            <div class="on"><b>Minggu ini</b><span>Maghrib berjemaah 3 kali</span><em>2/3</em></div>
+            <div><b>Minggu depan</b><span>Baca doa makan bersama setiap hari</span><em>🔒</em></div>
+            <div><b>Minggu 3</b><span>Sedekah kecil, anak yang hulur</span><em>🔒</em></div>
+          </div>
+        </div>
+        <p class="fine">Individu: bahagian Keluarga dikunci 🔒 · Naik taraf di Premium</p>
+      </div>
+
+      <div class="lt" data-ltp="ind" hidden>
+        <div class="lhead"><span class="tag t-mut">UNTUK DIRI SENDIRI</span><span class="sub" style="font-size:12px">Ikut tahap, 5 minit sehari</span></div>
       <div class="only-baru">
-        <h3>Laluan Saudara Baru <span class="tag t-free">PERCUMA SELAMANYA</span></h3>
+        <h3 style="margin-top:4px">Laluan Saudara Baru <span class="tag t-free">PERCUMA SELAMANYA</span></h3>
         <div class="card">
           <div class="steps">
             <div class="step done"><div class="n">✓</div><div><b>Mengenal Allah & Rasul</b><span>Selesai · Kuiz 9/10</span></div></div>
@@ -518,12 +591,22 @@ textarea:focus{border-color:var(--g)}
         </div>
       </div>
 
-      <h3>Topik</h3>
-      <div class="card path"><div class="thumb" style="background:#EEF6E2">☝️</div><div class="info"><b>Akidah</b><div class="meta">14 pelajaran · <span style="color:#557A1E;font-weight:600">Asas percuma</span></div><div class="bar"><i style="width:80%"></i></div></div></div>
-      <div class="card path"><div class="thumb" style="background:#E7EEF7">🕌</div><div class="info"><b>Fiqh Solat</b><div class="meta">20 pelajaran · selaras buku <i>Sempurnakan Solat</i></div><div class="bar"><i style="width:60%"></i></div></div></div>
-      <div class="card path"><div class="thumb" style="background:#F6EED8">🏠</div><div class="info"><b>Keluarga & Harta</b><div class="meta">Zakat, faraid, hibah, nafkah</div><div class="bar"><i style="width:25%"></i></div></div></div>
-      <div class="card path" data-go="kids" style="cursor:pointer"><div class="thumb" style="background:#F3E8F5">🧒</div><div class="info"><b>Ruang Anak</b><div class="meta">Solat · Adab · Akhlak · Pemahaman</div><div class="bar"><i style="width:10%"></i></div></div></div>
-      <div class="card path"><div class="thumb" style="background:#FCE9E2">📜</div><div class="info"><b>Sirah & Akhlak</b><div class="meta">Kisah Nabi ﷺ untuk kehidupan harian</div><div class="bar"><i style="width:40%"></i></div></div></div>
+
+        <h3>Struktur 3 tahap</h3>
+        <div class="tier">
+          <div class="tr-h"><span class="tr-n">1</span><div style="flex:1"><b>Asas · Fardu Ain</b><small>Wajib tahu setiap Muslim</small></div><span class="tag t-free">PERCUMA</span></div>
+          <div class="tr-t"><span>☝️ Akidah <b>80%</b></span><span>💧 Bersuci <b>100%</b></span><span>🕌 Solat asas <b>90%</b></span><span>🌙 Puasa <b>70%</b></span></div>
+        </div>
+        <div class="tier">
+          <div class="tr-h"><span class="tr-n">2</span><div style="flex:1"><b>Sempurnakan · Ibadah</b><small>Selaras buku <i>Sempurnakan Solat</i></small></div><span class="tag t-pro">INDIVIDU</span></div>
+          <div class="tr-t"><span>🕌 Fiqh Solat <b>60%</b></span><span>🔁 Sujud sahwi <b>52%</b></span><span>💰 Zakat <b>45%</b></span><span>🕋 Haji & umrah <b>0%</b></span></div>
+        </div>
+        <div class="tier">
+          <div class="tr-h"><span class="tr-n">3</span><div style="flex:1"><b>Dalami · Kehidupan</b><small>Harta, kerja, masyarakat</small></div><span class="tag t-pro">INDIVIDU</span></div>
+          <div class="tr-t"><span>🏠 Faraid & hibah <b>25%</b></span><span>🤝 Muamalat <b>0%</b></span><span>📜 Sirah Nabi ﷺ <b>40%</b></span><span>💛 Akhlak diri <b>30%</b></span></div>
+        </div>
+        <p class="fine">Tahap seterusnya dibuka bila skor tahap semasa melepasi 70% · Topik lemah dicadangkan dalam Skor</p>
+      </div>
     </section>
 
     <!-- 4. ANALISIS -->
@@ -870,6 +953,11 @@ document.getElementById('kq').addEventListener('click',e=>{
   const b=e.target.closest('[data-kq]'); if(!b)return;
   const ok=b.dataset.kq==='1'; b.classList.add(ok?'right':'wrong');
   document.getElementById('kqRes').textContent=ok?'⭐ Betul! +3 bintang untuk Aisyah. Puji dia!':'Cuba lagi. Petunjuk: Nabi Yunus bercakap dengan Allah.';
+});
+document.getElementById('ltabs').addEventListener('click',e=>{
+  const b=e.target.closest('[data-lt]'); if(!b)return;
+  document.querySelectorAll('#ltabs [data-lt]').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('[data-ltp]').forEach(x=>x.hidden=x.dataset.ltp!==b.dataset.lt);
 });
 // Produk (contoh)
 const products=[

@@ -73,6 +73,16 @@ fs.mkdirSync(outDir, { recursive: true });
   if (!(await page.locator('#kqRes').innerText()).includes('Betul')) fail('soalan anak tak berfungsi');
   await page.screenshot({ path: path.join(outDir, '12-sesi.png') });
 
+  // Belajar: tab Keluarga dahulu, kemudian Saya
+  await page.click('[data-go="learn"] >> visible=true >> nth=0');
+  await page.waitForTimeout(500);
+  if (!(await page.locator('text=Didik anak cara Islam').isVisible())) fail('tab Keluarga tak tunjuk');
+  await page.screenshot({ path: path.join(outDir, '13-learn-fam.png'), fullPage: true });
+  await page.click('[data-lt="ind"]');
+  if (!(await page.locator('text=Asas · Fardu Ain').isVisible())) fail('tab Saya tak tunjuk tahap');
+  if (await page.locator('text=Didik anak cara Islam').isVisible()) fail('tab Keluarga masih nampak');
+  await page.screenshot({ path: path.join(outDir, '14-learn-ind.png'), fullPage: true });
+
   // laluan dalami
   await page.goto(file);
   await page.click('[data-path-choice="dalami"]');
