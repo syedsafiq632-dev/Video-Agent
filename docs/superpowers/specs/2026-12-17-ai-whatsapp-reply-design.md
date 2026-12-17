@@ -72,7 +72,7 @@ Owner chose A2: SleekFlow is too expensive, and staff must keep the WhatsApp pho
    - *Buku Info* (Google Doc): products, prices, promos, shipping, payment details, FAQ.
    - *Playbook* (Google Doc): conversation stages, preferred phrases and tone, objection handling, forbidden actions, when to send which image.
    - *Gambar* (Google Drive folder): image files with clear names, each referenced from the playbook.
-   Templates created 2026-12-17 in the owner's Google Drive folder "AI WhatsApp – Bahan" (1. Buku Info, 2. Playbook Sales, 3. Soalan Ujian AI, Gambar/). Package codes P1–P4 in Buku Info are the keys the order code uses.
+   Templates "AI WhatsApp – Bahan" (1. Buku Info, 2. Playbook Sales, 3. Soalan Ujian AI, Gambar/) must live in the ajr-market Drive; a first copy was made in the wrong (personal) Drive on 2026-12-17 and needs moving. Package codes P1–P4 in Buku Info are the keys the order code uses.
    The app pulls these on a short interval (and on a "Refresh" button) and keeps versioned copies.
 5. **Admin page** (web, phone-friendly, login): order list with "Dah Bayar" and J&T export / tracking paste, per-customer AI on/off, handover list, weekly suggestions (Lulus / Tolak), "Refresh material" button. Chats themselves are read and answered in the WhatsApp phone app.
 6. **Staff alerts**: on handover the app sends a WhatsApp message to the staff's personal numbers (e.g. "Chat Aina perlu dibalas: komplen barang pecah" + link to the chat). Builder to pick the cheapest reliable channel (a utility template from the business number, or a separate notifier).
@@ -81,15 +81,17 @@ Owner chose A2: SleekFlow is too expensive, and staff must keep the WhatsApp pho
 
 1. BSP → webhook. Store message. If AI is off for this chat, stop (staff see it in the phone app).
    - A staff message from the phone (`smb_message_echoes`) is stored too and **pauses the AI for that chat** (default 12 hours since last staff message; admin page can resume earlier). This avoids the AI and staff talking over each other.
-2. Build context: Buku Info, Playbook, approved lessons, a few best example chats, this customer's history and orders.
-3. AI replies through **tools**, not free text alone:
+2. **Ad detection**: Click-to-WhatsApp messages carry a `referral` object (ad id, headline, body, source URL). The app maps ad → product/package (owner keeps a small "Iklan" table in Buku Info: ad keyword/headline → product code; unknown ads fall back to headline text). The first reply names that product/promo so the customer never re-explains, even when the first message is only the prefilled "nak tahu lebih lanjut".
+3. Build context: Buku Info, Playbook, approved lessons, a few best example chats, this customer's history and orders.
+4. AI replies through **tools**, not free text alone:
    - `send_text`, `send_image(image_name)` — image must exist in the image set.
    - `lookup_orders(phone)`.
    - `create_order(package, qty, name, phone, address, postcode, state, payment)` — payment is `transfer` or `cod`. Prices come from the package list in Buku Info, not from the AI's words; the app recomputes the total (and COD amount). Before calling it the AI must send an order summary and get the customer's "ya".
    - `handover(reason)`.
-4. Guardrails: answer only from the material; if a fact is missing → handover, never guess. Prices and totals are checked by code against Buku Info before sending. Rate-limit replies per chat; never message a customer first.
-5. Transfer: customer sends a receipt image → AI thanks them, order flagged "Resit diterima" for staff to verify and mark paid. COD: order goes straight to "Sedia pos" once confirmed.
-6. Shipping: staff tick orders in the inbox and download a J&T bulk-upload file (J&T's own column format; builder to get the current template), upload it to J&T, then paste tracking numbers back (bulk paste) so the AI can answer "bila sampai". Order status: Baru → Resit diterima → Dah Bayar / Sedia pos (COD) → Dah Pos → Selesai / Gagal COD.
+5. **Reply rules** (owner requirement: "solid", never "ok, sambung"): every reply first answers what the customer actually asked, then moves one Playbook step forward with one question; no empty acknowledgements; 2–3 short lines. Enforced in the prompt and checked in the test set.
+6. Guardrails: answer only from the material; if a fact is missing → handover, never guess. Prices and totals are checked by code against Buku Info before sending. Rate-limit replies per chat; never message a customer first.
+7. Transfer: customer sends a receipt image → AI thanks them, order flagged "Resit diterima" for staff to verify and mark paid. COD: order goes straight to "Sedia pos" once confirmed.
+8. Shipping: staff tick orders in the inbox and download a J&T bulk-upload file (J&T's own column format; builder to get the current template), upload it to J&T, then paste tracking numbers back (bulk paste) so the AI can answer "bila sampai". Order status: Baru → Resit diterima → Dah Bayar / Sedia pos (COD) → Dah Pos → Selesai / Gagal COD.
 
 ### Learning loop (supervised)
 
@@ -114,7 +116,9 @@ Owner chose A2: SleekFlow is too expensive, and staff must keep the WhatsApp pho
 - Payment: bank transfer and COD. Orders are shipped with J&T, submitted by staff.
 - Products: 3–4 packages.
 - Staff: 1–2 people, both see all chats (no sales/CS split), in the WhatsApp phone app.
-- Coexistence via a low-cost BSP; keep the phone app. Customer counts as "Dah Beli" when a transfer is marked paid or a COD parcel is delivered (Selesai).
+- Coexistence via a low-cost BSP; keep the phone app. BSP budget ~RM250/month accepted.
+- **Accounts:** everything for this project (Google Drive material, BSP, hosting, AI provider, admin logins) is under the business Google account ajr-market@gmail.com, not the owner's personal account. The owner does every sign-up/login themselves; the builder only lists what is needed.
+- Owner reviews a draft at each stage before building proceeds (flow draft v2 shown 2026-12-17). Customer counts as "Dah Beli" when a transfer is marked paid or a COD parcel is delivered (Selesai).
 
 ## Left to the builder
 
