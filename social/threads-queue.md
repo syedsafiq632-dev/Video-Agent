@@ -1,6 +1,6 @@
 # Barisan post Threads
 
-Autopost (3x sehari: 8:43 pagi, 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
+Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
 
 ## 1
 - status: dah post
@@ -84,293 +84,157 @@ Autopost (3x sehari: 8:43 pagi, 12:43 tengah hari, 8:43 malam) ambil yang pertam
 ## 7
 - status: belum
 - teks: |
-    Kau nak orang support bisnes kau , tapi kau sendiri tak pernah support bisnes kawan .
+    Gaji RM5k tapi kerja office 9-6 ,
+    atau RM3k tapi kerja dari rumah ?
 
-    Like pun tak , share pun tak , beli lagi la tak .
-
-    Support ni jalan dua hala bro .
-
-    Siapa kawan korang yang paling banyak support korang dari awal ?
+    Korang pilih mana ? Jujur .
 
 ## 8
 - status: belum
 - teks: |
-    Alex Hormozi ada satu formula nilai yang simple :
+    Unpopular opinion :
+    Kerja kuat sampai lupa family tu bukan "hustle" . Tu salah urus hidup .
 
-    Orang rasa sesuatu tu berbaloi bila :
-    ✅ Hasil dia besar
-    ✅ Dia yakin hasil tu akan jadi
-    ✅ Cepat nampak hasil
-    ✅ Tak payah susah sangat
-
-    Nak naikkan harga ? Jangan tambah "feature" . Tambah salah satu dari 4 ni .
-
-    Bisnes korang paling lemah kat nombor berapa ?
+    Setuju atau tak ?
 
 ## 9
 - status: belum
 - teks: |
-    Umur 25 kau kata "nanti la , muda lagi" .
-    Umur 30 kau kata "dah lambat la nak mula" .
+    2026 dah nak habis .
 
-    Bila sebenarnya masa yang sesuai ?
+    Satu benda yang korang bangga dah buat tahun ni ? Kecik pun takpe .
 
-    Jawapan dia : harini . Dengan apa yang kau ada sekarang .
-
-    Korang mula benda baru umur berapa ?
+    Share kat komen 👇
 
 ## 10
 - status: belum
 - teks: |
-    Cara simple nak tahu kerja sampingan tu berbaloi atau tak :
+    Siapa pernah gaji masuk pagi , petang dah tinggal separuh ? 🥲
 
-    Kira untung bersih ÷ jam yang kau habiskan .
-
-    Kalau dapat RM300 sebulan tapi makan 60 jam , tu RM5 sejam je .
-
-    Kadang kita rasa "ada income" , padahal kita jual masa dengan murah .
-
-    Side income korang sekarang berapa sejam ?
+    Habis kat mana ?
 
 ## 11
 - status: belum
 - teks: |
-    Alex Hormozi selalu cakap : "Volume negates luck" .
+    Alex Hormozi cakap : orang tak bayar untuk masa kau . Diorang bayar untuk masalah yang kau selesaikan .
 
-    Maksud dia , kalau kau buat cukup banyak , kau tak perlukan nasib .
+    Kerja 8 jam tak semestinya lebih bernilai dari kerja 1 jam .
 
-    1 post , mungkin tak ada orang tengok .
-    100 post , mesti ada yang meletup .
-
-    Ramai orang cari "strategi rahsia" , padahal yang kurang cuma jumlah usaha .
-
-    Korang setuju ke tak ?
+    Setuju tak ?
 
 ## 12
 - status: belum
 - teks: |
-    Kau busy update story "hustle" , tapi akaun bank masih sama macam tahun lepas .
+    Kawan pinjam RM500 , dah 6 bulan senyap .
+    Tapi story dia bercuti tiap bulan .
 
-    Nampak sibuk tak sama dengan ada hasil .
-
-    Kurangkan tunjuk , banyakkan buat .
-
-    Korang lebih banyak "buat" atau "tunjuk" tahun ni ?
+    Korang tegur , atau halalkan je ?
 
 ## 13
 - status: belum
 - teks: |
-    5 skill yang orang sanggup bayar , boleh belajar free kat YouTube :
+    Bonus hujung tahun masuk nanti , korang buat apa ?
 
-    1. Edit video
-    2. Copywriting (tulis ayat jualan)
-    3. Run ads Facebook / TikTok
-    4. Design guna Canva
-    5. Customer service & closing
+    A) Simpan
+    B) Bayar hutang
+    C) Cuti / healing
+    D) Belanja family
 
-    Pilih SATU , belajar 30 hari .
-
-    Korang nak belajar yang mana ?
+    Jawab satu huruf je 😂
 
 ## 14
 - status: belum
 - teks: |
-    Alex Hormozi ajar : sebelum minta orang beli , bagi dulu .
+    Unpopular opinion :
+    Tak semua orang patut buka bisnes . Ada orang memang lebih bahagia makan gaji .
 
-    Bagi tips , bagi ilmu , bagi jawapan free . Banyak kali . Baru minta sekali .
-
-    Orang beli dari orang yang dah pernah tolong dia .
-
-    Bisnes korang selalu "bagi" atau terus "minta" ?
+    Korang team mana ?
 
 ## 15
 - status: belum
 - teks: |
-    Kau tak takut gagal sebenarnya .
+    Persiapan sekolah anak bulan Januari ni , korang dah habis berapa setakat ni ?
 
-    Kau takut orang tengok kau gagal .
-
-    Padahal orang tak fikir pasal kau selama yang kau sangka . Diorang sibuk dengan hidup sendiri .
-
-    Apa benda yang korang tak buat sebab takut orang kata ?
+    Parents , share sikit 🥲
 
 ## 16
 - status: belum
 - teks: |
-    Kalau gaji masuk , cuba susun macam ni dulu :
+    Kerja yang korang suka tapi gaji kecik ,
+    atau kerja yang korang benci tapi gaji besar ?
 
-    50% - keperluan (sewa , makan , bil)
-    30% - kehendak
-    20% - simpan / labur
-
-    Kalau 20% tu tak sampai , mula dengan 5% pun takpe . Yang penting jadi habit .
-
-    Korang sekarang simpan berapa % ?
+    Pilih satu . Tak boleh dua² .
 
 ## 17
 - status: belum
 - teks: |
-    Kau nak gaji naik , tapi skill sama je macam 3 tahun lepas .
+    Benda paling bodoh aku beli tahun ni : barang yang aku beli sebab "tengah sale" .
 
-    Majikan bayar untuk nilai , bukan untuk berapa lama kau dah kerja .
-
-    Tambah skill , baru ada sebab untuk minta lebih .
-
-    Skill apa korang belajar tahun ni ?
+    Korang punya apa ? 😂
 
 ## 18
 - status: belum
 - teks: |
-    Alex Hormozi cakap , kalau nak grow bisnes cuma ada 3 cara :
+    Alex Hormozi cakap : "Kau tak perlukan lebih banyak idea . Kau perlukan siapkan satu ."
 
-    1. Buat LEBIH banyak benda yang dah menjadi
-    2. Buat benda yang sama , tapi LEBIH BAGUS
-    3. Cuba benda BARU
-
-    Ramai orang terus lompat ke nombor 3 , padahal nombor 1 belum habis lagi .
-
-    Korang selalu terperangkap kat nombor berapa ?
+    Berapa banyak idea korang yang masih duduk dalam kepala je ?
 
 ## 19
 - status: belum
 - teks: |
-    Tanda kau dah "burnout" , bukan malas :
+    Resolusi 2027 korang , SATU je .
 
-    1. Tidur cukup tapi tetap penat
-    2. Benda yang dulu best , sekarang tak rasa apa
-    3. Cepat marah benda kecik
-    4. Susah nak fokus walaupun kerja senang
-
-    Malas boleh lawan dengan disiplin . Burnout perlu rehat .
-
-    Korang rasa yang mana satu sekarang ?
+    Tulis kat komen . Nanti Disember depan kita check balik siapa yang buat 👀
 
 ## 20
 - status: belum
 - teks: |
-    Kau nak bisnes jadi , tapi bila customer komplen , kau terasa hati .
+    Unpopular opinion :
+    Gaji naik pun tak guna kalau lifestyle naik sekali .
 
-    Komplen tu sebenarnya maklumat percuma . Dia bagitahu kau apa yang kena betulkan .
-
-    Yang bahaya , customer yang tak komplen langsung , tapi terus tak datang balik .
-
-    Korang pernah dapat komplen yang ubah cara korang buat bisnes ?
+    Setuju atau korang rasa gaji memang tak cukup sekarang ?
 
 ## 21
 - status: belum
 - teks: |
-    Alex Hormozi pernah share : kalau tiada orang beli , masalah selalunya bukan produk . Masalah dia offer .
+    Siapa pernah plan nak tidur awal , tapi tengok phone sampai pukul 2 pagi ? 🙋‍♂️
 
-    Produk sama , tapi cara bagi berbeza :
-    ❌ "Kelas online RM200"
-    ✅ "Dapat client pertama dalam 30 hari , kalau tak , duit dikembalikan"
-
-    Orang beli hasil , bukan barang .
-
-    Kalau korang tukar ayat offer korang , apa jadinya ?
+    Malam tadi korang tidur pukul berapa ?
 
 ## 22
 - status: belum
 - teks: |
-    Sebelum beli barang mahal , cuba rule 48 jam .
+    Boss yang strict tapi ajar banyak ,
+    atau boss yang baik tapi tak ajar apa² ?
 
-    Masuk cart , tunggu 2 hari .
-
-    Kalau lepas 2 hari masih rasa perlu , beli . Kalau dah lupa , maknanya kau tak perlukan pun .
-
-    Rule simple ni boleh selamatkan beratus ringgit sebulan .
-
-    Korang pernah menyesal beli apa ?
+    Korang pilih yang mana ?
 
 ## 23
 - status: belum
 - teks: |
-    Kau kata "aku tak pandai jual" .
+    Umur berapa korang mula rasa "aku kena serius pasal duit" ?
 
-    Padahal setiap hari kau "jual" . Pujuk kawan makan tempat kau suka , pujuk family ikut plan kau .
-
-    Kau pandai . Kau cuma malu nak sebut harga .
-
-    Korang setuju ke tak ?
+    Ada yang rasa dah terlambat ?
 
 ## 24
 - status: belum
 - teks: |
-    Content ala Alex Hormozi ada 3 bahagian je :
+    Alex Hormozi cakap : cara paling cepat nak berjaya , buat benda yang membosankan , berulang kali , lebih lama dari orang lain .
 
-    1. HOOK - buat orang berhenti scroll
-    2. RETAIN - buat orang terus baca / tengok
-    3. REWARD - bagi dia sesuatu yang berbaloi
-
-    Kalau content korang tak jalan , semak yang mana satu hilang .
-
-    Korang rasa paling susah bahagian mana ?
+    Benda "bosan" apa yang korang tengah konsisten buat ?
 
 ## 25
 - status: belum
 - teks: |
-    Nak mula buat duit online tapi tak tahu mula mana ? Ikut susunan ni :
+    Kahwin dulu baru stabil ,
+    atau stabil dulu baru kahwin ?
 
-    1. Pilih 1 skill
-    2. Buat 3 contoh kerja free (untuk portfolio)
-    3. Tawar pada 20 orang
-    4. Ambil client pertama walaupun murah
-    5. Naikkan harga lepas ada testimoni
-
-    Langkah mana korang tersangkut sekarang ?
+    Debat kat komen 👇
 
 ## 26
 - status: belum
 - teks: |
-    Kau tak perlukan motivasi lagi .
+    Satu nasihat duit yang korang harap orang bagitahu masa umur 20 ?
 
-    Kau dah tengok beratus video motivasi . Kau dah tahu apa nak buat .
-
-    Yang kau perlukan cuma mula , walaupun tak rasa nak .
-
-    Benda apa yang korang dah tahu patut buat , tapi tak buat lagi ?
-
-## 27
-- status: belum
-- teks: |
-    Jangan pinjam duit untuk benda yang nilai dia turun .
-
-    Kereta mewah , phone baru , barang branded , semua jatuh nilai lepas beli .
-
-    Kalau nak berhutang , biar untuk benda yang boleh bawa masuk duit .
-
-    Hutang paling menyesal korang , hutang untuk apa ?
-
-## 28
-- status: belum
-- teks: |
-    Alex Hormozi cakap : bila orang kata "mahal" , selalunya dia bukan tak ada duit .
-
-    Dia cuma belum nampak nilai yang cukup .
-
-    Jadi jangan terus turunkan harga . Terangkan apa dia dapat , dan apa dia rugi kalau tak ambil .
-
-    Korang selalu turun harga bila orang kata mahal ?
-
-## 29
-- status: belum
-- teks: |
-    Kau nak hidup berubah , tapi kawan yang sama , tempat lepak yang sama , topik borak yang sama .
-
-    Bukan kena buang kawan . Tapi kena tambah kawan yang buat kau nak jadi lebih baik .
-
-    Siapa orang dalam hidup korang yang buat korang nak "naik" ?
-
-## 30
-- status: belum
-- teks: |
-    3 soalan sebelum terima kerja baru (selain gaji) :
-
-    1. Apa skill baru aku akan dapat ?
-    2. Siapa orang yang aku akan belajar dari dia ?
-    3. Lepas 2 tahun , aku jadi lebih mahal atau tak ?
-
-    Kadang kerja gaji lebih rendah , tapi buat kau 2x lebih bernilai .
-
-    Korang pilih gaji atau pengalaman ?
+    Untuk adik² yang baru mula kerja 🙏
 
