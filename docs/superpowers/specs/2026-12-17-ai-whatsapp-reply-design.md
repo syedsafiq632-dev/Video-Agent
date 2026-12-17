@@ -101,6 +101,10 @@ Owner chose A2: SleekFlow is too expensive, and staff must keep the WhatsApp pho
 - Owner taps **Lulus / Tolak** per suggestion in the inbox. Approved ones become "lessons" added to the AI's context; owner can also promote good chats to "contoh terbaik". Every change is versioned and can be undone.
 - Nothing changes the AI's behaviour without that approval.
 
+### Model choice and split test (owner requirement)
+
+AI cost depends on the Claude model (rough monthly at 150 chats/day: top tier RM2,500–3,500, mid RM1,200–1,700, cheapest RM100–200). Before paying for a month the owner wants a trial: (1) all models answer the same test questions side by side; (2) a 3–4 day split test with half of new customers on each of two chosen models, office hours only, comparing orders, handovers and AI cost per group; (3) the owner picks the winner. Anthropic runs on prepaid credit with a spend limit, so the trial cost is capped.
+
 ### Before go-live
 
 - A test set of ~30 real-style customer questions (sales, CS, tricky, off-topic) run against the AI; owner reviews answers. Must pass with no invented facts.
