@@ -72,6 +72,7 @@ Owner chose A2: SleekFlow is too expensive, and staff must keep the WhatsApp pho
    - *Buku Info* (Google Doc): products, prices, promos, shipping, payment details, FAQ.
    - *Playbook* (Google Doc): conversation stages, preferred phrases and tone, objection handling, forbidden actions, when to send which image.
    - *Gambar* (Google Drive folder): image files with clear names, each referenced from the playbook.
+   Templates created 2026-12-17 in the owner's Google Drive folder "AI WhatsApp – Bahan" (1. Buku Info, 2. Playbook Sales, 3. Soalan Ujian AI, Gambar/). Package codes P1–P4 in Buku Info are the keys the order code uses.
    The app pulls these on a short interval (and on a "Refresh" button) and keeps versioned copies.
 5. **Admin page** (web, phone-friendly, login): order list with "Dah Bayar" and J&T export / tracking paste, per-customer AI on/off, handover list, weekly suggestions (Lulus / Tolak), "Refresh material" button. Chats themselves are read and answered in the WhatsApp phone app.
 6. **Staff alerts**: on handover the app sends a WhatsApp message to the staff's personal numbers (e.g. "Chat Aina perlu dibalas: komplen barang pecah" + link to the chat). Builder to pick the cheapest reliable channel (a utility template from the business number, or a separate notifier).
