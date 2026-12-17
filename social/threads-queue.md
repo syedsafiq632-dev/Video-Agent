@@ -92,7 +92,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus
     Korang pilih mana ? Jujur .
 
 ## 8
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhDNPThFYsd
+- masa: 17/12/2026 20:44
 - teks: |
     Unpopular opinion :
     Kerja kuat sampai lupa family tu bukan "hustle" . Tu salah urus hidup .
