@@ -82,7 +82,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus
     Korang pernah buat salah satu ?
 
 ## 7
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhCWVAinKjX
+- masa: 17/12/2026 12:44
 - teks: |
     Gaji RM5k tapi kerja office 9-6 ,
     atau RM3k tapi kerja dari rumah ?
