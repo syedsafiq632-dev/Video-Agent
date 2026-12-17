@@ -351,15 +351,6 @@ textarea:focus{border-color:var(--g)}
         <div class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></div>
       </div>
 
-      <h3>Kedai Faham <a data-go="shop">Semua</a></h3>
-      <div class="card rec-prod">
-        <div class="cover c1" style="font-size:8px">SEMPUR-<br>NAKAN<br>SOLAT</div>
-        <div style="flex:1;min-width:0"><span class="tag t-pro">DISYORKAN IKUT SKOR ANDA</span><b>Buku Sempurnakan Solat</b><span class="sub" style="font-size:12.5px;display:block">Skor Sujud Sahwi anda 52. Bab 7 buku ini terangkan dengan rajah.</span>
-          <div class="pr-row"><s>RM39.90</s><b>RM31.90</b><span class="tag t-free">-20% Premium</span></div></div>
-      </div>
-      <div class="hscroll" id="homeProducts"></div>
-      <p class="fine" style="text-align:left;margin-top:6px">Produk & harga contoh untuk presentation</p>
-
       <div class="live">
         <div class="lv-top"><span class="tag" style="background:#E0663E;color:#fff">● LIVE PODCAST</span><span class="tag t-pro">PREMIUM</span></div>
         <b>Bual Santai: Solat Kita Diterima ke?</b>
@@ -556,12 +547,18 @@ textarea:focus{border-color:var(--g)}
 
     <!-- 9. KEDAI -->
     <section class="screen" id="shop">
-      <button class="back" data-go="home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M15 6l-6 6 6 6"/></svg>Utama</button>
       <h2>Kedai Faham</h2>
       <p class="sub">Buku & bahan belajar terbitan AGR. Setiap produk ada pelajaran dalam app.</p>
       <div class="seg"><button class="on">Semua</button><button>Buku</button><button>Anak-anak</button><button>Set Hadiah</button></div>
+      <h3>Untuk anda</h3>
+      <div class="card rec-prod">
+        <div class="cover c1" style="font-size:8px">SEMPUR-<br>NAKAN<br>SOLAT</div>
+        <div style="flex:1;min-width:0"><span class="tag t-pro">DISYORKAN IKUT SKOR ANDA</span><b>Buku Sempurnakan Solat</b><span class="sub" style="font-size:12.5px;display:block">Skor Sujud Sahwi anda 52. Bab 7 buku ini terangkan dengan rajah.</span>
+          <div class="pr-row"><s>RM39.90</s><b>RM31.90</b><span class="tag t-free">-20% Premium</span></div></div>
+      </div>
       <div class="banner"><b>Imbas QR dalam buku</b><span>Dapat 30 hari Premium percuma + kelas video bab demi bab.</span></div>
-      <div class="pgrid" id="shopProducts"></div>
+      <h3>Semua produk</h3>
+      <div class="pgrid" id="shopProducts" style="margin-top:0"></div>
       <p class="fine">Produk & harga contoh · Ahli Premium dapat 20% diskaun</p>
     </section>
 
@@ -591,7 +588,7 @@ textarea:focus{border-color:var(--g)}
     <button data-go="learn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.2 9 1v13c-3-2.2-6-2.5-9-1zM21 5.5c-3-1.5-6-1.2-9 1v13c3-2.2 6-2.5 9-1z"/></svg>Belajar</button>
     <button data-go="analysis"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Skor</button>
     <button data-go="recite"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg>Semak</button>
-    <button data-go="ask"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Tanya</button>
+    <button data-go="shop"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 8h16l-1.2 11.2a1 1 0 01-1 .8H6.2a1 1 0 01-1-.8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>Kedai</button>
   </nav>
   <div class="toast" id="toast"></div>
 </div>
@@ -637,7 +634,6 @@ const products=[
  {t:'Set Hadiah Keluarga',c:'c5',k:'SET<br>HADIAH<br>KELUARGA',d:'3 buku + 1 tahun Premium',p:'RM199'}
 ];
 const card=x=>`<button class="prod" data-toast="${x.t} dimasukkan ke troli (contoh)"><div class="cover ${x.c}">${x.k}</div><b>${x.t}</b><span>${x.d}</span><div class="pp">${x.p}<i class="add">+</i></div></button>`;
-document.getElementById('homeProducts').innerHTML=products.slice(1).map(card).join('');
 document.getElementById('shopProducts').innerHTML=products.map(card).join('');
 // Soalan Hari Ini
 const quiz=document.getElementById('quiz'),num=document.getElementById('scoreNum'),dl=document.getElementById('scoreDelta'),gf=document.getElementById('gfill');
