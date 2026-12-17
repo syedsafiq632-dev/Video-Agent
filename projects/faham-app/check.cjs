@@ -48,6 +48,16 @@ fs.mkdirSync(outDir, { recursive: true });
   await page.waitForSelector('text=Teguran Ustaz', { timeout: 8000 }).catch(() => fail('tiada Teguran Ustaz'));
   await page.screenshot({ path: path.join(outDir, '8-recite-result.png') });
 
+  // Ruang Anak
+  await page.click('[data-go="home"] >> visible=true >> nth=0');
+  await page.click('[data-go="kids"] >> visible=true >> nth=0');
+  await page.click('[data-kid="1"]');
+  if (!(await page.locator('#kName').innerText()).includes('Umar')) fail('tukar anak tak berfungsi');
+  await page.locator('.kseg >> nth=1').locator('summary').click();
+  await page.waitForTimeout(300);
+  if (!(await page.locator('text=Adab tidur').isVisible())) fail('segmen Adab tak terbuka');
+  await page.screenshot({ path: path.join(outDir, '10-kids-umar.png') });
+
   // laluan dalami
   await page.goto(file);
   await page.click('[data-path-choice="dalami"]');

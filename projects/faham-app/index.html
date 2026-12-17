@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Faham — Prototaip app</title>
-<meta name="claude:search" content="Prototaip app mudah alih Islamik bernama Faham, untuk belajar agama dalam Bahasa Melayu. Pengguna boleh menjawab Soalan Hari Ini, melihat Skor Faham naik, dan tekan antara skrin: pembuka, utama, laluan belajar, skor ikut topik, live podcast, kedai buku, semak bacaan solat oleh ustaz, tanya ustaz dan pakej premium. Rupa seperti app telefon sebenar dalam warna hijau dan kelabu.">
+<meta name="claude:search" content="Prototaip app mudah alih Islamik bernama Faham, untuk belajar agama dalam Bahasa Melayu. Pengguna boleh menjawab Soalan Hari Ini, melihat Skor Faham naik, dan tekan antara skrin: pembuka, utama, laluan belajar, skor ikut topik, live podcast, ruang anak, kedai buku, semak bacaan solat oleh ustaz, tanya ustaz dan pakej premium. Rupa seperti app telefon sebenar dalam warna hijau dan kelabu.">
 <style>
 :root{
   --g:#9BC453; --g2:#86AE3F; --gl:#EEF6E2; --grey:#E4E6E5; --ink:#4B5E50; --ink2:#2E3B31;
@@ -264,6 +264,44 @@ textarea:focus{border-color:var(--g)}
 .pgrid .prod{width:auto}
 .banner{margin-top:12px;background:var(--ink2);color:#fff;border-radius:16px;padding:14px}
 .banner b{display:block;font-size:14.5px} .banner span{font-size:12.5px;opacity:.8}
+.kids-entry{display:flex;gap:12px;align-items:center;width:100%;text-align:left}
+.kids-entry b{display:block;font-size:15px} .kids-entry span{font-size:12.5px;color:var(--mut)}
+.kav-row{display:flex} .kav-row .kav+.kav{margin-left:-10px}
+.kav{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:var(--ink2);border:2.5px solid #fff;flex:none}
+.kswitch{display:flex;gap:8px;margin-top:14px}
+.kswitch button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 4px;border-radius:16px;background:#fff;border:2px solid transparent;font-size:13px;font-weight:700}
+.kswitch button small{font-size:11px;color:var(--mut);font-weight:500}
+.kswitch button.on{border-color:var(--g);background:#FBFDF7}
+.kswitch .kav{width:44px;height:44px;font-size:17px}
+.kreport{margin-top:12px;background:linear-gradient(150deg,#2E3B31,#4B5E50);color:#fff;border-radius:20px;padding:16px}
+.kr-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.kr-top b{font-size:15px}
+.kr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.kr-grid div{background:rgba(255,255,255,.1);border-radius:12px;padding:10px;text-align:center}
+.kr-grid b{display:block;font-size:22px;color:var(--g)} .kr-grid span{font-size:11px;opacity:.8}
+.kreport p{font-size:12.5px;line-height:1.45;margin-top:12px;opacity:.9}
+.kmode{display:flex;gap:12px;align-items:center;margin-top:10px;background:#E0663E;color:#fff;border-radius:16px;padding:14px;cursor:pointer}
+.kmode b{display:block;font-size:14.5px} .kmode span{font-size:12px;opacity:.9}
+.kseg{background:#fff;border-radius:18px;margin-top:10px;box-shadow:0 1px 3px rgba(40,60,40,.06);overflow:hidden}
+.kseg summary{list-style:none;display:flex;gap:12px;align-items:center;padding:14px;cursor:pointer}
+.kseg summary::-webkit-details-marker{display:none}
+.kseg .kn{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-size:24px;flex:none}
+.kseg small{font-size:10.5px;font-weight:800;color:var(--g2);letter-spacing:.3px}
+.kseg summary b{display:block;font-size:16px} .kseg summary span{display:block;font-size:12px;color:var(--mut);line-height:1.35}
+.kseg .bar{height:6px;background:var(--grey);border-radius:3px;margin-top:8px;overflow:hidden} .kseg .bar i{display:block;height:100%;background:var(--g)}
+.kseg .chev{color:#9AA49C;flex:none;transition:transform .2s} .kseg[open] .chev{transform:rotate(180deg)}
+.mods{list-style:none;padding:0 14px 10px;border-top:1px solid #F0F1EE}
+.mods li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #F4F5F2}
+.mods li:last-child{border:0}
+.mods li>i{width:22px;height:22px;border-radius:50%;border:2px solid #D5D9D4;flex:none}
+.mods li.done>i{background:var(--g);border-color:var(--g)} .mods li.cur>i{border-color:var(--g);box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 11px var(--g)}
+.mods li div{flex:1;min-width:0} .mods li b{font-size:14px;display:block} .mods li span{font-size:12px;color:var(--mut)}
+.mods li em{font-style:normal;font-size:11px;font-weight:700;background:var(--grey);color:var(--ink);padding:3px 8px;border-radius:10px;flex:none}
+.fam b{display:block;font-size:15px} .fam>span{font-size:12.5px;color:var(--mut)}
+.fam-days{display:flex;gap:5px;margin:12px 0 8px}
+.fam-days button{flex:1;padding:8px 0;border-radius:10px;background:var(--grey);font-size:11.5px;font-weight:700;color:var(--ink)}
+.fam-days button.on{background:var(--g);color:#fff}
+.fam small{font-size:12px;color:var(--ink)}
 .toast{position:absolute;left:50%;bottom:100px;transform:translate(-50%,20px);background:var(--ink2);color:#fff;font-size:13px;padding:11px 16px;border-radius:12px;opacity:0;transition:.25s;pointer-events:none;width:max-content;max-width:85%;text-align:center;z-index:9}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -339,6 +377,13 @@ textarea:focus{border-color:var(--g)}
         </div>
       </div>
 
+      <h3>Ruang Anak <a data-go="kids">Buka</a></h3>
+      <button class="card kids-entry" data-go="kids">
+        <div class="kav-row"><span class="kav" style="background:#FFE3B3">A</span><span class="kav" style="background:#CFE6F7">U</span></div>
+        <div style="flex:1;min-width:0"><b>Aisyah & Umar minggu ini</b><span>Aisyah: 5/7 hari · Umar: Solat Subuh 4 kali</span></div>
+        <span class="tag t-free">2 BARU</span>
+      </button>
+
       <h3>Sambung belajar <a data-go="learn">Semua</a></h3>
       <div class="card lesson only-baru" data-go="learn" style="cursor:pointer">
         <div class="thumb" style="background:#EEF6E2">🤲</div>
@@ -408,7 +453,7 @@ textarea:focus{border-color:var(--g)}
       <div class="card path"><div class="thumb" style="background:#EEF6E2">☝️</div><div class="info"><b>Akidah</b><div class="meta">14 pelajaran · <span style="color:#557A1E;font-weight:600">Asas percuma</span></div><div class="bar"><i style="width:80%"></i></div></div></div>
       <div class="card path"><div class="thumb" style="background:#E7EEF7">🕌</div><div class="info"><b>Fiqh Solat</b><div class="meta">20 pelajaran · selaras buku <i>Sempurnakan Solat</i></div><div class="bar"><i style="width:60%"></i></div></div></div>
       <div class="card path"><div class="thumb" style="background:#F6EED8">🏠</div><div class="info"><b>Keluarga & Harta</b><div class="meta">Zakat, faraid, hibah, nafkah</div><div class="bar"><i style="width:25%"></i></div></div></div>
-      <div class="card path"><div class="thumb" style="background:#F3E8F5">🧒</div><div class="info"><b>Didik Anak Solat</b><div class="meta">Untuk ibu bapa · 8 pelajaran</div><div class="bar"><i style="width:10%"></i></div></div></div>
+      <div class="card path" data-go="kids" style="cursor:pointer"><div class="thumb" style="background:#F3E8F5">🧒</div><div class="info"><b>Ruang Anak</b><div class="meta">Solat · Adab · Akhlak · Pemahaman</div><div class="bar"><i style="width:10%"></i></div></div></div>
       <div class="card path"><div class="thumb" style="background:#FCE9E2">📜</div><div class="info"><b>Sirah & Akhlak</b><div class="meta">Kisah Nabi ﷺ untuk kehidupan harian</div><div class="bar"><i style="width:40%"></i></div></div></div>
     </section>
 
@@ -530,7 +575,7 @@ textarea:focus{border-color:var(--g)}
         <div class="feat"><div class="ic">🎙️</div><div><b>Semak bacaan solat oleh ustaz</b><span>Teguran peribadi, 1 semakan sebulan setiap ahli.</span></div></div>
         <div class="feat"><div class="ic">💬</div><div><b>Tanya Ustaz tanpa nama</b><span>Jawapan dalam 24 jam.</span></div></div>
         <div class="feat"><div class="ic">📊</div><div><b>Laporan Skor Faham penuh</b><span>Trend 6 bulan, soalan paling sukar, sijil.</span></div></div>
-        <div class="feat"><div class="ic">👨‍👩‍👧</div><div><b>Skor seisi keluarga</b><span>Cabaran Soalan Hari Ini sesama keluarga.</span></div></div>
+        <div class="feat"><div class="ic">👨‍👩‍👧</div><div><b>Ruang Anak penuh</b><span>4 profil anak, laporan mingguan, Mod Anak, cabaran keluarga.</span></div></div>
         <div class="feat"><div class="ic">📚</div><div><b>Diskaun 20% buku AGR</b><span>Termasuk siri <i>Sempurnakan Solat</i>.</span></div></div>
         <div class="feat"><div class="ic">🚫</div><div><b>Tanpa iklan</b><span>Fokus belajar.</span></div></div>
       </div>
@@ -543,6 +588,87 @@ textarea:focus{border-color:var(--g)}
       <div class="freebox">🌱 <b>Sentiasa percuma:</b> ilmu fardu ain, seluruh Laluan Saudara Baru, waktu solat & azan, peringatan harian.</div>
       <button class="btn dark" style="margin-top:14px" data-toast="Ini prototaip. Bayaran belum diaktifkan.">Cuba 7 hari percuma</button>
       <p class="fine">Harga contoh untuk presentation · Batal bila-bila masa</p>
+    </section>
+
+    <!-- 10. RUANG ANAK -->
+    <section class="screen" id="kids">
+      <button class="back" data-go="home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M15 6l-6 6 6 6"/></svg>Utama</button>
+      <h2>Ruang Anak</h2>
+      <p class="sub">Ibu bapa pantau, anak belajar dengan seronok.</p>
+      <div class="kswitch" id="kswitch">
+        <button class="on" data-kid="0"><span class="kav" style="background:#FFE3B3">A</span>Aisyah<small>7 tahun</small></button>
+        <button data-kid="1"><span class="kav" style="background:#CFE6F7">U</span>Umar<small>10 tahun</small></button>
+        <button data-toast="Tambah profil anak (contoh)"><span class="kav" style="background:var(--grey)">+</span>Tambah<small>&nbsp;</small></button>
+      </div>
+
+      <div class="kreport">
+        <div class="kr-top"><b id="kName">Laporan Aisyah minggu ini</b><span class="tag t-free" id="kStar">⭐ 23 bintang</span></div>
+        <div class="kr-grid">
+          <div><b id="kDays">5/7</b><span>hari belajar</span></div>
+          <div><b id="kSolat">3</b><span>solat dicatat</span></div>
+          <div><b id="kMins">42</b><span>minit</span></div>
+        </div>
+        <p id="kTip">💡 Aisyah suka segmen Adab. Cuba ajak dia nyanyi lagu doa tidur malam ni.</p>
+      </div>
+
+      <div class="kmode" data-toast="Skrin bertukar ke Mod Anak. Keluar perlukan kata laluan ibu bapa. (contoh)">
+        <span style="font-size:26px">🧒</span><div style="flex:1"><b>Serah telefon kepada anak</b><span>Mod Anak: butang besar, tiada iklan, tiada kedai.</span></div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
+      </div>
+
+      <h3>4 segmen, ikut turutan</h3>
+      <p class="sub" style="font-size:12.5px;margin:-4px 0 10px">Mula dengan Solat. Segmen lain berjalan serentak, sedikit setiap hari.</p>
+        <details class="kseg" open>
+          <summary><span class="kn" style="background:#EEF6E2">🕌</span><div style="flex:1;min-width:0"><small>SEGMEN 1</small><b>Solat</b><span>Asas paling utama: dari wudhu hingga solat 5 waktu.</span><div class="bar"><i style="width:60%"></i></div></div><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <ol class="mods">
+            <li class="done"><i></i><div><b>Kenal waktu solat</b><span>5 waktu, bila & kenapa</span></div><em>Video</em></li>
+            <li class="done"><i></i><div><b>Wudhu langkah demi langkah</b><span>Ikut gerak bersama ibu bapa</span></div><em>Video</em></li>
+            <li class="cur"><i></i><div><b>Gerakan solat</b><span>Berdiri, rukuk, sujud, duduk</span></div><em>Kad imbas</em></li>
+            <li class=""><i></i><div><b>Bacaan dalam solat</b><span>Al-Fatihah perlahan-lahan, dengan audio</span></div><em>Audio</em></li>
+            <li class=""><i></i><div><b>Solat bersama keluarga</b><span>Cabaran solat berjemaah di rumah</span></div><em>Cabaran</em></li>
+          </ol>
+        </details>
+        <details class="kseg">
+          <summary><span class="kn" style="background:#FFF3DC">🤲</span><div style="flex:1;min-width:0"><small>SEGMEN 2</small><b>Adab</b><span>Amalan harian yang anak buat setiap hari.</span><div class="bar"><i style="width:45%"></i></div></div><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <ol class="mods">
+            <li class="done"><i></i><div><b>Adab makan</b><span>Bismillah, tangan kanan, duduk</span></div><em>Lagu</em></li>
+            <li class="cur"><i></i><div><b>Adab tidur</b><span>Doa sebelum tidur & bangun</span></div><em>Lagu</em></li>
+            <li class=""><i></i><div><b>Adab ke tandas</b><span>Doa masuk & keluar</span></div><em>Video</em></li>
+            <li class=""><i></i><div><b>Adab dengan ibu bapa</b><span>Salam, cakap lembut, minta izin</span></div><em>Cerita</em></li>
+            <li class=""><i></i><div><b>Adab di masjid</b><span>Senyap, kemas, hormat orang</span></div><em>Video</em></li>
+          </ol>
+        </details>
+        <details class="kseg">
+          <summary><span class="kn" style="background:#FCE9E2">💛</span><div style="flex:1;min-width:0"><small>SEGMEN 3</small><b>Akhlak</b><span>Sikap baik, belajar melalui kisah.</span><div class="bar"><i style="width:30%"></i></div></div><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <ol class="mods">
+            <li class="done"><i></i><div><b>Jujur</b><span>Kisah: amanah Nabi Muhammad ﷺ</span></div><em>Cerita</em></li>
+            <li class="cur"><i></i><div><b>Sabar</b><span>Bila marah, bila kena tunggu</span></div><em>Cerita</em></li>
+            <li class=""><i></i><div><b>Kasih sayang</b><span>Pada adik-beradik & haiwan</span></div><em>Cerita</em></li>
+            <li class=""><i></i><div><b>Tolong-menolong</b><span>Bantu orang tanpa disuruh</span></div><em>Cabaran</em></li>
+            <li class=""><i></i><div><b>Bersyukur</b><span>Ucap Alhamdulillah, tak membazir</span></div><em>Cerita</em></li>
+          </ol>
+        </details>
+        <details class="kseg">
+          <summary><span class="kn" style="background:#E7EEF7">🌙</span><div style="flex:1;min-width:0"><small>SEGMEN 4</small><b>Pemahaman</b><span>Faham kenapa kita buat semua ini.</span><div class="bar"><i style="width:20%"></i></div></div><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <ol class="mods">
+            <li class="done"><i></i><div><b>Siapa Allah</b><span>Pencipta segala-galanya</span></div><em>Video</em></li>
+            <li class=""><i></i><div><b>Rukun Islam</b><span>5 perkara, dengan lagu</span></div><em>Lagu</em></li>
+            <li class=""><i></i><div><b>Rukun Iman</b><span>6 perkara yang kita percaya</span></div><em>Lagu</em></li>
+            <li class=""><i></i><div><b>Kisah para Nabi</b><span>Satu kisah setiap minggu</span></div><em>Cerita</em></li>
+            <li class=""><i></i><div><b>Kenal Al-Quran</b><span>Kenapa kita baca & hormat</span></div><em>Video</em></li>
+          </ol>
+        </details>
+
+      <h3>Cabaran keluarga minggu ini</h3>
+      <div class="card fam">
+        <b>Solat Maghrib berjemaah 3 kali</b>
+        <span>Ayah jadi imam, anak-anak jadi makmum.</span>
+        <div class="fam-days"><button class="on">Isn</button><button class="on">Sel</button><button>Rab</button><button>Kha</button><button>Jum</button><button>Sab</button><button>Ahd</button></div>
+        <small>2/3 selesai · Hadiah: lencana "Keluarga Berjemaah" 🏅</small>
+      </div>
+
+      <div class="note"><span>📖</span><span>Rasulullah ﷺ menyuruh anak diajak solat pada umur 7 tahun (riwayat Abu Daud). Faham ikut rentak umur: main dan cerita dahulu, disiplin kemudian.</span></div>
+      <p class="fine">Pakej Keluarga Premium: sehingga 4 profil anak · Kad Imbas Solat Anak di tab Kedai</p>
     </section>
 
     <!-- 9. KEDAI -->
@@ -625,6 +751,21 @@ function toast(msg){
 // gelombang suara
 const wave = document.getElementById('wave');
 for (let i = 0; i < 28; i++){ const b = document.createElement('i'); b.style.animationDelay = (i * 37 % 700) + 'ms'; wave.appendChild(b); }
+// Ruang Anak
+const kids=[
+ {n:'Aisyah',st:'⭐ 23 bintang',d:'5/7',s:'3',m:'42',t:'💡 Aisyah suka segmen Adab. Cuba ajak dia nyanyi lagu doa tidur malam ni.'},
+ {n:'Umar',st:'⭐ 41 bintang',d:'6/7',s:'4',m:'65',t:'💡 Umar dah solat Subuh 4 kali minggu ni. Puji dia depan keluarga, itu hadiah paling besar.'}
+];
+document.getElementById('kswitch').addEventListener('click',e=>{
+  const b=e.target.closest('[data-kid]'); if(!b)return;
+  const k=kids[b.dataset.kid];
+  document.querySelectorAll('#kswitch [data-kid]').forEach(x=>x.classList.toggle('on',x===b));
+  document.getElementById('kName').textContent='Laporan '+k.n+' minggu ini';
+  document.getElementById('kStar').textContent=k.st;
+  document.getElementById('kDays').textContent=k.d;document.getElementById('kSolat').textContent=k.s;document.getElementById('kMins').textContent=k.m;
+  document.getElementById('kTip').textContent=k.t;
+});
+document.querySelector('.fam-days').addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.classList.toggle('on');});
 // Produk (contoh)
 const products=[
  {t:'Buku Sempurnakan Solat',c:'c1',k:'SEMPURNA-<br>KAN<br>SOLAT',d:'Pelajaran: Fiqh Solat',p:'RM39.90'},
