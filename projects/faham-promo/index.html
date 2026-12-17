@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Rubik;font-weight:700;src:url(../../node_modules/@fontsource/rubik/files/rubik-latin-700-normal.woff2)}
+@font-face{font-family:Rubik;font-weight:800;src:url(../../node_modules/@fontsource/rubik/files/rubik-latin-800-normal.woff2)}
+@font-face{font-family:Rubik;font-weight:900;src:url(../../node_modules/@fontsource/rubik/files/rubik-latin-900-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:600;src:url(../../node_modules/@fontsource/nunito-sans/files/nunito-sans-latin-600-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:800;src:url(../../node_modules/@fontsource/nunito-sans/files/nunito-sans-latin-800-normal.woff2)}
+:root{--dk:#2E3B31;--dk2:#1E2821;--ink:#4B5E50;--lime:#9BC453;--lt:#F6F7F5;--or:#F4A259;--red:#E0663E}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--dk2)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Nunito,sans-serif;color:var(--lt)}
+#bgDark{position:absolute;inset:0;background:radial-gradient(ellipse 100% 70% at 50% 40%,#3A4B3E 0%,#2E3B31 45%,#18201A 100%)}
+#bgLight{position:absolute;inset:0;background:radial-gradient(ellipse 100% 70% at 50% 35%,#FFFFFF 0%,#F6F7F5 55%,#E4E6E5 100%);opacity:0}
+#dots{position:absolute;inset:-120px;opacity:.10;background-image:radial-gradient(circle,#9BC453 3px,transparent 3.5px);background-size:60px 60px}
+.scene{position:absolute;inset:0;opacity:0}
+.c{position:absolute;left:60px;right:60px;text-align:center}
+.H{font-family:Rubik,sans-serif;font-weight:900;line-height:1.02;letter-spacing:-2px}
+.h{font-family:Rubik,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-1px}
+.sub{font-weight:600;font-size:46px;line-height:1.3;color:#C9D6CB}
+.lime{color:var(--lime)} .or{color:var(--or)} .dkc{color:var(--dk)}
+.tag{display:inline-block;font-family:Rubik;font-weight:800;font-size:34px;letter-spacing:3px;padding:12px 30px;border-radius:40px;background:var(--lime);color:var(--dk2)}
+.phone{position:absolute;width:470px;height:1017px;border-radius:64px;border:16px solid #10160F;overflow:hidden;background:#fff;box-shadow:0 50px 100px rgba(0,0,0,.45)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pain{position:absolute;left:80px;right:80px;height:210px;border-radius:36px;background:#fff;color:var(--dk);display:flex;align-items:center;gap:36px;padding:0 48px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.pain .x{width:96px;height:96px;border-radius:50%;background:var(--red);color:#fff;font-family:Rubik;font-weight:900;font-size:60px;display:grid;place-items:center;flex:none}
+.pain b{font-family:Rubik;font-weight:800;font-size:58px;line-height:1.1}
+.chip{display:inline-flex;align-items:center;gap:14px;font-family:Rubik;font-weight:800;font-size:44px;padding:20px 34px;border-radius:28px;background:rgba(255,255,255,.1);color:#fff;margin:10px}
+.card{position:absolute;border-radius:40px;padding:44px}
+.bar{height:30px;border-radius:15px;background:rgba(59,42,18,.18);overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;border-radius:15px;background:#3B2A12}
+.tile{position:absolute;width:440px;height:330px;border-radius:40px;padding:34px;display:flex;flex-direction:column;justify-content:space-between}
+.tile span{font-size:110px;line-height:1}
+.tile b{font-family:Rubik;font-weight:800;font-size:48px;white-space:nowrap;color:var(--dk)}
+.who{display:flex;align-items:center;gap:30px;height:140px;padding:0 44px;border-radius:32px;background:#fff;margin-top:22px}
+.who .ck{width:84px;height:84px;border-radius:50%;border:6px solid #D5D9D4;display:grid;place-items:center;font-family:Rubik;font-weight:900;font-size:50px;color:#fff;flex:none}
+.who b{font-family:Rubik;font-weight:800;font-size:56px;color:var(--dk)}
+.who small{margin-left:auto;font-weight:800;font-size:36px;color:#9AA49C}
+.win{display:flex;align-items:center;gap:34px;margin-top:40px}
+.win .ok{width:110px;height:110px;border-radius:32px;background:var(--lime);color:var(--dk2);font-family:Rubik;font-weight:900;font-size:66px;display:grid;place-items:center;flex:none}
+.win b{font-family:Rubik;font-weight:800;font-size:62px;line-height:1.1;text-align:left}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+.fs{position:absolute;inset:0;opacity:0}
+.fs .ph{position:absolute;left:56px;top:440px;width:508px;height:1067px;border-radius:60px;border:14px solid #10160F;overflow:hidden;background:#fff;box-shadow:0 50px 100px rgba(0,0,0,.5)}
+.fs .ph img{width:480px;height:1039px;display:block}
+.hl{position:absolute;border:6px solid var(--lime);border-radius:22px;box-shadow:0 0 0 9999px rgba(20,28,22,0);background:rgba(155,196,83,.10)}
+.ln{position:absolute;height:6px;background:var(--lime);transform-origin:left center}
+.co{position:absolute;left:600px;width:440px;display:flex;gap:20px;align-items:center;background:#fff;border-radius:28px;padding:20px 22px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.co .n{width:62px;height:62px;border-radius:50%;background:var(--lime);color:var(--dk2);font-family:Rubik;font-weight:900;font-size:36px;display:grid;place-items:center;flex:none}
+.co b{display:block;font-family:Rubik;font-weight:800;font-size:38px;line-height:1.08;color:var(--dk)}
+.co small{display:block;font-weight:700;font-size:28px;line-height:1.2;color:#5F6E62;margin-top:4px}
+.fs .cap{position:absolute;left:60px;right:60px;top:1560px;text-align:center;font-family:Rubik;font-weight:800;font-size:58px;line-height:1.15}
+.phone.sm{width:300px;height:640px;border-width:12px;border-radius:44px}
+#prog{position:absolute;left:0;top:0;height:10px;width:0;background:var(--lime)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bgDark"></div><div id="bgLight"></div><div id="dots"></div>
+
+  <!-- S1 0-4.5 HOOK -->
+  <div class="scene" id="s1">
+    <div class="c sub" id="s1a" style="top:620px;font-size:56px">Anak tanya:</div>
+    <div class="c H" id="s1b" style="top:730px;font-size:128px">"Ayah, kenapa<br>kita <span class="lime">solat?</span>"</div>
+  </div>
+  <!-- S2 4.5-8.5 -->
+  <div class="scene" id="s2">
+    <div class="c H" id="s2a" style="top:700px;font-size:150px">Kita<br>terdiam.</div>
+    <div class="c sub" id="s2b" style="top:1060px;font-size:54px">Nak jawab, tapi<br>kita sendiri pun tak pasti.</div>
+  </div>
+  <!-- S3 8.5-15 PAIN STACK -->
+  <div class="scene" id="s3">
+    <div class="c h" id="s3t" style="top:250px;font-size:84px">Ramai ibu bapa<br><span class="or">rasa begini:</span></div>
+    <div class="pain" id="p1" style="top:600px"><div class="x">✕</div><b>Segan nak tanya<br>soalan asas</b></div>
+    <div class="pain" id="p2" style="top:850px"><div class="x">✕</div><b>Ilmu bersepah,<br>tak tahu mana betul</b></div>
+    <div class="pain" id="p3" style="top:1100px"><div class="x">✕</div><b>Tak pasti solat<br>sendiri sempurna</b></div>
+    <div class="pain" id="p4" style="top:1350px"><div class="x">✕</div><b>Tiada masa duduk<br>belajar bersama</b></div>
+  </div>
+  <!-- S4 15-18.5 -->
+  <div class="scene" id="s4">
+    <div class="c H" id="s4a" style="top:560px;font-size:120px">Anak membesar<br><span class="or">setiap hari.</span></div>
+    <div class="c H" id="s4b" style="top:1060px;font-size:120px">Masa tak<br>menunggu.</div>
+  </div>
+  <!-- S5 18.5-22.5 REVEAL -->
+  <div class="scene" id="s5">
+    <div class="c" id="s5t" style="top:560px"><span class="tag">MEMPERKENALKAN</span></div>
+    <div class="c H" id="s5a" style="top:700px;font-size:260px;letter-spacing:-8px">Fa<span class="lime">ham</span>.</div>
+    <div class="c h" id="s5b" style="top:1010px;font-size:72px">Belajar Islam,<br><span class="lime">faham betul-betul.</span></div>
+    <div class="c sub" id="s5c" style="top:1240px">Untuk seluruh keluarga.</div>
+  </div>
+  <div id="feats"></div>
+  <!-- S12 51-55 APA DIBANTU -->
+  <div class="scene" id="s12">
+    <div class="c H" id="s12a" style="top:230px;font-size:104px">Dengan <span class="lime">Faham</span>:</div>
+    <div style="position:absolute;left:100px;right:80px;top:400px">
+      <div class="win" id="v1"><div class="ok">✓</div><b>Ibu bapa yakin<br>mengajar anak</b></div>
+      <div class="win" id="v2"><div class="ok">✓</div><b>Anak seronok<br>belajar agama</b></div>
+      <div class="win" id="v3"><div class="ok">✓</div><b>Ilmu disemak,<br>bukan sekadar ditonton</b></div>
+      <div class="win" id="v4"><div class="ok">✓</div><b>Satu keluarga,<br>makin faham</b></div>
+    </div>
+    <div class="phone sm" id="f1p" style="left:120px;top:1430px;transform:rotate(-10deg)"><img src="assets/kids.png"></div>
+    <div class="phone sm" id="f3p" style="left:700px;top:1430px;transform:rotate(10deg)"><img src="assets/recite.png"></div>
+    <div class="phone sm" id="f2p" style="left:410px;top:1390px"><img src="assets/home.png"></div>
+  </div>
+  <!-- S13 55-60 CTA (lime) -->
+  <div class="scene" id="s13" style="background:var(--lime)">
+    <div class="c H dkc" id="s13a" style="top:430px;font-size:240px;letter-spacing:-8px">Faham.</div>
+    <div class="c h dkc" id="s13b" style="top:720px;font-size:66px">Belajar Islam sekeluarga,<br>10 minit semalam.</div>
+    <div class="c" id="s13c" style="top:960px"><div style="display:inline-block;background:var(--dk);border-radius:40px;padding:40px 70px;text-align:center">
+      <div class="h" style="font-size:44px;color:#C9D6CB">Pakej Keluarga</div>
+      <div class="H" style="font-size:150px;color:#fff">RM19.90<span style="font-size:56px;color:#C9D6CB">/bulan</span></div>
+      <div class="h lime" style="font-size:44px">Asas agama percuma selamanya</div>
+    </div></div>
+    <div class="c" id="s13d" style="top:1380px"><span class="tag" style="background:var(--dk);color:#fff;font-size:44px;padding:18px 44px">AKAN DATANG</span></div>
+    <div class="c" id="s13e" style="top:1580px"><img src="assets/agr-logo.png" style="height:120px;background:#fff;border-radius:24px;padding:14px 30px"></div>
+  </div>
+
+  <div id="flash"></div>
+  <div id="prog"></div>
+</div>
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+const D=60;
+const tl=gsap.timeline({paused:true,onUpdate:()=>bg(tl.time())});
+function bg(t){
+  document.getElementById('dots').style.transform=`translate(${-t*8}px,${-t*14}px)`;
+  document.getElementById('prog').style.width=(t/D*1080)+'px';
+}
+const show=(id,a,d)=>{tl.to(id,{opacity:1,duration:.3},a);tl.to(id,{opacity:0,duration:.3},a+d-.3);};
+const up={y:70,opacity:0,duration:.5,ease:'power3.out'};
+const pop={scale:.4,opacity:0,duration:.55,ease:'back.out(2)'};
+const slam={scale:1.8,opacity:0,duration:.4,ease:'power4.out'};
+const flash=a=>tl.fromTo('#flash',{opacity:.55},{opacity:0,duration:.35,immediateRender:false},a);
+
+// S1 hook 0-4
+show('#s1',0,4);
+tl.from('#s1a',up,.3).from('#s1b',{...slam,duration:.6},.9);
+tl.to('#s1b',{scale:1.04,duration:2.4,ease:'none'},1.5);
+// S2 4-7.5
+show('#s2',4,3.5);
+tl.from('#s2a',slam,4.15).from('#s2b',up,5.1);
+// S3 pain 7.5-13.5
+show('#s3',7.5,6);
+tl.from('#s3t',up,7.6);
+['#p1','#p2','#p3','#p4'].forEach((p,i)=>{const a=8.2+i*1.1;
+  tl.from(p,{x:i%2?700:-700,opacity:0,duration:.45,ease:'power4.out'},a).from(p+' .x',{scale:0,rotation:-90,duration:.4,ease:'back.out(3)'},a+.25);});
+tl.to('#s3 .pain',{x:i=>i%2?-10:10,duration:.08,yoyo:true,repeat:5},12.7);
+// S4 13.5-16.5
+show('#s4',13.5,3);
+tl.from('#s4a',up,13.6).from('#s4b',slam,14.8);
+// S5 reveal 16.5-20
+flash(16.5);
+show('#s5',16.5,3.5);
+tl.from('#s5t',pop,16.6).from('#s5a',{scale:.2,opacity:0,duration:.8,ease:'back.out(1.6)'},16.75).from('#s5b',up,17.6).from('#s5c',up,18.2);
+
+// CIRI: skrin app sebenar + penanda
+const K=480/390, PX=56+14, PY=440+14;
+const F=[
+ {img:'home.png',t:'Skrin utama',s:'Keluarga yang nampak dulu',cap:'Buka app, terus nampak<br><span class="lime">apa keluarga perlu buat.</span>',
+  c:[[142,368,'Sesi Keluarga','Malam ini, satu tekan'],[420,637,'Skor Faham','Ilmu ibu bapa, naik setiap hari'],[650,790,'Skor anak','% mudah, terus di bawah']]},
+ {img:'sesi.png',t:'Sesi Keluarga',s:'10 minit sebelum tidur',cap:'Tak perlu pandai bercerita.<br><span class="lime">Faham sediakan semuanya.</span>',
+  c:[[170,300,'Dengar kisah','5 minit, ikut umur anak'],[310,525,'Anak jawab sendiri','Betul? Dapat bintang ⭐'],[535,630,'Doa bersama','Tulisan + maksud']]},
+ {img:'famh.png',t:'Pantau keluarga',s:'Skor, cabaran & soalan harian',cap:'Semua kemajuan,<br><span class="lime">sekali pandang.</span>',
+  c:[[56,222,'Skor setiap anak','Solat, Adab, Akhlak, Pemahaman'],[233,378,'Cabaran mingguan','Siapa dah buat, siapa belum'],[392,713,'Soalan Hari Ini','Ustaz terang dalam 60 saat']]},
+ {img:'kids.png',t:'Ruang Anak',s:'Anak belajar dengan seronok',cap:'Video, lagu, cerita.<br><span class="lime">Disusun ikut turutan.</span>',
+  c:[[155,257,'Profil setiap anak','Hingga 4 anak'],[270,447,'Laporan mingguan','Hari belajar, solat, minit'],[458,543,'Mod Anak','Butang besar, tiada iklan'],[565,760,'4 segmen','Solat → Adab → Akhlak → Pemahaman']]},
+ {img:'learn-fam.png',t:'Ruang Belajar',s:'Dua struktur yang jelas',cap:'Belajar sebagai keluarga,<br><span class="lime">dan untuk diri sendiri.</span>',
+  c:[[148,186,'Keluarga | Saya','Dua tab, dua laluan'],[237,372,'Siri Kisah 25 Nabi','Satu kisah setiap malam'],[406,612,'Ruang Anak','4 segmen ikut turutan'],[632,790,'Didik anak cara Islam','Khas untuk ibu bapa']]},
+ {img:'recite.png',t:'Disemak ustaz',s:'Bukan sekadar menonton',cap:'Ada soalan segan nak tanya?<br><span class="lime">Tanya Ustaz, tanpa nama.</span>',
+  c:[[160,268,'Rakam bacaan solat','Terus dari telefon'],[356,505,'Ustaz tegur peribadi','Apa yang dah bagus'],[505,740,'Apa perlu diperbaiki','Dengan rujukan buku']]}
+];
+const FS=20, FD=5.3, host=document.getElementById('feats');
+F.forEach((f,i)=>{
+  const id='f'+i, a=FS+i*FD;
+  let h=`<div class="fs" id="${id}">
+    <div class="c" style="top:110px"><span class="tag">CIRI ${i+1}</span></div>
+    <div class="c H" style="top:200px;font-size:104px">${f.t}</div>
+    <div class="c h lime" style="top:325px;font-size:54px">${f.s}</div>
+    <div class="ph"><img src="assets/${f.img}"></div>`;
+  f.c.forEach((c,j)=>{const top=PY+c[0]*K, ht=(c[1]-c[0])*K, cy=top+ht/2;
+    h+=`<div class="hl" style="left:${PX-4}px;top:${top-4}px;width:${480+8}px;height:${ht+8}px"></div>
+    <div class="ln" style="left:${PX+484}px;top:${cy-3}px;width:${600-PX-484}px"></div>
+    <div class="co" style="top:${cy-62}px"><div class="n">${j+1}</div><div><b>${c[2]}</b><small>${c[3]}</small></div></div>`;});
+  h+=`<div class="cap">${f.cap}</div></div>`;
+  host.insertAdjacentHTML('beforeend',h);
+  const S='#'+id;
+  show(S,a,FD);
+  tl.from(S+' .tag',pop,a+.05).from(S+' .H',up,a+.15).from(S+' .h',up,a+.3)
+    .from(S+' .ph',{x:-700,rotation:-8,duration:.7,ease:'power3.out'},a+.2)
+    .from(S+' .cap',up,a+.6);
+  const n=f.c.length, step=(FD-1.6)/n;
+  [...document.querySelectorAll(S+' .hl')].forEach((el,j)=>{const t=a+1.0+j*step;
+    tl.from(el,{opacity:0,scale:1.08,duration:.35,ease:'power2.out'},t)
+      .from(document.querySelectorAll(S+' .ln')[j],{scaleX:0,duration:.25,ease:'power2.out'},t+.2)
+      .from(document.querySelectorAll(S+' .co')[j],{x:120,opacity:0,duration:.4,ease:'back.out(1.8)'},t+.3);
+    if(j<n-1) tl.to(el,{opacity:.35,duration:.3},t+step-.1);
+  });
+});
+// S12 apa dibantu 51.8-55.3
+show('#s12',51.8,3.5);
+tl.from('#s12a',up,51.9);
+tl.from(['#v1','#v2','#v3','#v4'],{x:-120,opacity:0,stagger:.4,duration:.4,ease:'power3.out'},52.2);
+tl.from(['#v1 .ok','#v2 .ok','#v3 .ok','#v4 .ok'],{scale:0,rotation:-90,stagger:.4,duration:.35,ease:'back.out(3)'},52.35);
+tl.from(['#f1p','#f2p','#f3p'],{y:700,stagger:.15,duration:.7,ease:'power3.out'},52.4);
+// S13 CTA 55.3-60
+flash(55.3);
+show('#s13',55.3,5);
+tl.from('#s13a',{scale:.3,opacity:0,duration:.7,ease:'back.out(1.7)'},55.4).from('#s13b',up,55.9)
+  .from('#s13c',{y:200,opacity:0,duration:.6,ease:'power3.out'},56.3).from('#s13d',pop,56.9).from('#s13e',up,57.3);
+tl.to('#s13c',{scale:1.03,yoyo:true,repeat:3,duration:.4,ease:'sine.inOut'},57.5);
+tl.set({},{},D);
+
+window.__seek=t=>{tl.seek(t,false);bg(t);};
+window.__dur=D;
+window.__seek(0);
+if(!navigator.webdriver){tl.play();}
+</script>
+</body>
+</html>
