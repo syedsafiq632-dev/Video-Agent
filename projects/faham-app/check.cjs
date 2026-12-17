@@ -24,6 +24,15 @@ fs.mkdirSync(outDir, { recursive: true });
   if (!(await visible('home'))) fail('home tak kelihatan selepas pilih laluan');
   if (!(await page.locator('#home').innerText()).includes('Asas Solat untuk Mualaf')) fail('laluan mualaf tak ubah kandungan');
 
+  // Soalan Hari Ini
+  await page.click('[data-opt="b"]');
+  await page.waitForTimeout(1200);
+  if (!(await page.locator('#qzRes').isVisible())) fail('keputusan soalan tak keluar');
+  if ((await page.locator('#scoreNum').innerText()) !== '642') fail('skor tak naik ke 642');
+  await page.screenshot({ path: path.join(outDir, '1b-quiz.png'), fullPage: false });
+  await page.locator('#qzRes').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: path.join(outDir, '1c-quiz-res.png') });
+
   const screens = ['home', 'learn', 'analysis', 'recite', 'ask', 'premium', 'notif'];
   for (const [i, s] of screens.entries()) {
     await page.click(`[data-go="${s}"] >> visible=true >> nth=0`);

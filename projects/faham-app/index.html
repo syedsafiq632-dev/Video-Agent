@@ -193,6 +193,56 @@ textarea:focus{border-color:var(--g)}
 .nlist b{font-size:14px;display:block} .nlist span{font-size:12.5px;color:var(--mut);line-height:1.4;display:block}
 .nlist time{font-size:11px;color:#A6AFA8;margin-left:auto;flex:none}
 .back{display:inline-flex;align-items:center;gap:4px;font-size:14px;font-weight:600;color:var(--g2);margin-top:4px}
+.greet{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.pill{display:flex;align-items:center;gap:6px;background:#fff;border-radius:20px;padding:8px 12px;font-size:12.5px;font-weight:600;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.06);flex:none}
+.score{display:block;width:100%;text-align:left;margin-top:14px;background:linear-gradient(150deg,#2E3B31,#4B5E50);color:#fff;border-radius:24px;padding:18px}
+.sc-top{display:flex;justify-content:space-between;font-size:13px;font-weight:600;opacity:.9}
+.streak{background:rgba(255,255,255,.12);padding:3px 9px;border-radius:12px;font-size:12px}
+.sc-mid{display:flex;align-items:center;gap:16px;margin-top:10px}
+.gauge{position:relative;width:150px;height:84px;overflow:hidden;flex:none}
+.gfill{position:absolute;inset:0 0 auto 0;width:150px;height:150px;border-radius:50%;background:conic-gradient(from 270deg,var(--g) 0 calc(var(--p,.6)*180deg),rgba(255,255,255,.15) 0 180deg,transparent 0);transition:--p 1s}
+.gin{position:absolute;left:17px;top:17px;width:116px;height:116px;border-radius:50%;background:#3A4B3E;text-align:center;padding-top:12px}
+.gin b{font-size:34px;letter-spacing:-1px;display:block;line-height:1}
+.gin small{font-size:10.5px;opacity:.7}
+.sc-side{font-size:12.5px;line-height:1.4}
+.delta{color:var(--g);font-weight:700}
+.delta .up{font-size:24px;display:block;margin-top:2px}
+.band{opacity:.8;margin-top:8px}
+.sc-topics{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.sc-topics span{font-size:11.5px;background:rgba(255,255,255,.1);padding:5px 9px;border-radius:10px}
+.sc-topics b{color:var(--g)} .sc-topics .lo b{color:#F2C46B}
+.quiz{margin-top:12px;border:2px solid var(--g)}
+.qz-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.qz-q{font-size:16.5px;font-weight:700;line-height:1.4;margin:12px 0}
+.qz-opts{display:flex;flex-direction:column;gap:8px}
+.opt{position:relative;overflow:hidden;text-align:left;padding:13px 50px 13px 14px;border-radius:14px;border:1.5px solid #E3E6E2;font-size:14px;font-weight:600;background:#fff;line-height:1.35}
+.opt i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--grey);z-index:0;transition:width .8s ease}
+.opt em{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-style:normal;font-size:13px;font-weight:800;color:var(--ink)}
+.opt{isolation:isolate} .opt i{z-index:-1}
+.quiz.done .opt{pointer-events:none}
+.quiz.done .opt[data-right]{border-color:var(--g)} .quiz.done .opt[data-right] i{background:#DDEFC4}
+.opt.wrong{border-color:#E0663E} .opt.wrong i{background:#FBE1D8}
+.qz-res{display:none;margin-top:12px}
+.quiz.done .qz-res{display:block;animation:in .3s ease}
+.qz-stat{background:#FFF3DC;border-radius:12px;padding:11px 12px;font-size:13.5px}
+.qz-stat b{color:#B5651D;font-size:16px}
+.vid{display:flex;gap:12px;align-items:center;margin-top:10px;background:var(--ink2);color:#fff;border-radius:14px;padding:12px;cursor:pointer}
+.vid b{font-size:14px;display:block} .vid span{font-size:12px;opacity:.75}
+.vplay{width:44px;height:44px;border-radius:12px;background:var(--g);display:grid;place-items:center;flex:none}
+.btn.wa{background:#25D366;margin-top:10px}
+.live{margin-top:12px;background:linear-gradient(140deg,#3B2F2A,#6B4A35);color:#fff;border-radius:20px;padding:16px}
+.lv-top{display:flex;gap:6px}
+.live>b{display:block;font-size:17px;margin-top:10px}
+.live>span{display:block;font-size:12.5px;opacity:.8;margin-top:3px}
+.lv-cd{display:flex;gap:8px;margin-top:12px;align-items:stretch}
+.lv-cd div{background:rgba(255,255,255,.12);border-radius:10px;padding:6px 10px;text-align:center;font-size:10.5px}
+.lv-cd div b{display:block;font-size:18px}
+.lv-cd button{margin-left:auto;background:#fff;color:#3B2F2A;border-radius:10px;padding:0 12px;font-size:12.5px;font-weight:700}
+.live small{display:block;margin-top:10px;font-size:11.5px;opacity:.7}
+.trend{display:flex;gap:8px;align-items:flex-end;height:90px;margin-top:14px}
+.trend i{flex:1;background:var(--grey);border-radius:6px 6px 3px 3px} .trend i.now{background:var(--g)}
+.trend-l{display:flex;gap:8px;margin-top:6px} .trend-l span{flex:1;text-align:center;font-size:10.5px;color:var(--mut)}
+@property --p{syntax:"<number>";inherits:false;initial-value:0}
 .toast{position:absolute;left:50%;bottom:100px;transform:translate(-50%,20px);background:var(--ink2);color:#fff;font-size:13px;padding:11px 16px;border-radius:12px;opacity:0;transition:.25s;pointer-events:none;width:max-content;max-width:85%;text-align:center;z-index:9}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -240,19 +290,35 @@ textarea:focus{border-color:var(--g)}
 
     <!-- 2. UTAMA -->
     <section class="screen" id="home">
-      <p class="sub" style="margin-top:2px">Assalamualaikum,</p>
-      <h2 style="margin-top:0">Ahmad 👋</h2>
+      <div class="greet"><div><p class="sub">Assalamualaikum,</p><h2 style="margin:0">Ahmad</h2></div>
+        <button class="pill" data-go="notif"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Asar 4:28 · 1j 12m</button></div>
 
-      <div class="prayer" style="margin-top:12px">
-        <div class="loc"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>Kuala Lumpur · WLY01</div>
-        <div class="next">Asar 4:28 ptg</div>
-        <div class="cd">Lagi 1 jam 12 minit</div>
-        <div class="ptimes">
-          <div>Subuh<b>5:58</b></div><div>Zohor<b>1:12</b></div><div class="cur">Asar<b>4:28</b></div><div>Maghrib<b>7:13</b></div><div>Isyak<b>8:27</b></div>
+      <button class="score" data-go="analysis">
+        <div class="sc-top"><span>Skor Faham</span><span class="streak">🔥 7 hari</span></div>
+        <div class="sc-mid">
+          <div class="gauge"><div class="gfill" id="gfill"></div><div class="gin"><b id="scoreNum">634</b><small>daripada 850</small></div></div>
+          <div class="sc-side"><div class="delta" id="scoreDelta">Jawab soalan hari ini<br>untuk +8 mata</div><div class="band">Tahap: <b>Baik</b><br>Naik 34 bulan ini</div></div>
+        </div>
+        <div class="sc-topics"><span>Akidah <b>80</b></span><span>Solat <b>71</b></span><span class="lo">Sujud sahwi <b>52</b></span><span class="lo">Zakat <b>45</b></span></div>
+      </button>
+
+      <div class="card quiz" id="quiz">
+        <div class="qz-head"><span class="tag t-pro">SOALAN HARI INI · #128</span><span class="sub" style="font-size:12px">12,408 dah jawab</span></div>
+        <p class="qz-q">Terlupa tahiyat awal dan sudah berdiri tegak untuk rakaat ketiga. Apa yang perlu dibuat?</p>
+        <div class="qz-opts">
+          <button class="opt" data-opt="a" data-pct="41">Duduk semula dan baca tahiyat awal<i></i><em></em></button>
+          <button class="opt" data-opt="b" data-pct="38" data-right>Teruskan solat, sujud sahwi sebelum salam<i></i><em></em></button>
+          <button class="opt" data-opt="c" data-pct="21">Batalkan dan ulang solat dari awal<i></i><em></em></button>
+        </div>
+        <div class="qz-res" id="qzRes">
+          <div class="qz-stat"><b>62%</b> rakyat Malaysia jawab salah soalan ini.</div>
+          <div class="vid" data-toast="Video penerangan ustaz dimainkan (contoh)"><div class="vplay"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></div><div><b>Ustaz terangkan dalam 60 saat</b><span>Kenapa tak boleh duduk semula · Fiqh Solat</span></div></div>
+          <button class="btn wa" data-toast="Dikongsi ke WhatsApp: &quot;Aku jawab betul. Kau berani cuba?&quot; (contoh)">Cabar kawan di WhatsApp</button>
+          <p class="fine" style="margin-top:8px">Soalan baharu esok, 6:00 pagi · Contoh, akan disahkan panel ustaz</p>
         </div>
       </div>
 
-      <h3>Pelajaran hari ini <a data-go="learn">Semua</a></h3>
+      <h3>Sambung belajar <a data-go="learn">Semua</a></h3>
       <div class="card lesson only-baru" data-go="learn" style="cursor:pointer">
         <div class="thumb" style="background:#EEF6E2">🤲</div>
         <div><span class="tag t-free">PERCUMA</span><b style="margin-top:5px">Asas Solat untuk Mualaf</b><div class="meta">Pelajaran 3 daripada 12 · 5 minit</div></div>
@@ -264,14 +330,12 @@ textarea:focus{border-color:var(--g)}
         <div class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></div>
       </div>
 
-      <div class="row2">
-        <div class="card mini"><b>🔥 7</b><span>hari berturut-turut</span><div class="days"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></div></div>
-        <div class="card mini" data-go="analysis" style="cursor:pointer"><b>72%</b><span>kefahaman keseluruhan</span><div class="days"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i></div></div>
-      </div>
-
-      <div class="quote">
-        <p>“Sesungguhnya bersama kesusahan itu ada kemudahan.”</p>
-        <small>Surah Al-Insyirah, 94:6 · Peringatan harian</small>
+      <div class="live">
+        <div class="lv-top"><span class="tag" style="background:#E0663E;color:#fff">● LIVE PODCAST</span><span class="tag t-pro">PREMIUM</span></div>
+        <b>Bual Santai: Solat Kita Diterima ke?</b>
+        <span>Bersama Ustaz Panel Faham · Sabtu ini, 9:00 malam</span>
+        <div class="lv-cd"><div><b>3</b>hari</div><div><b>07</b>jam</div><div><b>42</b>minit</div><button data-toast="Kami akan ingatkan anda 15 minit sebelum live (contoh)">Ingatkan saya</button></div>
+        <small>Hantar soalan sebelum live · 11 rakaman lepas boleh didengar</small>
       </div>
 
       <h3>Bersama ustaz</h3>
@@ -329,22 +393,25 @@ textarea:focus{border-color:var(--g)}
 
     <!-- 4. ANALISIS -->
     <section class="screen" id="analysis">
-      <h2>Analisis Kefahaman</h2>
-      <p class="sub">Berdasarkan 46 soalan kuiz dalam 30 hari.</p>
-      <div class="card" style="margin-top:14px;text-align:center">
-        <div class="ring"><div><div><b>72%</b><span>faham</span></div></div></div>
-        <p class="sub" style="margin-top:10px;font-size:13px">Naik <b style="color:var(--g2)">+9%</b> berbanding bulan lepas</p>
+      <h2>Skor Faham</h2>
+      <p class="sub">Skor ilmu anda, dikemas kini setiap hari.</p>
+      <div class="card" style="margin-top:14px">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end"><div><b style="font-size:40px;letter-spacing:-1px">642</b><span class="sub"> / 850</span></div><span class="tag t-free">▲ 34 bulan ini</span></div>
+        <div class="trend"><i style="height:52%"></i><i style="height:55%"></i><i style="height:54%"></i><i style="height:60%"></i><i style="height:63%"></i><i style="height:66%"></i><i class="now" style="height:72%"></i></div>
+        <div class="trend-l"><span>Isn</span><span>Sel</span><span>Rab</span><span>Kha</span><span>Jum</span><span>Sab</span><span>Hari ini</span></div>
+        <p class="sub" style="font-size:12.5px;margin-top:10px">Skor naik bila anda jawab Soalan Hari Ini, habiskan pelajaran dan jaga streak.</p>
       </div>
 
-      <div class="card" style="margin-top:10px">
-        <div class="topic"><div class="l">Akidah <span>88%</span></div><div class="bar"><i style="width:88%"></i></div></div>
-        <div class="topic"><div class="l">Bersuci & Wudhu <span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
-        <div class="topic"><div class="l">Rukun Solat <span>74%</span></div><div class="bar"><i style="width:74%"></i></div></div>
-        <div class="topic"><div class="l">Sujud Sahwi <span>52%</span></div><div class="bar"><i class="lo" style="width:52%"></i></div></div>
-        <div class="topic"><div class="l">Zakat <span>45%</span></div><div class="bar"><i class="lo" style="width:45%"></i></div></div>
+      <h3>Ikut topik</h3>
+      <div class="card">
+        <div class="topic"><div class="l">Akidah <span>80</span></div><div class="bar"><i style="width:80%"></i></div></div>
+        <div class="topic"><div class="l">Bersuci & Wudhu <span>76</span></div><div class="bar"><i style="width:76%"></i></div></div>
+        <div class="topic"><div class="l">Rukun Solat <span>71</span></div><div class="bar"><i style="width:71%"></i></div></div>
+        <div class="topic"><div class="l">Sujud Sahwi <span>52</span></div><div class="bar"><i class="lo" style="width:52%"></i></div></div>
+        <div class="topic"><div class="l">Zakat <span>45</span></div><div class="bar"><i class="lo" style="width:45%"></i></div></div>
       </div>
 
-      <div class="note"><span>🤍</span><span>Markah ini menilai kefahaman <b>topik</b>, bukan tahap iman anda. Hanya anda yang boleh melihatnya.</span></div>
+      <div class="note"><span>🤍</span><span>Skor ini menilai kefahaman <b>ilmu</b>, bukan tahap iman anda. Hanya anda yang boleh melihatnya.</span></div>
 
       <h3>Cadangan seterusnya</h3>
       <div class="card lesson" data-go="learn" style="cursor:pointer">
@@ -428,7 +495,7 @@ textarea:focus{border-color:var(--g)}
       <div class="hero">
         <span class="tag" style="background:rgba(201,161,59,.25);color:#F1D58A">FAHAM PREMIUM</span>
         <h2 style="margin-top:10px">Ilmu yang disemak, bukan sekadar ditonton.</h2>
-        <p>Ustaz semak bacaan solat anda, jawab soalan peribadi, dan pantau kefahaman seisi keluarga.</p>
+        <p>Live bersama ustaz setiap bulan, semakan bacaan solat, dan Skor Faham untuk seisi keluarga.</p>
         <div class="wakaf"><span style="font-size:26px">🤝</span><span><b>1 langganan = 1 saudara baru ditanggung.</b> Setiap langganan anda membuka akses premium percuma untuk seorang mualaf.</span></div>
       </div>
 
@@ -438,10 +505,11 @@ textarea:focus{border-color:var(--g)}
       </div>
 
       <div class="card" style="margin-top:12px">
+        <div class="feat"><div class="ic">📻</div><div><b>Live Podcast bersama ustaz</b><span>Sebulan sekali, hantar soalan anda. Semua rakaman lepas.</span></div></div>
         <div class="feat"><div class="ic">🎙️</div><div><b>Semak bacaan solat oleh ustaz</b><span>Teguran peribadi, 1 semakan sebulan setiap ahli.</span></div></div>
         <div class="feat"><div class="ic">💬</div><div><b>Tanya Ustaz tanpa nama</b><span>Jawapan dalam 24 jam.</span></div></div>
-        <div class="feat"><div class="ic">📊</div><div><b>Analisis kefahaman penuh</b><span>Laporan bulanan, sijil tamat laluan.</span></div></div>
-        <div class="feat"><div class="ic">👨‍👩‍👧</div><div><b>Profil keluarga</b><span>Pantau kemajuan anak belajar solat.</span></div></div>
+        <div class="feat"><div class="ic">📊</div><div><b>Laporan Skor Faham penuh</b><span>Trend 6 bulan, soalan paling sukar, sijil.</span></div></div>
+        <div class="feat"><div class="ic">👨‍👩‍👧</div><div><b>Skor seisi keluarga</b><span>Cabaran Soalan Hari Ini sesama keluarga.</span></div></div>
         <div class="feat"><div class="ic">📚</div><div><b>Diskaun 20% buku AGR</b><span>Termasuk siri <i>Sempurnakan Solat</i>.</span></div></div>
         <div class="feat"><div class="ic">🚫</div><div><b>Tanpa iklan</b><span>Fokus belajar.</span></div></div>
       </div>
@@ -468,6 +536,7 @@ textarea:focus{border-color:var(--g)}
       </div>
       <h3>Terkini</h3>
       <div class="card nlist">
+        <div class="n"><div class="ic" style="background:#FFF3DC">❓</div><div><b>Soalan Hari Ini #128 dah keluar</b><span>62% jawab salah semalam. Anda?</span></div><time>6j</time></div>
         <div class="n"><div class="ic" style="background:#EEF6E2">🕌</div><div><b>Masuk waktu Zohor</b><span>Kuala Lumpur · 1:12 tgh</span></div><time>3j</time></div>
         <div class="n"><div class="ic" style="background:#FCE9E2">🎙️</div><div><b>Teguran ustaz sudah sampai</b><span>Bacaan Al-Fatihah anda telah disemak.</span></div><time>5j</time></div>
         <div class="n"><div class="ic" style="background:#FFF3DC">🔥</div><div><b>7 hari berturut-turut!</b><span>Pelajaran hari ini: Asas Solat untuk Mualaf.</span></div><time>8j</time></div>
@@ -479,7 +548,7 @@ textarea:focus{border-color:var(--g)}
   <nav class="tabs" id="tabs">
     <button data-go="home" class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1z"/></svg>Utama</button>
     <button data-go="learn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.2 9 1v13c-3-2.2-6-2.5-9-1zM21 5.5c-3-1.5-6-1.2-9 1v13c3-2.2 6-2.5 9-1z"/></svg>Belajar</button>
-    <button data-go="analysis"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Analisis</button>
+    <button data-go="analysis"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Skor</button>
     <button data-go="recite"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg>Semak</button>
     <button data-go="ask"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Tanya</button>
   </nav>
@@ -518,6 +587,19 @@ function toast(msg){
 // gelombang suara
 const wave = document.getElementById('wave');
 for (let i = 0; i < 28; i++){ const b = document.createElement('i'); b.style.animationDelay = (i * 37 % 700) + 'ms'; wave.appendChild(b); }
+// Soalan Hari Ini
+const quiz=document.getElementById('quiz'),num=document.getElementById('scoreNum'),dl=document.getElementById('scoreDelta'),gf=document.getElementById('gfill');
+gf.style.setProperty('--p',(634-300)/550);
+quiz.addEventListener('click',e=>{
+  const o=e.target.closest('.opt'); if(!o||quiz.classList.contains('done'))return;
+  quiz.classList.add('done');
+  const right=o.hasAttribute('data-right'); if(!right)o.classList.add('wrong');
+  quiz.querySelectorAll('.opt').forEach(x=>{x.querySelector('i').style.width=x.dataset.pct+'%';x.querySelector('em').textContent=x.dataset.pct+'%';});
+  const add=right?8:3, from=634, to=from+add; let v=from;
+  const iv=setInterval(()=>{v++;num.textContent=v;gf.style.setProperty('--p',(v-300)/550);if(v>=to)clearInterval(iv);},90);
+  dl.innerHTML=(right?'✓ Betul!':'Hampir!')+'<br><span class="up">▲ +'+add+'</span>';
+  toast(right?'Betul! Skor Faham +8':'Jawapan betul: teruskan solat & sujud sahwi. +3 kerana mencuba');
+});
 // rakaman (simulasi)
 const recBtn = document.getElementById('recBtn'), recCard = document.getElementById('recCard'), recSt = document.getElementById('recSt'), recRes = document.getElementById('recResult');
 let recState = 'idle';
