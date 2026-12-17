@@ -302,6 +302,17 @@ textarea:focus{border-color:var(--g)}
 .fam-days button{flex:1;padding:8px 0;border-radius:10px;background:var(--grey);font-size:11.5px;font-weight:700;color:var(--ink)}
 .fam-days button.on{background:var(--g);color:#fff}
 .fam small{font-size:12px;color:var(--ink)}
+.kscore{display:block;width:100%;text-align:left;margin-top:10px;background:linear-gradient(135deg,#FFD27A,#F4A259);border-radius:22px;padding:14px 16px;color:#3B2A12;box-shadow:0 8px 22px rgba(244,162,89,.35)}
+.ks-top{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:800}
+.ks-link{font-size:12px;font-weight:700;background:rgba(255,255,255,.55);padding:4px 10px;border-radius:12px}
+.ks-row{display:flex;gap:10px;align-items:center;margin-top:10px}
+.ks-row .kav{width:36px;height:36px;border-color:rgba(255,255,255,.8)}
+.ks-info{flex:1;min-width:0}
+.ks-l{display:flex;align-items:baseline;gap:6px}
+.ks-l b{font-size:14.5px} .ks-l small{font-size:11.5px;opacity:.75} .ks-l em{margin-left:auto;font-style:normal;font-size:18px;font-weight:800}
+.ks-bar{height:8px;background:rgba(255,255,255,.5);border-radius:4px;margin-top:4px;overflow:hidden}
+.ks-bar i{display:block;height:100%;background:#3B2A12;border-radius:4px}
+.ks-foot{font-size:11.5px;opacity:.75;margin-top:10px}
 .toast{position:absolute;left:50%;bottom:100px;transform:translate(-50%,20px);background:var(--ink2);color:#fff;font-size:13px;padding:11px 16px;border-radius:12px;opacity:0;transition:.25s;pointer-events:none;width:max-content;max-width:85%;text-align:center;z-index:9}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -361,6 +372,14 @@ textarea:focus{border-color:var(--g)}
         <div class="sc-topics"><span>Akidah <b>80</b></span><span>Solat <b>71</b></span><span class="lo">Sujud sahwi <b>52</b></span><span class="lo">Zakat <b>45</b></span></div>
       </button>
 
+
+      <button class="kscore" data-go="kids">
+        <div class="ks-top"><span>👧🧒 Ruang Anak</span><span class="ks-link">Lihat laporan ›</span></div>
+        <div class="ks-row"><span class="kav" style="background:#FFE3B3">A</span><div class="ks-info"><div class="ks-l"><b>Aisyah</b><small>7 tahun</small><em>68%</em></div><div class="ks-bar"><i style="width:68%"></i></div></div></div>
+        <div class="ks-row"><span class="kav" style="background:#CFE6F7">U</span><div class="ks-info"><div class="ks-l"><b>Umar</b><small>10 tahun</small><em>82%</em></div><div class="ks-bar"><i style="width:82%"></i></div></div></div>
+        <div class="ks-foot">Kemajuan minggu ini · Solat, Adab, Akhlak, Pemahaman</div>
+      </button>
+
       <div class="card quiz" id="quiz">
         <div class="qz-head"><span class="tag t-pro">SOALAN HARI INI · #128</span><span class="sub" style="font-size:12px">12,408 dah jawab</span></div>
         <p class="qz-q">Terlupa tahiyat awal dan sudah berdiri tegak untuk rakaat ketiga. Apa yang perlu dibuat?</p>
@@ -376,13 +395,6 @@ textarea:focus{border-color:var(--g)}
           <p class="fine" style="margin-top:8px">Soalan baharu esok, 6:00 pagi · Contoh, akan disahkan panel ustaz</p>
         </div>
       </div>
-
-      <h3>Ruang Anak <a data-go="kids">Buka</a></h3>
-      <button class="card kids-entry" data-go="kids">
-        <div class="kav-row"><span class="kav" style="background:#FFE3B3">A</span><span class="kav" style="background:#CFE6F7">U</span></div>
-        <div style="flex:1;min-width:0"><b>Aisyah & Umar minggu ini</b><span>Aisyah: 5/7 hari · Umar: Solat Subuh 4 kali</span></div>
-        <span class="tag t-free">2 BARU</span>
-      </button>
 
       <h3>Sambung belajar <a data-go="learn">Semua</a></h3>
       <div class="card lesson only-baru" data-go="learn" style="cursor:pointer">
