@@ -67,7 +67,9 @@ Autopost (3x sehari: 8:43 pagi, 12:43 tengah hari, 8:43 malam) ambil yang pertam
     Jujur , bulan ni duit korang habis paling banyak kat mana ?
 
 ## 6
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhB62BLgHHe
+- masa: 17/12/2026 08:44
 - teks: |
     Kalau korang baru nak mula bisnes , jangan buat 3 benda ni :
 
