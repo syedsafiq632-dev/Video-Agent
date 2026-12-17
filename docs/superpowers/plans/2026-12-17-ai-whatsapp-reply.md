@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- All accounts and files for this project are under **ajr-market@gmail.com**. The owner does every sign-up and login; workers list what is needed and never create accounts.
+- All accounts and files for this project are under **agrhypermarket@gmail.com (Drive connector "AGR HQ")**. The owner does every sign-up and login; workers list what is needed and never create accounts.
 - Code lives in a **new repository** (not video-agent). Plan and spec are copied there in Task 1.
 - Language of everything customer- or owner-facing: casual Malay (BM santai); reply in English if the customer writes English.
 - AI never states a price, promo, stock, delivery date or policy that is not in Buku Info. Missing fact → `handover`, never guess.
@@ -41,9 +41,9 @@
 
 Give the owner this list in BM, one item at a time, and wait for "dah" on each. Record IDs in Railway env, never in the repo.
 
-| # | Owner does (all with ajr-market@gmail.com) | We need back |
+| # | Owner does (all with agrhypermarket@gmail.com (Drive connector "AGR HQ")) | We need back |
 |---|---|---|
-| 0.1 | Reconnect the Claude Google Drive connector with ajr-market; start a new session | — (then the worker recreates the templates in ajr-market Drive, adding an **"Iklan"** table to Buku Info: `Kata kunci / tajuk iklan` → `Kod produk/pakej`) |
+| 0.1 | ✅ Done 2026-12-17: templates created in AGR HQ Drive (agrhypermarket@gmail.com), folder id `1jvoMGUhoYrW30YGwdSafTIGzBK_YNk80` (1. Buku Info with "Iklan" table, 2. Playbook Sales, 3. Soalan Ujian AI, Gambar/) | `DRIVE_FOLDER_ID` |
 | 0.2 | Fill Buku Info, Playbook, Soalan Ujian, upload images | Doc/folder IDs |
 | 0.3 | Create a GitHub repo for the system (worker offers it via the repo-offer tool) | repo name |
 | 0.4 | Google Cloud: create project, enable Docs/Drive/Sheets APIs, create service account + JSON key; share the "AI WhatsApp – Bahan" folder and a new Sheet "AI WhatsApp – Rekod" with the service account email (Editor) | `GOOGLE_SA_JSON`, `SHEET_ID`, `DRIVE_FOLDER_ID` |

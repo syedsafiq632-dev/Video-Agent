@@ -72,7 +72,7 @@ Owner chose A2: SleekFlow is too expensive, and staff must keep the WhatsApp pho
    - *Buku Info* (Google Doc): products, prices, promos, shipping, payment details, FAQ.
    - *Playbook* (Google Doc): conversation stages, preferred phrases and tone, objection handling, forbidden actions, when to send which image.
    - *Gambar* (Google Drive folder): image files with clear names, each referenced from the playbook.
-   Templates "AI WhatsApp – Bahan" (1. Buku Info, 2. Playbook Sales, 3. Soalan Ujian AI, Gambar/) must live in the ajr-market Drive; a first copy was made in the wrong (personal) Drive on 2026-12-17 and needs moving. Package codes P1–P4 in Buku Info are the keys the order code uses.
+   Templates "AI WhatsApp – Bahan" (1. Buku Info, 2. Playbook Sales, 3. Soalan Ujian AI, Gambar/) live in the AGR HQ Drive (agrhypermarket@gmail.com), folder id `1jvoMGUhoYrW30YGwdSafTIGzBK_YNk80` (created 2026-12-17). An earlier copy in the owner's personal Drive is obsolete. Package codes P1–P4 in Buku Info are the keys the order code uses.
    The app pulls these on a short interval (and on a "Refresh" button) and keeps versioned copies.
 5. **Admin page** (web, phone-friendly, login): order list with "Dah Bayar" and J&T export / tracking paste, per-customer AI on/off, handover list, weekly suggestions (Lulus / Tolak), "Refresh material" button. Chats themselves are read and answered in the WhatsApp phone app.
 6. **Staff alerts**: on handover the app sends a WhatsApp message to the staff's personal numbers (e.g. "Chat Aina perlu dibalas: komplen barang pecah" + link to the chat). Builder to pick the cheapest reliable channel (a utility template from the business number, or a separate notifier).
@@ -121,7 +121,7 @@ AI cost depends on the Claude model (rough monthly at 150 chats/day: top tier RM
 - Products: 3–4 packages.
 - Staff: 1–2 people, both see all chats (no sales/CS split), in the WhatsApp phone app.
 - Coexistence via a low-cost BSP; keep the phone app. BSP budget ~RM250/month accepted.
-- **Accounts:** everything for this project (Google Drive material, BSP, hosting, AI provider, admin logins) is under the business Google account ajr-market@gmail.com, not the owner's personal account. The owner does every sign-up/login themselves; the builder only lists what is needed.
+- **Accounts:** everything for this project (Google Drive material, BSP, hosting, AI provider, admin logins) is under the business Google account agrhypermarket@gmail.com (Drive connector "AGR HQ"), not the owner's personal account. The owner does every sign-up/login themselves; the builder only lists what is needed.
 - Owner reviews a draft at each stage before building proceeds (flow draft v2 shown 2026-12-17). Customer counts as "Dah Beli" when a transfer is marked paid or a COD parcel is delivered (Selesai).
 
 ## Left to the builder
