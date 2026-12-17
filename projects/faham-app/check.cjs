@@ -33,7 +33,7 @@ fs.mkdirSync(outDir, { recursive: true });
   await page.locator('#qzRes').scrollIntoViewIfNeeded();
   await page.screenshot({ path: path.join(outDir, '1c-quiz-res.png') });
 
-  const screens = ['home', 'learn', 'analysis', 'recite', 'ask', 'premium', 'notif'];
+  const screens = ['home', 'shop', 'learn', 'analysis', 'recite', 'ask', 'premium', 'notif'];
   for (const [i, s] of screens.entries()) {
     await page.click(`[data-go="${s}"] >> visible=true >> nth=0`);
     await page.waitForTimeout(400);
