@@ -58,6 +58,21 @@ fs.mkdirSync(outDir, { recursive: true });
   if (!(await page.locator('text=Adab tidur').isVisible())) fail('segmen Adab tak terbuka');
   await page.screenshot({ path: path.join(outDir, '10-kids-umar.png') });
 
+  // Sesi Keluarga: mesti nampak tanpa skrol, dan boleh dibuka
+  await page.click('[data-go="home"] >> visible=true >> nth=0');
+  await page.evaluate(() => document.querySelector('#home').closest('.scroll, .screens, body') && window.scrollTo(0, 0));
+  await page.locator('#home').evaluate(el => { let n = el; while (n) { n.scrollTop = 0; n = n.parentElement; } });
+  const hb = await page.locator('#fhero').boundingBox();
+  if (!hb || hb.y + hb.height > 844) fail('Sesi Keluarga tak nampak di skrin pertama');
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: path.join(outDir, '11-home-family.png') });
+  await page.click('#fhero');
+  await page.waitForTimeout(400);
+  if (!(await visible('sesi'))) fail('skrin sesi tak terbuka');
+  await page.click('[data-kq="1"]');
+  if (!(await page.locator('#kqRes').innerText()).includes('Betul')) fail('soalan anak tak berfungsi');
+  await page.screenshot({ path: path.join(outDir, '12-sesi.png') });
+
   // laluan dalami
   await page.goto(file);
   await page.click('[data-path-choice="dalami"]');
