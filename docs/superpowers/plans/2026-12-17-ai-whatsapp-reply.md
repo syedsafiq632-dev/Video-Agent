@@ -204,6 +204,8 @@ Give the owner this list in BM, one item at a time, and wait for "dah" on each. 
 
 ### Task 13: Split test (variant assignment and comparison)
 
+> Order note: implement `assignVariant` (Step 1–4 for it) before Task 3, which calls it; the report and admin page can wait until after Task 9.
+
 **Files:** Create `src/split/split.ts`; Modify `src/admin/routes.ts`, `src/admin/views.ts`; Test `test/split/split.test.ts`
 
 **Interfaces:**
