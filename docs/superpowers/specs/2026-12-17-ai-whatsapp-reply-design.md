@@ -29,8 +29,8 @@ Success: most chats are handled end to end by the AI, orders land in the records
 ## Non-goals (v1)
 
 - Broadcasts / promo blasts and follow-up messages outside WhatsApp's 24-hour reply window (these need paid template messages).
-- Payment gateway; payment is manual bank transfer with a receipt photo.
-- Shopee / website / courier integrations.
+- Payment gateway (payment is bank transfer with receipt photo, or COD).
+- Shopee / website integrations, and automatic J&T API booking (v1 exports a file staff upload to J&T instead).
 - Voice notes (AI replies asking the customer to type, and flags the chat).
 - Multiple WhatsApp numbers or multiple businesses.
 
@@ -80,10 +80,11 @@ Owner chose A because SleekFlow is too expensive.
 3. AI replies through **tools**, not free text alone:
    - `send_text`, `send_image(image_name)` — image must exist in the image set.
    - `lookup_orders(phone)`.
-   - `create_order(items, name, address, phone, payment)` — prices taken from Buku Info data, not from the AI's words; the app recomputes the total.
+   - `create_order(package, qty, name, phone, address, postcode, state, payment)` — payment is `transfer` or `cod`. Prices come from the package list in Buku Info, not from the AI's words; the app recomputes the total (and COD amount). Before calling it the AI must send an order summary and get the customer's "ya".
    - `handover(reason)`.
 4. Guardrails: answer only from the material; if a fact is missing → handover, never guess. Prices and totals are checked by code against Buku Info before sending. Rate-limit replies per chat; never message a customer first.
-5. Customer sends a receipt image → AI thanks them, order flagged "Resit diterima" for staff to verify and mark paid.
+5. Transfer: customer sends a receipt image → AI thanks them, order flagged "Resit diterima" for staff to verify and mark paid. COD: order goes straight to "Sedia pos" once confirmed.
+6. Shipping: staff tick orders in the inbox and download a J&T bulk-upload file (J&T's own column format; builder to get the current template), upload it to J&T, then paste tracking numbers back (bulk paste) so the AI can answer "bila sampai". Order status: Baru → Resit diterima → Dah Bayar / Sedia pos (COD) → Dah Pos → Selesai / Gagal COD.
 
 ### Learning loop (supervised)
 
@@ -105,6 +106,9 @@ Owner chose A because SleekFlow is too expensive.
 - Volume 100–200 chats/day.
 - AI must send images, follow the owner's playbook, and improve sales over time without making things up.
 - Owner approves learning (accepted in conversation).
+- Payment: bank transfer and COD. Orders are shipped with J&T, submitted by staff.
+- Products: 3–4 packages.
+- Staff: 1–2 people, both see all chats (no sales/CS split). Customer counts as "Dah Beli" when a transfer is marked paid or a COD parcel is delivered (Selesai).
 
 ## Left to the builder
 
