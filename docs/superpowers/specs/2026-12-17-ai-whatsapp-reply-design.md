@@ -1,6 +1,6 @@
 # AI WhatsApp Reply — Design
 
-Status: draft, waiting for owner approval. To move into its own repository before building (it does not belong in video-agent).
+Status: draft v2 (coexistence), waiting for owner approval. To move into its own repository before building (it does not belong in video-agent).
 
 ## Intent
 
@@ -24,7 +24,7 @@ Success: most chats are handled end to end by the AI, orders land in the records
 5. Hand over to a human when the AI is unsure, the customer is angry, or asks for a person; the AI then stays silent in that chat until staff switch it back on.
 6. Record customers, orders and all messages. Customer status: Lead → Dah Beli once an order is marked paid.
 7. Supervised learning loop (see below).
-8. Simple staff inbox, usable on a phone.
+8. Staff keep using the WhatsApp Business app on their phone for chats (coexistence). A small phone-friendly admin page handles orders, J&T export, AI on/off and weekly suggestions.
 
 ## Non-goals (v1)
 
@@ -44,8 +44,9 @@ Success: most chats are handled end to end by the AI, orders land in the records
 
 ## Constraints
 
-- **One number, one platform.** The number is currently on SleekFlow (coexistence). It must be disconnected from SleekFlow and registered on the owner's own Meta WhatsApp Cloud API app. The WhatsApp Business phone app will stop being used for this number; staff use our inbox instead. Click-to-WhatsApp ads keep working. Builder to verify whether coexistence can be kept for a self-built app; default assumption is no.
-- Cost target: well under SleekFlow. Rough monthly: hosting RM20–50, AI RM100–250 at 100–200 chats/day, Meta free for customer-initiated replies within 24h.
+- **Keep the phone app (owner's requirement).** The owner rejected moving chats to a browser inbox. The number stays in the WhatsApp Business app and is connected to the Cloud API through **coexistence**. Meta only offers coexistence onboarding through a Solution Partner / Tech Provider, so we use a **low-cost BSP purely as the pipe** (candidate: 360dialog; reportedly from about €49/number/month, to be confirmed) that supports coexistence and forwards webhooks to our app, including `smb_message_echoes` (messages staff send from the phone). The number is disconnected from SleekFlow and re-onboarded via that BSP's coexistence signup. Click-to-WhatsApp ads keep working.
+- Coexistence limits: the phone app must be opened at least every 13 days; no Official Business Account badge; 20 msg/s (irrelevant at this volume).
+- Cost target: well under SleekFlow. Rough monthly: BSP fee (~RM250, to confirm), hosting RM20–50, AI RM100–250 at 100–200 chats/day, Meta free for customer-initiated replies within 24h.
 - Owner is non-technical and works in Malay. Everything the owner edits must be a familiar tool (Google Docs, Google Drive, Google Sheets) or a simple screen in the inbox.
 - Customer addresses and phone numbers are personal data (PDPA): inbox behind login, secrets only in host environment variables, nothing in the repo.
 
@@ -53,11 +54,12 @@ Success: most chats are handled end to end by the AI, orders land in the records
 
 | | What | Trade-off |
 |---|---|---|
-| A (picked) | Own app on Meta Cloud API + Claude + own database, Google tools for owner editing | Lowest monthly cost, fully fitted to the owner, data owned; needs setup and someone to host it |
+| A1 | Own app on Meta Cloud API directly, chats in our browser inbox | Cheapest; but the phone app can't be used for the number — **owner rejected** |
+| A2 (picked) | Own app (AI, database, admin page) behind a low-cost coexistence BSP | Phone app stays, staff work as today; adds a BSP fee; still far cheaper than SleekFlow and fully fitted |
 | B | Cheaper SaaS with built-in AI | Fastest; still a monthly fee, limited playbook/learning control, locked in |
 | C | Keep SleekFlow, plug our AI in via its API | Keeps their inbox; still pays SleekFlow, which is the owner's main complaint |
 
-Owner chose A because SleekFlow is too expensive.
+Owner chose A2: SleekFlow is too expensive, and staff must keep the WhatsApp phone app.
 
 ## Design
 
@@ -71,11 +73,13 @@ Owner chose A because SleekFlow is too expensive.
    - *Playbook* (Google Doc): conversation stages, preferred phrases and tone, objection handling, forbidden actions, when to send which image.
    - *Gambar* (Google Drive folder): image files with clear names, each referenced from the playbook.
    The app pulls these on a short interval (and on a "Refresh" button) and keeps versioned copies.
-5. **Staff inbox** (web, phone-friendly, login): chat list with handover chats on top in red, reply box (text + image), per-chat AI on/off, order list with "Mark paid", weekly suggestions screen.
+5. **Admin page** (web, phone-friendly, login): order list with "Dah Bayar" and J&T export / tracking paste, per-customer AI on/off, handover list, weekly suggestions (Lulus / Tolak), "Refresh material" button. Chats themselves are read and answered in the WhatsApp phone app.
+6. **Staff alerts**: on handover the app sends a WhatsApp message to the staff's personal numbers (e.g. "Chat Aina perlu dibalas: komplen barang pecah" + link to the chat). Builder to pick the cheapest reliable channel (a utility template from the business number, or a separate notifier).
 
 ### How a message is handled
 
-1. Meta → webhook. Store message. If AI is off for this chat, stop (staff will see it).
+1. BSP → webhook. Store message. If AI is off for this chat, stop (staff see it in the phone app).
+   - A staff message from the phone (`smb_message_echoes`) is stored too and **pauses the AI for that chat** (default 12 hours since last staff message; admin page can resume earlier). This avoids the AI and staff talking over each other.
 2. Build context: Buku Info, Playbook, approved lessons, a few best example chats, this customer's history and orders.
 3. AI replies through **tools**, not free text alone:
    - `send_text`, `send_image(image_name)` — image must exist in the image set.
@@ -108,7 +112,8 @@ Owner chose A because SleekFlow is too expensive.
 - Owner approves learning (accepted in conversation).
 - Payment: bank transfer and COD. Orders are shipped with J&T, submitted by staff.
 - Products: 3–4 packages.
-- Staff: 1–2 people, both see all chats (no sales/CS split). Customer counts as "Dah Beli" when a transfer is marked paid or a COD parcel is delivered (Selesai).
+- Staff: 1–2 people, both see all chats (no sales/CS split), in the WhatsApp phone app.
+- Coexistence via a low-cost BSP; keep the phone app. Customer counts as "Dah Beli" when a transfer is marked paid or a COD parcel is delivered (Selesai).
 
 ## Left to the builder
 
