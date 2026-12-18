@@ -113,7 +113,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus
     Share kat komen 👇
 
 ## 10
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhFyCOfli_d
+- masa: 18/12/2026 20:44
 - teks: |
     Siapa pernah gaji masuk pagi , petang dah tinggal separuh ? 🥲
 
