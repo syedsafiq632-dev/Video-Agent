@@ -122,7 +122,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus
     Habis kat mana ?
 
 ## 11
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhHf6C2josl
+- masa: 19/12/2026 12:44
 - teks: |
     Alex Hormozi cakap : orang tak bayar untuk masa kau . Diorang bayar untuk masalah yang kau selesaikan .
 
