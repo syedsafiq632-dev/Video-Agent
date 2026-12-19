@@ -133,7 +133,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus
     Setuju tak ?
 
 ## 12
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhIW19SEfQ6
+- masa: 19/12/2026 20:44
 - teks: |
     Kawan pinjam RM500 , dah 6 bulan senyap .
     Tapi story dia bercuti tiap bulan .
