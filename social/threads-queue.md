@@ -1,6 +1,6 @@
 # Barisan post Threads
 
-Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
+Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Threads (pilihan) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
 
 ## 1
 - status: dah post
@@ -158,95 +158,210 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus
 
 ## 14
 - status: belum
+- tag: Kewangan
+- teks: |
+    Duit RM10k free , tapi kena simpan 5 tahun ,
+    atau RM3k tunai harini ?
+
+    Pilih .
+
+## 15
+- status: belum
+- tag: Kewangan
+- teks: |
+    Siapa pernah buka apps bank , tengok baki , terus tutup balik ? 🥲
+
+## 16
+- status: belum
+- tag: Kerjaya
 - teks: |
     Unpopular opinion :
     Tak semua orang patut buka bisnes . Ada orang memang lebih bahagia makan gaji .
 
     Korang team mana ?
 
-## 15
+## 17
 - status: belum
+- tag: Hubungan
+- teks: |
+    Pasangan yang pandai urus duit ,
+    atau pasangan yang romantik ?
+
+    Pilih satu je .
+
+## 18
+- status: belum
+- tag: Kerjaya
+- teks: |
+    Gaji tetap RM4k ,
+    atau komisen RM0 – RM10k sebulan ?
+
+    Korang berani ?
+
+## 19
+- status: belum
+- tag: Kewangan
 - teks: |
     Persiapan sekolah anak bulan Januari ni , korang dah habis berapa setakat ni ?
 
     Parents , share sikit 🥲
 
-## 16
+## 20
 - status: belum
+- tag: Kewangan
+- teks: |
+    Siapa pernah reply "otw" padahal baru bangun ? 🙋‍♂️
+
+    Jujur je .
+
+## 21
+- status: belum
+- tag: Kewangan
+- teks: |
+    Beli rumah dulu ,
+    atau beli kereta dulu ?
+
+    Debat kat komen 👇
+
+## 22
+- status: belum
+- tag: Kerjaya
 - teks: |
     Kerja yang korang suka tapi gaji kecik ,
     atau kerja yang korang benci tapi gaji besar ?
 
     Pilih satu . Tak boleh dua² .
 
-## 17
+## 23
 - status: belum
+- tag: Kewangan
+- teks: |
+    Cuti seminggu tapi tak ada duit ,
+    atau ada duit tapi tak boleh cuti ?
+
+    Pilih satu .
+
+## 24
+- status: belum
+- tag: Kewangan
+- teks: |
+    Benda paling mahal korang beli , tapi tak pernah guna ? 😂
+
+## 25
+- status: belum
+- tag: Kewangan
 - teks: |
     Benda paling bodoh aku beli tahun ni : barang yang aku beli sebab "tengah sale" .
 
     Korang punya apa ? 😂
 
-## 18
+## 26
 - status: belum
+- tag: Kerjaya
 - teks: |
-    Alex Hormozi cakap : "Kau tak perlukan lebih banyak idea . Kau perlukan siapkan satu ."
+    Kerja 4 hari seminggu , 10 jam sehari ,
+    atau 5 hari seminggu , 8 jam sehari ?
 
-    Berapa banyak idea korang yang masih duduk dalam kepala je ?
+    Korang team mana ?
 
-## 19
+## 27
 - status: belum
+- tag: Kerjaya
+- teks: |
+    Siapa pernah resign tanpa kerja baru ?
+
+    Menyesal atau lega ?
+
+## 28
+- status: belum
+- tag: Kewangan
 - teks: |
     Resolusi 2027 korang , SATU je .
 
     Tulis kat komen . Nanti Disember depan kita check balik siapa yang buat 👀
 
-## 20
+## 29
 - status: belum
+- tag: Kewangan
+- teks: |
+    Simpan duit dalam bank ,
+    atau beli emas ?
+
+    Kenapa ?
+
+## 30
+- status: belum
+- tag: Kewangan
+- teks: |
+    Kalau gaji naik RM1,000 bulan depan , benda pertama korang buat apa ?
+
+## 31
+- status: belum
+- tag: Kewangan
 - teks: |
     Unpopular opinion :
     Gaji naik pun tak guna kalau lifestyle naik sekali .
 
     Setuju atau korang rasa gaji memang tak cukup sekarang ?
 
-## 21
+## 32
 - status: belum
+- tag: Hubungan
+- teks: |
+    Kerja dengan kawan baik ,
+    atau kerja dengan orang asing ?
+
+    Mana lagi senang ?
+
+## 33
+- status: belum
+- tag: Kerjaya
+- teks: |
+    Interview kerja , soalan paling susah korang pernah kena apa ?
+
+## 34
+- status: belum
+- tag: Kewangan
 - teks: |
     Siapa pernah plan nak tidur awal , tapi tengok phone sampai pukul 2 pagi ? 🙋‍♂️
 
     Malam tadi korang tidur pukul berapa ?
 
-## 22
+## 35
 - status: belum
+- tag: Kewangan
+- teks: |
+    Satu benda yang korang sanggup bayar mahal , walaupun orang kata membazir ?
+
+## 36
+- status: belum
+- tag: Kerjaya
 - teks: |
     Boss yang strict tapi ajar banyak ,
     atau boss yang baik tapi tak ajar apa² ?
 
     Korang pilih yang mana ?
 
-## 23
+## 37
 - status: belum
+- tag: Kewangan
 - teks: |
     Umur berapa korang mula rasa "aku kena serius pasal duit" ?
 
     Ada yang rasa dah terlambat ?
 
-## 24
+## 38
 - status: belum
-- teks: |
-    Alex Hormozi cakap : cara paling cepat nak berjaya , buat benda yang membosankan , berulang kali , lebih lama dari orang lain .
-
-    Benda "bosan" apa yang korang tengah konsisten buat ?
-
-## 25
-- status: belum
+- tag: Hubungan
 - teks: |
     Kahwin dulu baru stabil ,
     atau stabil dulu baru kahwin ?
 
     Debat kat komen 👇
 
-## 26
+## 39
 - status: belum
+- tag: Kerjaya
 - teks: |
     Satu nasihat duit yang korang harap orang bagitahu masa umur 20 ?
 

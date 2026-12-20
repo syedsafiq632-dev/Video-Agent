@@ -27,3 +27,9 @@ Token tamat ~60 hari (dijana 15/12/2026). Peringatan dijadualkan 2/2/2027. Ganti
 
 ## Analisis prestasi
 `GET /v1.0/me/threads?fields=id,text,timestamp,media_type` kemudian `GET /v1.0/<id>/insights?metric=views,likes,replies,reposts,quotes,shares`. Akaun: `/me/threads_insights?metric=views,followers_count`.
+
+## Apa yang menjadi (data 15–19/12/2026)
+- A/B ("X atau Y? Pilih satu") = purata 3 reply/post — terbaik. Soalan relate ("Siapa pernah…") = 2 reply.
+- Hormozi & info umum = 0 reply → pengguna minta BUANG. Jangan tulis lagi.
+- Setiap post baru: pendek (1–4 baris), tamat dengan pilihan/soalan yang boleh dijawab 1 perkataan, `- tag:` satu tag topik (Kewangan / Kerjaya / Hubungan).
+- Push notifikasi selepas post mesti ingatkan pengguna balas komen dalam 30–60 minit pertama.

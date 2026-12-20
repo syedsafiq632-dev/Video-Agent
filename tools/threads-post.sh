@@ -11,6 +11,7 @@ API=https://graph.threads.net/v1.0
 AUTH=(-H "Authorization: Bearer proxy-injected")
 [ ${#TXT} -le 500 ] || { echo "Teks melebihi 500 aksara (${#TXT})"; exit 1; }
 args=(--form-string "text=$TXT")
+[ -n "$TOPIC_TAG" ] && args+=(--form-string "topic_tag=$TOPIC_TAG")   # tag topik (pilihan, tanpa #)
 case $TYPE in
   text)  args+=(--form-string "media_type=TEXT") ;;
   image) args+=(--form-string "media_type=IMAGE" --form-string "image_url=$URL") ;;

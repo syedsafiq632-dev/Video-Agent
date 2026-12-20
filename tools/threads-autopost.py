@@ -3,10 +3,12 @@
 Cetak: TIADA | OK <no> <link> <ayat pertama> | GAGAL <mesej>"""
 import re, subprocess, datetime, sys
 p = "social/threads-queue.md"; s = open(p).read()
-m = re.search(r"## (\d+)\n- status: belum\n- teks: \|\n((?:    .*\n|\n)+?)(?=\n## |\Z)", s)
+m = re.search(r"## (\d+)\n- status: belum\n(?:- tag: (.*)\n)?- teks: \|\n((?:    .*\n|\n)+?)(?=\n## |\Z)", s)
 if not m: print("TIADA"); sys.exit(0)
-txt = "\n".join(l[4:] for l in m.group(2).rstrip("\n").split("\n"))
-r = subprocess.run(["tools/threads-post.sh", txt], capture_output=True, text=True)
+txt = "\n".join(l[4:] for l in m.group(3).rstrip("\n").split("\n"))
+import os
+env = dict(os.environ, TOPIC_TAG=(m.group(2) or "").strip())
+r = subprocess.run(["tools/threads-post.sh", txt], capture_output=True, text=True, env=env)
 out = (r.stdout + r.stderr).strip()
 if r.returncode != 0 or not r.stdout.startswith("OK"):
     print("GAGAL", out); sys.exit(1)
