@@ -160,10 +160,12 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
 - status: belum
 - tag: Kewangan
 - teks: |
-    Duit RM10k free , tapi kena simpan 5 tahun ,
-    atau RM3k tunai harini ?
+    Kalau boleh pilih satu je :
 
-    Pilih .
+    A) Dapat RM3,000 sekarang
+    B) Dapat RM10,000 , tapi 5 tahun lagi
+
+    Korang pilih A atau B ?
 
 ## 15
 - status: belum
