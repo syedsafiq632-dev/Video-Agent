@@ -143,7 +143,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam) ambil yang pertama berstatus
     Korang tegur , atau halalkan je ?
 
 ## 13
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhKEsrlDcaV
+- masa: 20/12/2026 12:44
 - teks: |
     Bonus hujung tahun masuk nanti , korang buat apa ?
 
