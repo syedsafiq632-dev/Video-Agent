@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(../../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.sc img.bg{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 50%}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 55%,rgba(0,0,0,.75) 100%)}
+.big{position:absolute;left:40px;right:40px;top:230px;text-align:center;font-family:Anton,sans-serif;font-size:150px;line-height:1;color:#fff;text-transform:uppercase;letter-spacing:2px;
+  text-shadow:0 6px 0 rgba(0,0,0,.55),0 0 40px rgba(0,0,0,.6)}
+.big .y{color:#FFD23F}
+#sub{position:absolute;left:70px;right:70px;top:1590px;text-align:center;font-size:50px;font-weight:600;line-height:1.3;color:#fff;text-shadow:0 3px 10px rgba(0,0,0,.9)}
+#sub span{background:rgba(0,0,0,.45);padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#bars:before,#bars:after{content:"";position:absolute;left:0;right:0;height:90px;background:#000}
+#bars:before{top:0}#bars:after{bottom:0}
+#twist{position:absolute;inset:0;background:#000;opacity:0}
+#cta{background:radial-gradient(ellipse at 50% 40%,#3a2a12 0%,#120c05 70%,#000 100%)}
+.btn{position:absolute;left:150px;right:150px;top:1370px;height:150px;border-radius:80px;background:linear-gradient(180deg,#FFE066,#F5B800);
+  display:flex;align-items:center;justify-content:center;gap:24px;font-family:Anton;font-size:78px;color:#1a1200;box-shadow:0 0 60px rgba(255,210,63,.6)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="sc" id="c1"><img class="bg" src="assets/s1.jpg"><div class="shade"></div><div class="big">Paling lama<br><span class="y">sujud</span></div></div>
+  <div class="sc" id="c2"><img class="bg" src="assets/s2.jpg"><div class="shade"></div><div class="big">Semua<br><span class="y">kagum</span></div></div>
+  <div class="sc" id="c3"><img class="bg" src="assets/s3.jpg"><div class="shade"></div><div class="big">Apa ayah<br><span class="y">fikir?</span></div></div>
+  <div class="sc" id="c4"><img class="bg" src="assets/s4.jpg"><div class="shade"></div><div class="big" id="b4a">Khusyuk?</div><div class="big" id="b4b" style="opacity:0"><span class="y">Dosa</span><br>lama</div></div>
+  <div class="sc" id="c5"><img class="bg" src="assets/s5.jpg"><div class="shade"></div><div class="big">Malu nak<br><span class="y">bangun</span></div></div>
+  <div class="sc" id="c6"><img class="bg" src="assets/s6.jpg"><div class="shade"></div><div class="big">Tempat<br><span class="y">kembali</span></div></div>
+  <div class="sc" id="c7"><img class="bg" src="assets/s1.jpg" style="filter:grayscale(1) brightness(.45)"><div id="twist"></div>
+    <div class="big" id="t1" style="top:760px;font-size:120px">Orang tu…</div>
+    <div class="big" id="t2" style="top:900px;font-size:260px;opacity:0"><span class="y">kau.</span></div></div>
+  <div class="sc" id="cta">
+    <img id="cover" src="assets/cover_t.png" style="position:absolute;left:250px;top:250px;width:580px;filter:drop-shadow(0 30px 60px rgba(0,0,0,.7)) drop-shadow(0 0 50px rgba(255,210,63,.35))">
+    <div class="big" style="top:1110px;font-size:100px">Kalau ni <span class="y">kau…</span></div>
+    <div class="btn" id="btn"><svg width="80" height="72" viewBox="0 0 100 90"><path d="M4 8h16l12 50h50l10-36H28" fill="none" stroke="#1a1200" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="76" r="7" fill="#1a1200"/><circle cx="76" cy="76" r="7" fill="#1a1200"/></svg>TEKAN BEG KUNING</div>
+  </div>
+  <div id="sub"><span></span></div>
+  <div id="bars"></div>
+  <div id="flash"></div>
+</div>
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+const tl = gsap.timeline({paused:true});
+const S = [['#c1',0,3.4],['#c2',3.4,9.6],['#c3',9.6,14.3],['#c4',14.3,22.6],['#c5',22.6,26.6],['#c6',26.6,33.6],['#c7',33.6,37.8],['#cta',37.8,44]];
+S.forEach(([id,a,b],i)=>{
+  tl.set(id,{opacity:1},a).set(id,{opacity:0},b);
+  const img = document.querySelector(id+' img.bg');
+  if(img) tl.fromTo(img,{scale:1.18,xPercent:i%2?-3:3},{scale:1.0,xPercent:0,duration:b-a,ease:'none'},a);
+  const big = document.querySelector(id+' .big');
+  if(big && id!=='#c7') tl.from(big,{scale:1.6,opacity:0,duration:.35,ease:'back.out(2)'},a+.1);
+  tl.fromTo('#flash',{opacity:.55},{opacity:0,duration:.25},a);
+});
+// scene 4: twist "dosa lama"
+tl.to('#b4a',{opacity:0,duration:.15},17.4).fromTo('#b4b',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.3,ease:'back.out(2)'},17.4)
+  .to('#c4 img.bg',{x:'+=12',duration:.05,repeat:9,yoyo:true},17.4);
+// twist
+tl.fromTo('#twist',{opacity:0},{opacity:.6,duration:1},33.6)
+  .from('#t1',{opacity:0,y:40,duration:.5},33.7)
+  .fromTo('#t2',{opacity:0,scale:2.4},{opacity:1,scale:1,duration:.35,ease:'power4.out'},36.0)
+  .fromTo('#flash',{opacity:.9},{opacity:0,duration:.4},36.0);
+// cta
+tl.from('#cover',{y:200,opacity:0,rotation:-6,duration:.7,ease:'back.out(1.6)'},37.9)
+  .from('#btn',{scale:0,duration:.5,ease:'back.out(2)'},40.0)
+  .to('#btn',{scale:1.07,duration:.4,repeat:5,yoyo:true,ease:'sine.inOut'},40.6);
+// subtitles
+const SUB=[[0.2,3.3,'Ayah aku, orang paling lama sujud dalam rumah ni.'],[3.4,9.4,'Bangun paling awal. Ke surau paling awal. Semua orang kata… untunglah, khusyuk betul.'],
+[9.6,14.1,'Tapi tak ada siapa tanya… apa yang ayah fikir, masa sujud tu?'],[14.3,22.4,'Kau mesti ingat dia tengah khusyuk, kan? Rupanya, kepala dia penuh dengan dosa lama…'],
+[22.6,26.4,'Ayah sujud lama… sebab dia malu nak bangun.'],[26.6,33.4,'Solat bukan tempat lari dari Allah… tapi tempat kembali kepada-Nya.'],
+[33.6,37.6,'Dan orang tu… mungkin sebenarnya, kau.'],[37.8,43.8,'Kalau kau rasa ni kau, buku ni boleh bantu. Tekan beg kuning.']];
+const sub=document.querySelector('#sub span');
+SUB.forEach(([a,b,t])=>{tl.call(()=>{sub.textContent=t},null,a);tl.call(()=>{sub.textContent=''},null,b)});
+tl.set({}, {}, 44);
+window.__dur = 44;
+window.__seek = t => { tl.seek(t, false); const cur=SUB.find(([a,b])=>t>=a&&t<b); sub.textContent=cur?cur[2]:''; };
+</script>
+</body>
+</html>
