@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(../../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Poppins,sans-serif}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.sc img{position:absolute;width:100%;height:100%;object-fit:cover;transform-origin:50% 45%}
+.vig{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 62%,rgba(0,0,0,.75) 100%);pointer-events:none}
+#tag{position:absolute;top:150px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);color:#fff;font-weight:800;font-size:40px;letter-spacing:3px;padding:14px 30px;border-radius:12px;white-space:nowrap;border:3px solid #F5C542}
+#tag:before{content:"• ";color:#F5C542}
+#cap{position:absolute;bottom:330px;left:60px;right:60px;text-align:center;color:#fff;font-weight:800;font-size:72px;line-height:1.15;text-shadow:0 5px 0 #000,0 0 18px rgba(0,0,0,.9);-webkit-text-stroke:3px #000;paint-order:stroke fill}
+#cap b{color:#FFD43B}
+#cover{position:absolute;left:50%;top:44%;width:620px;transform:translate(-50%,-50%);opacity:0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.8))}
+#dim{position:absolute;inset:0;background:radial-gradient(circle at 50% 44%,rgba(245,197,66,.35),rgba(0,0,0,.8) 60%);opacity:0}
+#cta{position:absolute;left:0;right:0;top:52%;text-align:center;opacity:0}
+#cta .p{display:inline-block;font-family:Anton;font-size:150px;color:#0b3a2a;background:linear-gradient(180deg,#FFE27A,#F5B700);padding:6px 50px;border-radius:24px;border:6px solid #fff}
+#cta .b{margin-top:30px;font-weight:800;font-size:64px;color:#fff;-webkit-text-stroke:3px #000;paint-order:stroke fill}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head><body>
+<div class="sc" id="s1"><img src="assets/s1.png"></div>
+<div class="sc" id="s2"><img src="assets/s2.png"></div>
+<div class="sc" id="s3"><img src="assets/s3.png"></div>
+<div class="sc" id="s4"><img src="assets/s4.png"></div>
+<div class="sc" id="s5"><img src="assets/s5.png"></div>
+<div class="sc" id="s6"><img src="assets/s6.png"></div>
+<div class="sc" id="s7"><img src="assets/s7.png"></div>
+<div class="sc" id="s8"><img src="assets/s8.png"></div>
+<div class="vig"></div>
+<div id="dim"></div>
+<img id="cover" src="assets/cover_t.png">
+<div id="cta"><div class="p">RM20.90</div><div class="b">TEKAN BEG KUNING 🛒</div></div>
+<div id="tag">SOALAN ISTERI</div>
+<div id="cap"></div>
+<div id="flash"></div>
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+const D=40, tl=gsap.timeline({paused:true});
+// [mula, tamat, zoom dari, zoom ke, x, y]
+const S=[[0,3.2,1.25,1.08,0,0],[3.2,8.1,1.05,1.2,0,-40],[8.1,14.1,1.2,1.05,0,60],[14.1,20.1,1.05,1.22,-60,0],
+ [20.1,25.1,1.08,1.2,40,0],[25.1,31.1,1.2,1.05,0,0],[31.1,35.5,1.05,1.18,0,20],[35.5,40,1.15,1.03,0,0]];
+S.forEach((s,i)=>{const el='#s'+(i+1), im=el+' img';
+  tl.set(el,{opacity:1},s[0]).set(el,{opacity:0},s[1]);
+  tl.fromTo(im,{scale:s[2],x:0,y:0},{scale:s[3],x:s[4],y:s[5],ease:'none',duration:s[1]-s[0]},s[0]);
+  // punch-in separuh babak supaya visual tukar tiap 2-3 s
+  const m=s[0]+(s[1]-s[0])/2; if(s[1]-s[0]>4) tl.to(el,{scale:1.08,duration:.15,yoyo:true,repeat:1},m);
+  if(i) tl.fromTo('#flash',{opacity:.55},{opacity:0,duration:.25,immediateRender:false},s[0]);
+});
+const TAG=[[0,'SOALAN ISTERI'],[3.2,'SUAMI RAJIN'],[8.1,'TAPI...'],[14.1,'MASALAH TERSEMBUNYI'],[20.1,'ISTERI HULUR BUKU'],[25.1,'ISI BUKU'],[31.1,'SELEPAS BACA'],[35.5,'DAPATKAN SEKARANG']];
+TAG.forEach(([t,x])=>tl.fromTo('#tag',{scale:.6},{scale:1,duration:.3,ease:'back.out(3)'},t));
+const CAP=[[0.2,'Abang... solat tadi,'],[1.5,'ingat tak <b>baca surah apa?</b>'],[3.3,'Suami ni <b>rajin.</b>'],[4.6,'Solat lima waktu,'],[5.9,'<b>tak pernah tinggal.</b>'],
+[8.2,'Tapi bila <b>takbir</b> je...'],[10,'fikiran terus <b>melayang.</b>'],[11.8,'Kerja. Bil. <b>Telefon.</b>'],
+[14.2,'Badan <b>solat</b>,'],[15.3,'tapi <b>hati tak ada.</b>'],[16.8,'Ramai macam ni,'],[17.9,'<b>tak sedar pun.</b>'],
+[20.2,'Isteri hulur <b>satu buku.</b>'],[21.6,'<b>Membina Khusyuk</b>'],[22.6,'<b>Yang Sempurna</b>'],
+[25.2,'<b>Ringkas.</b> Praktikal.'],[26.7,'Siap <b>solusi</b>'],[27.6,'dan <b>doa</b>'],[28.3,'untuk setiap masalah.'],
+[31.2,'Sekarang, solat dia <b>lain.</b>'],[32.6,'<b>Tenang.</b>'],[35.6,'Dua puluh ringgit'],[36.8,'sembilan puluh sen <b>je!</b>'],[37.9,'']];
+CAP.forEach(([t,x])=>tl.fromTo('#cap',{y:30,opacity:0},{y:0,opacity:1,duration:.18},t));
+// buku masuk
+tl.to('#dim',{opacity:1,duration:.4},21.4).fromTo('#cover',{opacity:0,scale:.3,rotation:-12},{opacity:1,scale:1,rotation:0,duration:.6,ease:'back.out(1.8)'},21.4)
+  .to('#cover',{scale:1.06,duration:1.2,yoyo:true,repeat:1,ease:'sine.inOut'},22.1)
+  .to(['#dim','#cover'],{opacity:0,duration:.4},24.7);
+// CTA
+tl.to('#dim',{opacity:.6,duration:.3},35.6).fromTo('#cta',{opacity:0,scale:.4},{opacity:1,scale:1,duration:.5,ease:'back.out(2)'},35.7)
+  .to('#cta .p',{scale:1.08,duration:.4,yoyo:true,repeat:5},36.4)
+  .set('#cap',{opacity:0},37.9).to('#cta',{y:-120,duration:.4},37.9).fromTo('#cover',{opacity:0,scale:.5},{opacity:1,scale:.55,y:260,duration:.5},37.9);
+tl.set('#flash',{opacity:0},0);tl.set({},{},D);
+const pick=(A,t)=>{let r=A[0][1];for(const [a,x] of A) if(t>=a) r=x;return r};
+window.__seek=t=>{document.getElementById('tag').textContent=pick(TAG,t);document.getElementById('cap').innerHTML=pick(CAP,t);tl.seek(t,true);};
+window.__dur=D;
+window.__seek(0);
+</script></body></html>
