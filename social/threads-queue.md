@@ -178,7 +178,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
     Siapa pernah buka apps bank , tengok baki , terus tutup balik ? 🥲
 
 ## 16
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhNgel1kXdH
+- masa: 21/12/2026 20:44
 - tag: Kerjaya
 - teks: |
     Unpopular opinion :
