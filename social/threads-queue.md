@@ -170,7 +170,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
     Korang pilih A atau B ?
 
 ## 15
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhMpihuDkLp
+- masa: 21/12/2026 12:44
 - tag: Kewangan
 - teks: |
     Siapa pernah buka apps bank , tengok baki , terus tutup balik ? 🥲
