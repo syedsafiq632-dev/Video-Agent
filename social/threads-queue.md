@@ -189,7 +189,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
     Korang team mana ?
 
 ## 17
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhPOTvmkfDN
+- masa: 22/12/2026 12:44
 - tag: Hubungan
 - teks: |
     Pasangan yang pandai urus duit ,
