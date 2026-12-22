@@ -200,7 +200,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
     Pilih satu je .
 
 ## 18
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhQFPVPm3r_
+- masa: 22/12/2026 20:44
 - tag: Kerjaya
 - teks: |
     Gaji tetap RM4k ,
