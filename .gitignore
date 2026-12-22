@@ -7,3 +7,5 @@ frames/
 .hyperframes/
 projects/khusyuk-sg/**/vo.mp3
 projects/khusyuk-sg/*.mp4
+projects/khusyuk-sg/work-*/
+projects/khusyuk-sg/.*hf-transaction*/
