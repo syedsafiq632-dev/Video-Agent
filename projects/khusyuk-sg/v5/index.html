@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden}
+.ic{position:absolute;margin-left:-0.5em;margin-top:-0.5em;line-height:1;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+.head{position:absolute;top:320px;left:0;right:0;text-align:center;font-weight:900;font-size:104px;line-height:1.04;color:#fff;-webkit-text-stroke:5px #2a1208;paint-order:stroke fill;text-shadow:0 10px 0 rgba(0,0,0,.35)}
+.tag{position:absolute;top:150px;left:0;right:0;margin:auto;width:max-content;background:rgba(0,0,0,.72);color:#fff;font-weight:900;font-size:42px;letter-spacing:3px;padding:14px 30px;border-radius:12px;border:3px solid #F5C542}
+.cov{position:absolute;left:50%;top:300px;width:560px;margin-left:-280px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.7))}
+.sub{position:absolute;top:1170px;left:0;right:0;text-align:center;font-weight:900;font-size:58px;color:#FFD43B;-webkit-text-stroke:3px #062419;paint-order:stroke fill}
+.cov2{position:absolute;left:50%;top:280px;width:480px;margin-left:-240px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.7))}
+.url{position:absolute;top:1030px;left:0;right:0;margin:auto;width:max-content;font-weight:900;font-size:72px;color:#0B3A2A;background:linear-gradient(180deg,#FFE27A,#F5B700);padding:18px 44px;border-radius:24px;border:6px solid #fff}
+.ship{position:absolute;top:1200px;left:0;right:0;text-align:center;font-weight:800;font-size:46px;color:#fff}
+.pk{position:absolute;top:300px;left:0;right:0;text-align:center;font-weight:900;font-size:80px;color:#fff;letter-spacing:4px}
+.price{position:absolute;top:420px;left:0;right:0;margin:auto;width:max-content;font-weight:900;font-size:220px;color:#0B3A2A;background:linear-gradient(180deg,#FFE27A,#F5B700);padding:0 50px;border-radius:30px;border:8px solid #fff}
+.what{position:absolute;top:780px;left:60px;right:60px;text-align:center;font-weight:900;font-size:64px;color:#FFD43B;-webkit-text-stroke:3px #062419;paint-order:stroke fill}
+.mini{position:absolute;left:50%;top:900px;width:260px;margin-left:-130px;transform:rotate(-6deg);filter:drop-shadow(0 20px 30px rgba(0,0,0,.6))}
+.cap{position:absolute;bottom:290px;left:60px;right:60px;z-index:7;text-align:center;color:#fff;font-weight:900;font-size:72px;line-height:1.12;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 6px 0 #000}
+.cap b{color:#FFD43B}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:8}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="28.97" data-width="1080" data-height="1920">
+<div class="clip scene" id="s0" style="background:radial-gradient(circle at 50% 40%,#2B2B2B,#0D0D0D)" data-start="0" data-duration="2.11" data-track-index="0"><div class="head" id="h0">JAWAB<br>JUJUR</div><div class="ic" id="i0_0" style="left:540px;top:1000px;font-size:300px">🤔</div><div class="tag" id="t0">UJI DIRI</div></div>
+<div class="clip scene" id="s1" style="background:radial-gradient(circle at 50% 40%,#7A1C1C,#3A0A0A 70%,#160303)" data-start="2.11" data-duration="3.75" data-track-index="0"><div class="head" id="h1">SURAH APA<br>TADI?</div><div class="ic" id="i1_0" style="left:540px;top:1000px;font-size:280px">📖</div><div class="tag" id="t1">SOALAN 1</div></div>
+<div class="clip scene" id="s2" style="background:radial-gradient(circle at 50% 40%,#7A1C1C,#3A0A0A 70%,#160303)" data-start="5.86" data-duration="1.53" data-track-index="0"><div class="head" id="h2">RAKAAT<br>BERAPA?</div><div class="ic" id="i2_0" style="left:400px;top:1000px;font-size:200px">3️⃣</div><div class="ic" id="i2_1" style="left:680px;top:1000px;font-size:200px">4️⃣</div><div class="tag" id="t2">SOALAN 2</div></div>
+<div class="clip scene" id="s3" style="background:radial-gradient(circle at 50% 40%,#7A1C1C,#3A0A0A 70%,#160303)" data-start="7.39" data-duration="3.02" data-track-index="0"><div class="head" id="h3">HATI ADA?</div><div class="ic" id="i3_0" style="left:540px;top:1000px;font-size:300px">💭</div><div class="tag" id="t3">SOALAN 3</div></div>
+<div class="clip scene" id="s4" style="background:radial-gradient(circle at 50% 40%,#FFE7C2,#F2B880 60%,#C9774A)" data-start="10.41" data-duration="3.39" data-track-index="0"><div class="head" id="h4">KITA TAK<br>KESEORANGAN</div><div class="ic" id="i4_0" style="left:540px;top:1000px;font-size:300px">🤝</div><div class="tag" id="t4">TAK KESEORANGAN</div></div>
+<div class="clip scene" id="s5" style="background:radial-gradient(circle at 50% 40%,#1F6B4E,#0B3A2A 70%,#062419)" data-start="13.8" data-duration="7.04" data-track-index="0"><img class="cov" id="cv5" src="assets/cover.png"><div class="sub" id="sb5">Membina Khusyuk Yang Sempurna</div><div class="tag" id="t5">BUKU KHUSYUK</div></div>
+<div class="clip scene" id="s6" style="background:radial-gradient(circle at 50% 35%,#E8353B,#9E1B22 65%,#5A0C11)" data-start="20.84" data-duration="4.67" data-track-index="0"><div class="head" id="h6">BAYAR BILA<br>SAMPAI</div><div class="ic" id="i6_0" style="left:400px;top:1000px;font-size:240px">📦</div><div class="ic" id="i6_1" style="left:700px;top:1000px;font-size:220px">💵</div><div class="tag" id="t6">🇸🇬 SINGAPURA</div></div>
+<div class="clip scene" id="s7" style="background:radial-gradient(circle at 50% 40%,#1F6B4E,#0B3A2A 70%,#062419)" data-start="25.51" data-duration="3.46" data-track-index="0"><img class="cov2" id="c27" src="assets/cover.png"><div class="url" id="u7">panduanumat.com</div><div class="ship" id="sh7">🇸🇬 Penghantaran terus ke Singapura</div><div class="tag" id="t7">DAPATKAN SEKARANG</div></div>
+<div id="c0" class="clip cap" data-start="0.00" data-duration="1.10" data-track-index="3">Cuba jawab dengan</div>
+<div id="c1" class="clip cap" data-start="1.10" data-duration="1.10" data-track-index="3"><b>jujur.</b></div>
+<div id="c2" class="clip cap" data-start="2.21" data-duration="1.02" data-track-index="3"><b>Solat</b> tadi,</div>
+<div id="c3" class="clip cap" data-start="3.23" data-duration="0.83" data-track-index="3">ingat tak surah</div>
+<div id="c4" class="clip cap" data-start="4.06" data-duration="0.70" data-track-index="3">apa yang kita</div>
+<div id="c5" class="clip cap" data-start="4.76" data-duration="1.20" data-track-index="3">baca?</div>
+<div id="c6" class="clip cap" data-start="5.96" data-duration="1.53" data-track-index="3">Rakaat berapa tadi?</div>
+<div id="c7" class="clip cap" data-start="7.49" data-duration="1.09" data-track-index="3"><b>Hati</b> ada,</div>
+<div id="c8" class="clip cap" data-start="8.58" data-duration="1.93" data-track-index="3">atau fikiran <b>melayang?</b></div>
+<div id="c9" class="clip cap" data-start="10.51" data-duration="0.82" data-track-index="3">Kalau susah nak</div>
+<div id="c10" class="clip cap" data-start="11.33" data-duration="0.67" data-track-index="3">jawab,</div>
+<div id="c11" class="clip cap" data-start="12.01" data-duration="1.89" data-track-index="3">kita tak keseorangan.</div>
+<div id="c12" class="clip cap" data-start="13.90" data-duration="1.25" data-track-index="3">Buku Membina <b>Khusyuk</b></div>
+<div id="c13" class="clip cap" data-start="15.15" data-duration="1.62" data-track-index="3">Yang Sempurna bantu</div>
+<div id="c14" class="clip cap" data-start="16.78" data-duration="1.82" data-track-index="3">kita faham <b>bacaan</b></div>
+<div id="c15" class="clip cap" data-start="18.60" data-duration="1.13" data-track-index="3">dan <b>hadirkan</b> <b>hati</b></div>
+<div id="c16" class="clip cap" data-start="19.73" data-duration="1.22" data-track-index="3">dalam <b>solat.</b></div>
+<div id="c17" class="clip cap" data-start="20.94" data-duration="1.22" data-track-index="3">Kini dihantar terus</div>
+<div id="c18" class="clip cap" data-start="22.16" data-duration="1.10" data-track-index="3">ke <b>Singapura,</b></div>
+<div id="c19" class="clip cap" data-start="23.27" data-duration="1.01" data-track-index="3">boleh bayar bila</div>
+<div id="c20" class="clip cap" data-start="24.28" data-duration="1.34" data-track-index="3">barang sampai.</div>
+<div id="c21" class="clip cap" data-start="25.61" data-duration="3.36" data-track-index="3">Layari <b>panduanumat.com</b></div>
+<div id="flash"></div>
+<audio id="vo" src="assets/vo.mp3" data-start="0" data-duration="28.97" data-track-index="9"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused:true});
+tl.set("#flash",{opacity:0},0);
+tl.fromTo("#h0",{y:60,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(2)"},0.05);
+tl.fromTo("#i0_0",{scale:0,opacity:0,rotation:-20},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},0.15);
+tl.to("#i0_0",{y:-25,duration:1.1,yoyo:true,repeat:1,ease:"sine.inOut"},0.60);
+tl.fromTo("#t0",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(3)"},0.00);
+tl.fromTo("#h1",{y:60,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(2)"},2.16);
+tl.fromTo("#i1_0",{scale:0,opacity:0,rotation:-20},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},2.26);
+tl.to("#i1_0",{y:-25,duration:1.1,yoyo:true,repeat:3,ease:"sine.inOut"},2.71);
+tl.fromTo("#t1",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(3)"},2.11);
+tl.fromTo("#flash",{opacity:.7},{opacity:0,duration:.25,immediateRender:false},2.11);
+tl.fromTo("#s1",{x:-14},{x:14,duration:.06,repeat:5,yoyo:true,immediateRender:false},2.11);
+tl.fromTo("#h2",{y:60,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(2)"},5.91);
+tl.fromTo("#i2_0",{scale:0,opacity:0,rotation:-20},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},6.01);
+tl.to("#i2_0",{y:-25,duration:1.1,yoyo:true,repeat:1,ease:"sine.inOut"},6.46);
+tl.fromTo("#i2_1",{scale:0,opacity:0,rotation:-20},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},6.26);
+tl.to("#i2_1",{y:-25,duration:1.1,yoyo:true,repeat:1,ease:"sine.inOut"},6.71);
+tl.fromTo("#t2",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(3)"},5.86);
+tl.fromTo("#flash",{opacity:.7},{opacity:0,duration:.25,immediateRender:false},5.86);
+tl.fromTo("#s2",{x:-14},{x:14,duration:.06,repeat:5,yoyo:true,immediateRender:false},5.86);
+tl.fromTo("#h3",{y:60,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(2)"},7.44);
+tl.fromTo("#i3_0",{scale:0,opacity:0,rotation:-20},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},7.54);
+tl.to("#i3_0",{y:-25,duration:1.1,yoyo:true,repeat:2,ease:"sine.inOut"},7.99);
+tl.fromTo("#t3",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(3)"},7.39);
+tl.fromTo("#flash",{opacity:.7},{opacity:0,duration:.25,immediateRender:false},7.39);
+tl.fromTo("#s3",{x:-14},{x:14,duration:.06,repeat:5,yoyo:true,immediateRender:false},7.39);
+tl.fromTo("#h4",{y:60,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(2)"},10.46);
+tl.fromTo("#i4_0",{scale:0,opacity:0,rotation:-20},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},10.56);
+tl.to("#i4_0",{y:-25,duration:1.1,yoyo:true,repeat:3,ease:"sine.inOut"},11.01);
+tl.fromTo("#t4",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(3)"},10.41);
+tl.fromTo("#flash",{opacity:.7},{opacity:0,duration:.25,immediateRender:false},10.41);
+tl.fromTo("#cv5",{scale:.2,rotation:-15,opacity:0},{scale:1,rotation:0,opacity:1,duration:.7,ease:"back.out(1.7)"},13.90);
+tl.to("#cv5",{scale:1.05,duration:1.2,yoyo:true,repeat:5,ease:"sine.inOut"},14.70);
+tl.fromTo("#sb5",{scale:0,opacity:0},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},14.40);
+tl.fromTo("#t5",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(3)"},13.80);
+tl.fromTo("#flash",{opacity:.7},{opacity:0,duration:.25,immediateRender:false},13.80);
+tl.fromTo("#h6",{y:60,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(2)"},20.89);
+tl.fromTo("#i6_0",{scale:0,opacity:0,rotation:-20},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},20.99);
+tl.to("#i6_0",{y:-25,duration:1.1,yoyo:true,repeat:4,ease:"sine.inOut"},21.44);
+tl.fromTo("#i6_1",{scale:0,opacity:0,rotation:-20},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},21.24);
+tl.to("#i6_1",{y:-25,duration:1.1,yoyo:true,repeat:4,ease:"sine.inOut"},21.69);
+tl.fromTo("#t6",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(3)"},20.84);
+tl.fromTo("#flash",{opacity:.7},{opacity:0,duration:.25,immediateRender:false},20.84);
+tl.fromTo("#c27",{y:200,opacity:0},{y:0,opacity:1,duration:.5,ease:"power3.out"},25.56);
+tl.fromTo("#u7",{scale:0,opacity:0},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},25.91);
+tl.fromTo("#sh7",{scale:0,opacity:0},{scale:1,opacity:1,duration:.45,ease:"back.out(2.2)"},26.31);
+tl.to("#u7",{scale:1.07,duration:.35,yoyo:true,repeat:4},26.51);
+tl.fromTo("#t7",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.35,ease:"back.out(3)"},25.51);
+tl.fromTo("#flash",{opacity:.7},{opacity:0,duration:.25,immediateRender:false},25.51);
+tl.fromTo("#c0",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},0.00);
+tl.fromTo("#c1",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},1.10);
+tl.fromTo("#c2",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},2.21);
+tl.fromTo("#c3",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},3.23);
+tl.fromTo("#c4",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},4.06);
+tl.fromTo("#c5",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},4.76);
+tl.fromTo("#c6",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},5.96);
+tl.fromTo("#c7",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},7.49);
+tl.fromTo("#c8",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},8.58);
+tl.fromTo("#c9",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},10.51);
+tl.fromTo("#c10",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},11.33);
+tl.fromTo("#c11",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},12.01);
+tl.fromTo("#c12",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},13.90);
+tl.fromTo("#c13",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},15.15);
+tl.fromTo("#c14",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},16.78);
+tl.fromTo("#c15",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},18.60);
+tl.fromTo("#c16",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},19.73);
+tl.fromTo("#c17",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},20.94);
+tl.fromTo("#c18",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},22.16);
+tl.fromTo("#c19",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},23.27);
+tl.fromTo("#c20",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},24.28);
+tl.fromTo("#c21",{y:40,opacity:0},{y:0,opacity:1,duration:.16,ease:"power3.out"},25.61);
+tl.set({},{},28.97);
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script></body></html>
