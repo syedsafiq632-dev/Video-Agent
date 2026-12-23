@@ -33,3 +33,9 @@ Token tamat ~60 hari (dijana 15/12/2026). Peringatan dijadualkan 2/2/2027. Ganti
 - Hormozi & info umum = 0 reply → pengguna minta BUANG. Jangan tulis lagi.
 - Setiap post baru: pendek (1–4 baris), tamat dengan pilihan/soalan yang boleh dijawab 1 perkataan, `- tag:` satu tag topik (Kewangan / Kerjaya / Hubungan).
 - Push notifikasi selepas post mesti ingatkan pengguna balas komen dalam 30–60 minit pertama.
+
+## Arah baru (23/12/2026) — pengguna arahkan
+- Gaya A/B & soalan kosong DIHENTIKAN (dapat reply tapi 0 share → tak sampai audience baru).
+- Tulis post EDUKASI yang buat orang "sedar" & nak share: angka konkrit yang mengejutkan (kira betul², nyatakan andaian), checklist, mitos vs fakta, amaran scam.
+- JANGAN sebut nama orang / tokoh, JANGAN sentuh isu viral pasal orang.
+- Ukur kejayaan ikut SHARE & REPOST, bukan reply sahaja.

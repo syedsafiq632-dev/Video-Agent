@@ -234,152 +234,160 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
 - status: belum
 - tag: Kewangan
 - teks: |
-    Beli rumah dulu ,
-    atau beli kereta dulu ?
+    Hutang kad kredit RM5,000 . Bayar minimum je setiap bulan .
 
-    Debat kat komen 👇
+    Berapa lama nak habis ?
+    ➡️ Hampir 6 tahun
+    ➡️ Total bayar lebih kurang RM6,900
+
+    (kiraan : faedah 18% setahun , minimum 5% , tak guna kad lagi)
+
+    Bayar minimum bukan bayar hutang .
+    Bayar minimum = sewa hutang .
 
 ## 22
 - status: belum
-- tag: Kerjaya
+- tag: Kewangan
 - teks: |
-    Kerja yang korang suka tapi gaji kecik ,
-    atau kerja yang korang benci tapi gaji besar ?
+    RM15 sehari nampak kecik .
 
-    Pilih satu . Tak boleh dua² .
+    22 hari kerja = RM330 sebulan
+    12 bulan = RM3,960 setahun
+
+    Kalau RM330 tu dilabur 6% setahun , 10 tahun = lebih kurang RM54,000 .
+
+    Bukan suruh berhenti minum kopi .
+    Cuma sedar , benda kecik yang berulang tu yang paling mahal .
 
 ## 23
 - status: belum
 - tag: Kewangan
 - teks: |
-    Cuti seminggu tapi tak ada duit ,
-    atau ada duit tapi tak boleh cuti ?
+    Kalau dengar ayat ni dalam call , terus letak phone :
 
-    Pilih satu .
+    1. "Akaun bank anda terlibat kes jenayah"
+    2. "Jangan beritahu sesiapa pasal call ni"
+    3. "Pindahkan duit ke akaun selamat"
+
+    Polis , bank & mahkamah TAK AKAN suruh kau pindah duit melalui call .
+
+    Ajar mak ayah korang ayat ni .
 
 ## 24
 - status: belum
 - tag: Kewangan
 - teks: |
-    Benda paling mahal korang beli , tapi tak pernah guna ? 😂
+    Pinjaman kereta RM80,000 , 9 tahun , 3% "flat rate" .
+
+    Nampak murah kan ?
+
+    Faedah sebenar : RM80,000 x 3% x 9 = RM21,600
+    Bulanan : lebih kurang RM941
+
+    Kau beli kereta RM80k , tapi bayar RM101,600 .
+
+    Sebelum sign , kira TOTAL . Jangan tengok bulanan je .
 
 ## 25
 - status: belum
 - tag: Kewangan
 - teks: |
-    Benda paling bodoh aku beli tahun ni : barang yang aku beli sebab "tengah sale" .
+    RM100 dalam bank hari ni , 10 tahun lagi nilai dia lebih kurang RM74 je .
 
-    Korang punya apa ? 😂
+    Sebab inflasi 3% setahun makan nilai duit perlahan² .
+
+    Simpan je tak cukup . Duit kena "kerja" , sekurang-kurangnya lawan inflasi .
+
+    Duit simpanan korang sekarang tengah "tidur" atau "kerja" ?
 
 ## 26
 - status: belum
 - tag: Kerjaya
 - teks: |
-    Kerja 4 hari seminggu , 10 jam sehari ,
-    atau 5 hari seminggu , 8 jam sehari ?
+    Ramai kerja bertahun tapi tak faham slip gaji sendiri .
 
-    Korang team mana ?
+    KWSP 11% → potong dari gaji , tapi tu simpanan KAU
+    KWSP majikan 12–13% → majikan tambah , bukan dari gaji kau
+    PERKESO & SIP → perlindungan kalau kemalangan / hilang kerja
+
+    Gaji bersih nampak kecik , tapi sebahagian tu masih duit kau .
 
 ## 27
 - status: belum
-- tag: Kerjaya
+- tag: Kewangan
 - teks: |
-    Siapa pernah resign tanpa kerja baru ?
+    Cara kira bila duit kau jadi 2 kali ganda :
 
-    Menyesal atau lega ?
+    72 ÷ kadar pulangan setahun
+
+    4% → 18 tahun
+    6% → 12 tahun
+    8% → 9 tahun
+
+    Sebab tu mula AWAL lebih penting dari mula BANYAK .
 
 ## 28
 - status: belum
 - tag: Kewangan
 - teks: |
-    Resolusi 2027 korang , SATU je .
+    Kalau hilang kerja esok , berapa bulan kau boleh survive ?
 
-    Tulis kat komen . Nanti Disember depan kita check balik siapa yang buat 👀
+    Dana kecemasan patutnya 3–6 bulan PERBELANJAAN , bukan gaji .
+
+    Belanja RM2,000 sebulan → target RM6,000 – RM12,000 .
+
+    Mula kecik . RM50 seminggu = RM2,600 setahun .
+
+    Korang dah ada berapa bulan ?
 
 ## 29
 - status: belum
 - tag: Kewangan
 - teks: |
-    Simpan duit dalam bank ,
-    atau beli emas ?
+    Ansuran "sikit je sebulan" tu bahaya bila bertindan .
 
-    Kenapa ?
+    Phone RM167
+    Perabot RM120
+    Gadget RM90
+
+    = RM377 sebulan , selama 2 tahun .
+
+    Satu² nampak ringan . Bila campur , tu dah macam bayar kereta kedua .
+
+    Korang ada berapa ansuran sekarang ?
 
 ## 30
 - status: belum
-- tag: Kewangan
+- tag: Kerjaya
 - teks: |
-    Kalau gaji naik RM1,000 bulan depan , benda pertama korang buat apa ?
+    Satu habit kecik yang ramai orang produktif amalkan :
+
+    Kalau benda tu boleh siap bawah 2 minit , buat TERUS .
+
+    Balas mesej . Hantar invoice . Susun fail . Buang sampah .
+
+    Yang buat kepala penat selalunya bukan kerja besar . Tapi 20 benda kecik yang asyik ditangguh .
 
 ## 31
 - status: belum
 - tag: Kewangan
 - teks: |
-    Unpopular opinion :
-    Gaji naik pun tak guna kalau lifestyle naik sekali .
+    Gaji naik , tapi hujung bulan duit tetap habis ?
 
-    Setuju atau korang rasa gaji memang tak cukup sekarang ?
+    Sebab bila gaji naik , belanja pun naik senyap² . Kereta upgrade , makan luar lebih , langganan bertambah .
+
+    Cara simple : setiap kali gaji naik , simpan SEPARUH kenaikan tu dulu sebelum sempat "biasa" dengan gaji baru .
 
 ## 32
 - status: belum
-- tag: Hubungan
-- teks: |
-    Kerja dengan kawan baik ,
-    atau kerja dengan orang asing ?
-
-    Mana lagi senang ?
-
-## 33
-- status: belum
-- tag: Kerjaya
-- teks: |
-    Interview kerja , soalan paling susah korang pernah kena apa ?
-
-## 34
-- status: belum
 - tag: Kewangan
 - teks: |
-    Siapa pernah plan nak tidur awal , tapi tengok phone sampai pukul 2 pagi ? 🙋‍♂️
+    Aset vs liabiliti , paling simple :
 
-    Malam tadi korang tidur pukul berapa ?
+    Aset → masukkan duit dalam poket kau
+    Liabiliti → keluarkan duit dari poket kau
 
-## 35
-- status: belum
-- tag: Kewangan
-- teks: |
-    Satu benda yang korang sanggup bayar mahal , walaupun orang kata membazir ?
+    Kereta untuk kebanyakan orang = liabiliti (minyak , servis , insurans , nilai jatuh) .
 
-## 36
-- status: belum
-- tag: Kerjaya
-- teks: |
-    Boss yang strict tapi ajar banyak ,
-    atau boss yang baik tapi tak ajar apa² ?
-
-    Korang pilih yang mana ?
-
-## 37
-- status: belum
-- tag: Kewangan
-- teks: |
-    Umur berapa korang mula rasa "aku kena serius pasal duit" ?
-
-    Ada yang rasa dah terlambat ?
-
-## 38
-- status: belum
-- tag: Hubungan
-- teks: |
-    Kahwin dulu baru stabil ,
-    atau stabil dulu baru kahwin ?
-
-    Debat kat komen 👇
-
-## 39
-- status: belum
-- tag: Kerjaya
-- teks: |
-    Satu nasihat duit yang korang harap orang bagitahu masa umur 20 ?
-
-    Untuk adik² yang baru mula kerja 🙏
+    Bukan tak boleh beli . Cuma jangan panggil dia "aset" .
 
