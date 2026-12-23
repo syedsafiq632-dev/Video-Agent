@@ -211,7 +211,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
     Korang berani ?
 
 ## 19
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhRzFmoFrMZ
+- masa: 23/12/2026 12:44
 - tag: Kewangan
 - teks: |
     Persiapan sekolah anak bulan Januari ni , korang dah habis berapa setakat ni ?
