@@ -234,89 +234,86 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
 - status: belum
 - tag: Kewangan
 - teks: |
-    Hutang kad kredit RM5,000 . Bayar minimum je setiap bulan .
+    Hutang kad kredit RM5,000 , bayar minimum je setiap bulan . Berapa lama nak habis ?
 
-    Berapa lama nak habis ?
-    ➡️ Hampir 6 tahun
-    ➡️ Total bayar lebih kurang RM6,900
+    Jawapan : hampir 6 tahun , total bayar lebih kurang RM6,900 .
+    (faedah 18% setahun , minimum 5% , tak guna kad lagi)
 
-    (kiraan : faedah 18% setahun , minimum 5% , tak guna kad lagi)
+    Kenapa lama ? Sebab bayaran minimum kebanyakannya habis untuk faedah , hutang asal turun sikit je .
 
-    Bayar minimum bukan bayar hutang .
-    Bayar minimum = sewa hutang .
+    Cara keluar : bayar lebih dari minimum walaupun RM100 , dan berhenti guna kad tu sampai habis .
 
 ## 22
 - status: belum
 - tag: Kewangan
 - teks: |
-    RM15 sehari nampak kecik .
+    RM15 sehari untuk kopi nampak kecik .
 
-    22 hari kerja = RM330 sebulan
-    12 bulan = RM3,960 setahun
+    Tapi 22 hari kerja = RM330 sebulan , RM3,960 setahun .
+    Kalau RM330 tu dilabur 6% setahun , 10 tahun boleh jadi lebih kurang RM54,000 .
 
-    Kalau RM330 tu dilabur 6% setahun , 10 tahun = lebih kurang RM54,000 .
+    Kenapa ? Sebab benda kecik yang berulang tiap hari , kita tak rasa keluar .
 
-    Bukan suruh berhenti minum kopi .
-    Cuma sedar , benda kecik yang berulang tu yang paling mahal .
+    Tak payah berhenti terus . Cuba kurangkan separuh , dan pindahkan beza tu ke akaun simpanan setiap hujung minggu .
 
 ## 23
 - status: belum
 - tag: Kewangan
 - teks: |
-    Kalau dengar ayat ni dalam call , terus letak phone :
+    3 ayat dalam call yang patut buat kau terus letak phone :
 
     1. "Akaun bank anda terlibat kes jenayah"
     2. "Jangan beritahu sesiapa pasal call ni"
     3. "Pindahkan duit ke akaun selamat"
 
-    Polis , bank & mahkamah TAK AKAN suruh kau pindah duit melalui call .
+    Kenapa ? Polis , bank & mahkamah TAK PERNAH suruh pindah duit melalui call . Ayat no.2 pula sengaja supaya kau tak sempat tanya family .
 
-    Ajar mak ayah korang ayat ni .
+    Kalau dapat call macam ni : letak , kemudian call sendiri nombor rasmi bank (belakang kad) untuk semak .
 
 ## 24
 - status: belum
 - tag: Kewangan
 - teks: |
-    Pinjaman kereta RM80,000 , 9 tahun , 3% "flat rate" .
+    Pinjaman kereta RM80,000 , 9 tahun , 3% "flat rate" . Nampak murah ?
 
-    Nampak murah kan ?
+    Faedah : RM80,000 x 3% x 9 = RM21,600
+    Total bayar : RM101,600 (lebih kurang RM941 sebulan)
 
-    Faedah sebenar : RM80,000 x 3% x 9 = RM21,600
-    Bulanan : lebih kurang RM941
+    Kenapa mahal ? "Flat rate" kira faedah atas jumlah penuh sepanjang 9 tahun , walaupun hutang kau dah makin kurang .
 
-    Kau beli kereta RM80k , tapi bayar RM101,600 .
-
-    Sebelum sign , kira TOTAL . Jangan tengok bulanan je .
+    Tips : bayar deposit lebih besar atau pilih tempoh lebih pendek . Setiap tahun yang dipotong , jimat ribu² .
 
 ## 25
 - status: belum
 - tag: Kewangan
 - teks: |
-    RM100 dalam bank hari ni , 10 tahun lagi nilai dia lebih kurang RM74 je .
+    RM100 yang kau simpan hari ni , 10 tahun lagi nilai dia lebih kurang RM74 je .
 
-    Sebab inflasi 3% setahun makan nilai duit perlahan² .
+    Kenapa ? Inflasi . Kalau harga barang naik purata 3% setahun , duit yang sama boleh beli makin sikit setiap tahun .
 
-    Simpan je tak cukup . Duit kena "kerja" , sekurang-kurangnya lawan inflasi .
+    Maknanya simpan dalam akaun biasa je tak cukup , sebab pulangan dia kalah dengan inflasi .
 
-    Duit simpanan korang sekarang tengah "tidur" atau "kerja" ?
+    Mula dengan simpanan yang bagi pulangan lebih tinggi , dan belajar asas pelaburan sikit² .
 
 ## 26
 - status: belum
 - tag: Kerjaya
 - teks: |
-    Ramai kerja bertahun tapi tak faham slip gaji sendiri .
+    Ramai kerja bertahun tapi tak faham slip gaji sendiri :
 
-    KWSP 11% → potong dari gaji , tapi tu simpanan KAU
+    KWSP 11% → dipotong dari gaji , tapi masuk simpanan KAU
     KWSP majikan 12–13% → majikan tambah , bukan dari gaji kau
-    PERKESO & SIP → perlindungan kalau kemalangan / hilang kerja
+    PERKESO & SIP → perlindungan kalau kemalangan kerja atau hilang kerja
 
-    Gaji bersih nampak kecik , tapi sebahagian tu masih duit kau .
+    Jadi gaji bersih yang masuk bank tu bukan semua "hilang" .
+
+    Tips : semak penyata KWSP setiap bulan , pastikan caruman majikan masuk betul .
 
 ## 27
 - status: belum
 - tag: Kewangan
 - teks: |
-    Cara kira bila duit kau jadi 2 kali ganda :
+    Cara kira berapa lama duit kau jadi 2 kali ganda :
 
     72 ÷ kadar pulangan setahun
 
@@ -324,7 +321,9 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
     6% → 12 tahun
     8% → 9 tahun
 
-    Sebab tu mula AWAL lebih penting dari mula BANYAK .
+    Contoh : RM10k pada 6% , umur 25 mula → jadi RM20k umur 37 , RM40k umur 49 .
+
+    Kenapa penting ? Mula 10 tahun awal boleh bagi beza 2 kali ganda . Sebab tu mula AWAL lebih penting dari mula BANYAK .
 
 ## 28
 - status: belum
@@ -333,28 +332,24 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
     Kalau hilang kerja esok , berapa bulan kau boleh survive ?
 
     Dana kecemasan patutnya 3–6 bulan PERBELANJAAN , bukan gaji .
+    Contoh : belanja RM2,000 sebulan → target RM6,000 – RM12,000 .
 
-    Belanja RM2,000 sebulan → target RM6,000 – RM12,000 .
+    Kenapa ? Supaya bila jadi apa² , kau tak perlu pinjam atau guna kad kredit .
 
-    Mula kecik . RM50 seminggu = RM2,600 setahun .
-
-    Korang dah ada berapa bulan ?
+    Cara mula : asingkan akaun khas , auto-transfer RM50 seminggu . Setahun dah RM2,600 tanpa rasa .
 
 ## 29
 - status: belum
 - tag: Kewangan
 - teks: |
-    Ansuran "sikit je sebulan" tu bahaya bila bertindan .
+    Ansuran "sikit je sebulan" tu bahaya bila bertindan :
 
-    Phone RM167
-    Perabot RM120
-    Gadget RM90
-
+    Phone RM167 + Perabot RM120 + Gadget RM90
     = RM377 sebulan , selama 2 tahun .
 
-    Satu² nampak ringan . Bila campur , tu dah macam bayar kereta kedua .
+    Kenapa bahaya ? Satu² nampak ringan , jadi kita tak kira jumlah . Bila campur , dah macam bayar kereta kedua , dan gaji habis sebelum hujung bulan .
 
-    Korang ada berapa ansuran sekarang ?
+    Tips : senaraikan semua ansuran . Jangan tambah baru selagi satu belum habis .
 
 ## 30
 - status: belum
@@ -362,11 +357,12 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
 - teks: |
     Satu habit kecik yang ramai orang produktif amalkan :
 
-    Kalau benda tu boleh siap bawah 2 minit , buat TERUS .
+    Kalau kerja tu boleh siap bawah 2 minit , buat TERUS .
+    Balas mesej , hantar invoice , susun fail , buang sampah .
 
-    Balas mesej . Hantar invoice . Susun fail . Buang sampah .
+    Kenapa berkesan ? Benda kecik yang ditangguh akan bertimbun dalam kepala , buat kau rasa penat walaupun belum buat kerja besar .
 
-    Yang buat kepala penat selalunya bukan kerja besar . Tapi 20 benda kecik yang asyik ditangguh .
+    Cuba esok : setiap kali rasa nak "buat nanti" , tanya dulu , 2 minit siap tak ?
 
 ## 31
 - status: belum
@@ -374,9 +370,11 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
 - teks: |
     Gaji naik , tapi hujung bulan duit tetap habis ?
 
-    Sebab bila gaji naik , belanja pun naik senyap² . Kereta upgrade , makan luar lebih , langganan bertambah .
+    Kenapa ? Bila gaji naik , belanja pun naik senyap² . Kereta upgrade , makan luar lebih , langganan bertambah . Lama² gaji baru rasa sama macam gaji lama .
 
-    Cara simple : setiap kali gaji naik , simpan SEPARUH kenaikan tu dulu sebelum sempat "biasa" dengan gaji baru .
+    Cara elak : setiap kali gaji naik , terus set auto-simpan SEPARUH kenaikan tu , sebelum sempat "biasa" dengan gaji baru .
+
+    Contoh : naik RM400 → RM200 simpan , RM200 baru boleh guna .
 
 ## 32
 - status: belum
@@ -384,10 +382,10 @@ Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Thread
 - teks: |
     Aset vs liabiliti , paling simple :
 
-    Aset → masukkan duit dalam poket kau
+    Aset → masukkan duit dalam poket kau (simpanan , pelaburan , bisnes yang untung)
     Liabiliti → keluarkan duit dari poket kau
 
-    Kereta untuk kebanyakan orang = liabiliti (minyak , servis , insurans , nilai jatuh) .
+    Kenapa kereta biasanya liabiliti ? Setiap bulan ada minyak , servis , insurans , dan nilai dia jatuh setiap tahun .
 
-    Bukan tak boleh beli . Cuma jangan panggil dia "aset" .
+    Bukan tak boleh beli . Cuma pastikan "aset" kau tumbuh lebih laju dari "liabiliti" .
 

@@ -39,3 +39,4 @@ Token tamat ~60 hari (dijana 15/12/2026). Peringatan dijadualkan 2/2/2027. Ganti
 - Tulis post EDUKASI yang buat orang "sedar" & nak share: angka konkrit yang mengejutkan (kira betul², nyatakan andaian), checklist, mitos vs fakta, amaran scam.
 - JANGAN sebut nama orang / tokoh, JANGAN sentuh isu viral pasal orang.
 - Ukur kejayaan ikut SHARE & REPOST, bukan reply sahaja.
+- Setiap post: hook → fakta/angka → KENAPA (penerangan) → APA NAK BUAT (tips). Jangan tamat tergantung.
