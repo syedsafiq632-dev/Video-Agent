@@ -1,6 +1,6 @@
 # Barisan post Threads
 
-Autopost (2x sehari: 12:43 tengah hari, 8:43 malam). `- tag:` = tag topik Threads (pilihan) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
+Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilihan) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
 
 ## 1
 - status: dah post
