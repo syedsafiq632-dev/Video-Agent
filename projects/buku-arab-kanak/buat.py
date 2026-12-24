@@ -16,6 +16,8 @@ for l in lines:
 tables=tables[1:]   # buang isi kandungan asal
 def rows(t): return [(r[0],r[-2],r[-1]) for r in t[1:] if len(r)>=3]
 
+def img(n,cls=''):
+    return f'<img class="{cls}" src="data:image/jpeg;base64,{base64.b64encode(pathlib.Path(f"gambar/{n}.jpg").read_bytes()).decode()}">'
 def S(b,vb='0 0 100 100'): return f'<svg viewBox="{vb}">{b}</svg>'
 def C(x,y,r,f): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}"/>'
 def person(dot): 
@@ -58,21 +60,15 @@ MAIN=['🎨','🔢','🖐️','🍽️','🍉','🦁','🏠','🎒','🚗','🏙
 CNT=['⭐','🍎','🎈','🐟','🌸','🚗','🍓','🦋','🍪','🐥']
 
 def icon(k):
+    if k[0]=='~': return img(k[1:],'art')
     if k[0]=='@': return SV[k[1:]]
     if k[0]=='#': return S(f'<path d="M50 8c14-4 20 12 30 16s16 16 8 28 6 28-10 34-22-8-36 2-32-2-28-18-12-24 0-36 2-22 16-22 10 0 20-4z" fill="{k}" stroke="#495057" stroke-width="{2.5 if k=="#ffffff" else 0}"/><ellipse cx="34" cy="32" rx="9" ry="5" fill="#fff" opacity=".55" transform="rotate(-35 34 32)"/>')
     if k[0]=='n':
-        n=int(k[1:]); return f'<div class="cnt c{min(n,5) if n<6 else 6}">'+f'<i>{CNT[n-1]}</i>'*n+'</div>'
+        n=int(k[1:]); return f'<div class="cnt c{min(n,5) if n<6 else 6}">'+img(f'n-{n-1}')*n+'</div>'
     return f'<b class="em">{k}</b>'
 
-def kid(girl,w=30):
-    face='<circle cx="60" cy="62" r="32" fill="#f7c9a0"/>'
-    eyes=C(49,62,4,'#3b2a20')+C(71,62,4,'#3b2a20')+C(42,72,5,'#ff8787')+C(78,72,5,'#ff8787')+'<path d="M50 76q10 10 20 0" stroke="#3b2a20" stroke-width="3" fill="none" stroke-linecap="round"/>'
-    if girl: b='<path d="M60 14C25 14 17 44 20 72L8 140h104L100 72c3-28-5-58-40-58z" fill="#f06595"/>'+face.replace('r="32"','r="29"')+eyes+'<path d="M33 52q27-30 54 0q-6-26-27-27t-27 27z" fill="#d6336c"/>'
-    else: b='<path d="M22 140q2-46 38-46t38 46z" fill="#20c997"/>'+face+'<path d="M28 52q-2-34 32-34t32 34q-32-12-64 0z" fill="#212529"/><path d="M29 42q31-10 62 0l-1 6q-30-9-60 0z" fill="#fcc419"/>'+eyes
-    return f'<svg class="kid" style="width:{w}mm" viewBox="0 0 120 140">{b}</svg>'
-
-def kiki(w=40):
-    return f'<svg class="kiki" style="width:{w}mm" viewBox="0 0 120 130"><path d="M88 110q30 0 24-34" stroke="#ff9f43" stroke-width="11" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="100" rx="34" ry="28" fill="#ff9f43"/><ellipse cx="60" cy="106" rx="19" ry="20" fill="#fff3e0"/><path d="M18 40L22 4l28 18zM102 40L98 4 70 22z" fill="#ff9f43"/><path d="M25 26l2-13 12 8zM95 26l-2-13-12 8z" fill="#ff8fab"/><ellipse cx="60" cy="50" rx="44" ry="36" fill="#ffaf55"/><path d="M50 16l4 12M60 14v14M70 16l-4 12" stroke="#e8710a" stroke-width="4" stroke-linecap="round"/>'+C(43,48,8,'#2b2d42')+C(77,48,8,'#2b2d42')+C(46,45,3,'#fff')+C(80,45,3,'#fff')+C(30,62,6,'#ff8fab')+C(90,62,6,'#ff8fab')+'<path d="M55 58h10l-5 6z" fill="#e64980"/><path d="M48 66q6 8 12 0 6 8 12 0" stroke="#2b2d42" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M8 54l20 4M8 68l20-3M112 54l-20 4M112 68l-20-3" stroke="#8d5524" stroke-width="2"/><ellipse cx="42" cy="124" rx="13" ry="6" fill="#fff3e0"/><ellipse cx="78" cy="124" rx="13" ry="6" fill="#fff3e0"/></svg>'
+def kid(girl,w=30): return f'<span class="ava" style="width:{w}mm;height:{w}mm">{img("maryam" if girl else "ali")}</span>'
+def kiki(w=40): return f'<span class="ava" style="width:{w}mm;height:{w}mm">{img("kiki")}</span>'
 
 P=[];toc=[]
 def page(body,cls='',c='#4263eb',num=True):
@@ -82,7 +78,7 @@ def deco(es):
     pos=[(8,10),(78,6),(1,90),(86,89),(44,4),(84,44),(3,46)]
     return ''.join(f'<span class="deco" style="left:{x}%;top:{y}%;transform:rotate({(i*37)%40-20}deg)">{e}</span>' for i,(e,(x,y)) in enumerate(zip(es,pos)))
 
-page(deco('⭐🌙🎈🌈✨📚🦋')+f'<div class="cv"><h2>اللُّغَةُ الْعَرَبِيَّةُ لِلْأَطْفَالِ</h2><h1>Jom Belajar<br><span>Bahasa Arab!</span></h1><p>Jom kenal 300+ perkataan bersama Ali, Maryam &amp; Kiki!</p><div class="kids">{kid(False,42)}{kiki(34)}{kid(True,42)}</div><div class="pill">🙈 Buku Tutup &amp; Teka · 300+ perkataan</div></div>','cover',num=False)
+page(img('cover','full'),'cover',num=False)
 page(deco('🌟🎨🚀🍉🐘✏️🌸')+'<div class="own"><h1>Buku Ini Milik</h1><h2>هٰذَا كِتَابِي</h2><div class="frame">Tampal gambar awak di sini 📸</div><p>Nama: <u></u></p><p>Kelas: <u></u></p><p>Sekolah: <u></u></p></div>','soft',num=False)
 tocpage=len(P); page('TOC','soft')
 
@@ -128,7 +124,7 @@ INTRO=[
 
 def opener(i):
     name,c=TH[i]; k,*m=INTRO[i]
-    page(deco(['⭐',MAIN[i],'✨','🎈','🌟'])+f'<div class="op"><div class="badge">Misi {i+1}</div><h1>{"Bulan" if i==15 else name}</h1><div class="big em">{MAIN[i]}</div><div class="talkrow"><div class="speech">{k}</div>{kiki(34)}</div><div class="mission"><h3>🎯 Misi Awak</h3>'+''.join(f'<p><i></i>{x}</p>' for x in m)+'</div></div>','opener',c)
+    page(deco(['⭐',MAIN[i],'✨','🎈','🌟'])+f'<div class="op"><div class="badge">Misi {i+1}</div><h1>{"Bulan" if i==15 else name}</h1>{img(f'op-{i}','scene')}<div class="talkrow"><div class="speech">{k}</div>{kiki(24)}</div><div class="mission"><h3>🎯 Misi Awak</h3>'+''.join(f'<p><i></i>{x}</p>' for x in m)+'</div></div>','opener',c)
 
 def lipat(i,items,title,arab):
     name,c=TH[i]; pick=items[::max(1,len(items)//6)][:6]
@@ -148,7 +144,7 @@ def chapter(i,items,title=None,arab=None):
             if span: g+=f'<div class="yay" style="grid-column:span {span}"><b class="em">🏆</b>Hebat! · أَحْسَنْتَ</div>'
             rest=(left-span)//3
             if rest: g+=f'<div class="yay big" style="grid-column:span 3;grid-row:span {rest}">{kiki(20)}Jom lukis! Lukis benda kesukaan awak di sini ✏️</div>'
-        page(f'<header><div><h1>{title}{" (lagi!)" if s else ""}</h1><h2>{arab}</h2></div><b class="em">{MAIN[i]}</b></header><div class="grid">{g}</div>','ch',c)
+        page(f'<header><div><h1>{title}{" (lagi!)" if s else ""}</h1><h2>{arab}</h2></div>{img(f'op-{i}','thumb')}</header><div class="grid">{g}</div>','ch',c)
 
     if title!='Bulan Hijrah': lipat(i,items,title,arab)
 
@@ -157,24 +153,25 @@ for i,t in enumerate(tables[:16]):
     R=rows(t); ic=ICONS[i].split()
     assert len(R)==len(ic),(i,len(R),len(ic),[r[0] for r in R])
     if i==1: R=[(r[0],r[2],r[3]) for r in [x for x in t[1:]]]
+    if i>=2 and i!=14: ic=[k if (i==12 and j==26) else f'~{i}-{j}' for j,k in enumerate(ic)]
     R=[(m,r,a.replace('صَحْرَاءٌ','صَحْرَاءُ'),k) for (m,r,a),k in zip(R,ic)]
     if i<15: chapter(i,R)
     else:
         chapter(15,R,'Bulan Masihi','الشُّهُورُ الْمِيلَادِيَّةُ')
-        chapter(15,[(a,b,c,d) for a,b,c,d in HIJ],'Bulan Hijrah','الشُّهُورُ الْهِجْرِيَّةُ')
+        chapter(15,[(a,b,c,f'~16-{j}') for j,(a,b,c,d) in enumerate(HIJ)],'Bulan Hijrah','الشُّهُورُ الْهِجْرِيَّةُ')
     if i==0: talk('Jom Berbual: Warna','هَيَّا نَتَحَدَّثْ',[l for k,l in talks if k>1],TH[0][1])
 
 def match(title,pairs):
     order=[2,4,0,5,1,3]
-    l=''.join(f'<div class="m"><b class="em">{e}</b><i></i></div>' for e,_ in pairs)
+    l=''.join(f'<div class="m">{img(e)}<i></i></div>' for e,_ in pairs)
     r=''.join(f'<div class="m w"><i></i><span dir="rtl">{pairs[j][1]}</span></div>' for j in order)
     page(f'<header><div><h1>{title}</h1><h2>صِلْ بِخَطٍّ</h2></div><b class="em">✏️</b></header><p class="tip">Jom sambungkan gambar dengan perkataan yang betul!</p><div class="match"><div>{l}</div><div>{r}</div></div>','game','#f76707')
 toc.append(('🧩','Jom Main!','هَيَّا نَلْعَبْ',len(P)+1,'#f76707'))
-match('Padankan Haiwan',[('🐈','قِطٌّ'),('🐘','فِيلٌ'),('🐟','سَمَكَةٌ'),('🦁','أَسَدٌ'),('🐝','نَحْلَةٌ'),('🐇','أَرْنَبٌ')])
-match('Padankan Buah',[('🍎','تُفَّاحٌ'),('🍌','مَوْزٌ'),('🍇','عِنَبٌ'),('🍉','بِطِّيخٌ'),('🍊','بُرْتُقَالٌ'),('🍍','أَنَانَاسٌ')])
+match('Padankan Haiwan',[('5-0','قِطٌّ'),('5-13','فِيلٌ'),('5-5','سَمَكَةٌ'),('5-15','أَسَدٌ'),('5-18','نَحْلَةٌ'),('5-3','أَرْنَبٌ')])
+match('Padankan Buah',[('4-0','تُفَّاحٌ'),('4-2','مَوْزٌ'),('4-3','عِنَبٌ'),('4-4','بِطِّيخٌ'),('4-1','بُرْتُقَالٌ'),('4-6','أَنَانَاسٌ')])
 page(deco('🎉⭐🎈🏆✨🌟🎊')+f'<div class="cert"><b class="em">🏅</b><h1>Sijil Tahniah</h1><h2>مَبْرُوكٌ</h2><p>Tahniah diucapkan kepada</p><u></u><p>kerana dah habis belajar<br><b>Jom Belajar Bahasa Arab!</b></p><div class="kids">{kid(False,28)}{kid(True,28)}</div><div class="sign"><span>Tarikh</span><span>Tandatangan Guru / Ibu Bapa</span></div></div>','soft',num=False)
 
-P[tocpage]=P[tocpage].replace('TOC','<header><div><h1>Jom Pilih!</h1><h2>الْمُحْتَوِيَاتُ</h2></div><b class="em">🗺️</b></header><div class="toc">'+''.join(f'<div style="--t:{c}"><b class="em">{e}</b><span>{t}</span><em dir="rtl">{a}</em><i>{n}</i></div>' for e,t,a,n,c in toc)+'</div>')
+P[tocpage]=P[tocpage].replace('TOC','<header><div><h1>Jom Pilih!</h1><h2>الْمُحْتَوِيَاتُ</h2></div><b class="em">🗺️</b></header><div class="toc">'+''.join(f'<div style="--t:{c}">{img("op-%d"%MAIN.index(e),"mini") if e in MAIN else '<b class="em">'+e+'</b>'}<span>{t}</span><em dir="rtl">{a}</em><i>{n}</i></div>' for e,t,a,n,c in toc)+'</div>')
 
 KAD=f'<section class="kad" style="--c:#e64980">'+''.join(f'<div style="background:{c}"><b>Ssst…<br>teka dulu!</b>{kiki(36)}<span>🙈</span><p>Jom Belajar<br>Bahasa Arab!</p></div>' for c in ('#e64980','#1c7ed6','#2f9e44'))+'</section>'
 CSS='''
@@ -198,21 +195,28 @@ header>b{font-size:30pt;background:#fff;border-radius:50%;width:20mm;height:20mm
 .yay{border:.9mm dashed var(--c);border-radius:6mm;background:#ffffffcc;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;color:var(--c);font-size:11pt;text-align:center}
 .yay b{font-size:30pt}.yay.big{justify-content:flex-start;padding-top:2mm}
 .pn{position:absolute;bottom:2.5mm;left:50%;transform:translateX(-50%);font-family:B,A;font-weight:700;font-size:9pt;background:var(--c);color:#fff;border-radius:5mm;padding:0 4mm}
-.say{display:flex;gap:2.5mm;align-items:flex-end;margin-top:3mm}.say.g{flex-direction:row-reverse}.kid{flex:none}
+.say{display:flex;gap:2.5mm;align-items:flex-end;margin-top:3mm}.say.g{flex-direction:row-reverse}.ava{display:inline-block;flex:none;border-radius:50%;overflow:hidden;border:.8mm solid #fff;box-shadow:0 .8mm 1.5mm #0003}.ava img{width:100%;height:100%;object-fit:cover}
+img.art{height:22mm;width:22mm;mix-blend-mode:multiply}
+.cover img.full{width:100%;height:100%;object-fit:cover}
+img.scene{width:94mm;height:94mm;border-radius:10mm;border:2mm solid #fff;box-shadow:0 2mm 4mm #0004;margin-top:2mm}
+img.thumb{width:22mm;height:22mm;border-radius:50%;border:1mm solid #fff}img.mini{width:7mm;height:7mm;border-radius:2mm}
+.cnt img{width:6mm;height:6mm;mix-blend-mode:multiply}.cnt.c1 img{width:20mm;height:20mm}.cnt.c2 img{width:13mm;height:13mm}.cnt.c3 img{width:10mm;height:10mm}.cnt.c4 img{width:10mm;height:10mm}.cnt.c5 img{width:9mm;height:9mm}
+.q .pic img{width:18mm;height:18mm}.q .cnt img{width:5mm;height:5mm}.q .cnt.c1 img{width:16mm;height:16mm}.q .cnt.c2 img{width:8.5mm;height:8.5mm}
+.m img{width:21mm;height:21mm;margin:auto;mix-blend-mode:multiply}
 .card s{position:absolute;top:0;right:2mm;text-decoration:none;font-size:14pt;color:#f59f00;line-height:1.3}
-.card:nth-child(odd){transform:rotate(-1deg)}.card:nth-child(even){transform:rotate(1deg);background:#fffbeb}
+.card:nth-child(odd){transform:rotate(-1deg)}.card:nth-child(even){transform:rotate(1deg)}
 .opener{background:var(--c)}.op{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;text-align:center}
-.badge{margin-top:8mm;background:#ffe066;border-radius:8mm;padding:0 7mm;font-weight:700;font-size:14pt;color:#2b2d42;transform:rotate(-3deg)}
+.badge{margin-top:5mm;background:#ffe066;border-radius:8mm;padding:0 7mm;font-weight:700;font-size:14pt;color:#2b2d42;transform:rotate(-3deg)}
 .op h1{color:#fff;font-size:28pt;line-height:1.15;margin-top:2mm;text-shadow:0 1mm 0 #0004}
 .op .big{width:52mm;height:52mm;background:#fff;border-radius:50%;border:2.5mm solid #ffe066;display:flex;align-items:center;justify-content:center;font-size:76pt;margin-top:3mm}
-.talkrow{display:flex;align-items:center;gap:2mm;margin-top:5mm;text-align:left}.speech{background:#fff;border-radius:7mm 7mm 1mm 7mm;padding:3mm 4mm;font-weight:700;font-size:12pt;line-height:1.25;width:88mm}
-.mission{margin-top:5mm;width:130mm;background:#fffdf0;border:1mm dashed #f59f00;border-radius:7mm;padding:2mm 6mm 3mm;text-align:left}.mission h3{font-size:14pt;color:#e8590c;text-align:center}
+.talkrow{display:flex;align-items:center;gap:2mm;margin-top:4mm;text-align:left}.speech{background:#fff;border-radius:7mm 7mm 1mm 7mm;padding:3mm 4mm;font-weight:700;font-size:12pt;line-height:1.25;width:88mm}
+.mission{margin-top:3mm;width:130mm;background:#fffdf0;border:1mm dashed #f59f00;border-radius:7mm;padding:2mm 6mm 3mm;text-align:left}.mission h3{font-size:14pt;color:#e8590c;text-align:center}
 .mission p{display:flex;align-items:center;gap:3mm;font-weight:700;font-size:11pt;margin-top:1.5mm}.mission i{width:6mm;height:6mm;border:.7mm solid #f59f00;border-radius:2mm;background:#fff;flex:none}
 .bub{flex:1;background:#fff;border-radius:6mm 6mm 6mm 1mm;border:.8mm solid #38d9a9;padding:1mm 4mm 1.5mm;min-height:27mm}.say.g .bub{border-color:#f783ac;border-radius:6mm 6mm 1mm 6mm}
 .bub small{font-family:B,A;font-weight:700;color:var(--c);font-size:8pt}.bub p{font-weight:700;font-size:14pt;line-height:1.65;text-align:right}.bub em{display:block;font-style:normal;font-size:9.5pt;line-height:1.2}
 .toc{margin-top:4mm}.toc>div{display:flex;align-items:center;gap:2mm;background:#fff;border-left:2.5mm solid var(--t);border-radius:3mm;height:8mm;margin-bottom:.8mm;padding:0 2.5mm}
 .toc b{font-size:11pt}.toc span{font-weight:700;font-size:10pt;flex:1}.toc em{font-style:normal;font-size:10pt;color:var(--t);white-space:nowrap}.toc i{font-style:normal;font-weight:700;width:7mm;text-align:right;color:var(--t)}
-.cover{background:linear-gradient(#74c0fc,#a5d8ff 45%,#fff3bf);padding:0}.cover:after{content:"";position:absolute;bottom:-28mm;left:-15%;width:130%;height:62mm;background:#8ce99a;border-radius:50% 50% 0 0}
+.cover{background:linear-gradient(#74c0fc,#a5d8ff 45%,#fff3bf);padding:0}
 .deco{position:absolute;font-family:'Noto Color Emoji';font-size:26pt;z-index:1}
 .cv,.own,.cert{position:relative;z-index:2;text-align:center;height:100%;display:flex;flex-direction:column;align-items:center}
 .cv h2{margin-top:19mm;font-size:22pt;color:#862e9c}.cv h1{font-size:36pt;line-height:1.05;color:#d6336c;text-shadow:1mm 1mm 0 #fff,-.6mm -.6mm 0 #fff,.6mm -.6mm 0 #fff,-.6mm .6mm 0 #fff}
