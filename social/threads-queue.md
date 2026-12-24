@@ -261,7 +261,9 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Tak payah berhenti terus . Cuba kurangkan separuh , dan pindahkan beza tu ke akaun simpanan setiap hujung minggu .
 
 ## 23
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhVO0ttFPyy
+- masa: 24/12/2026 20:44
 - tag: Kewangan
 - teks: |
     3 ayat dalam call yang patut buat kau terus letak phone :
