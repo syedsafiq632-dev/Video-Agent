@@ -1,0 +1,386 @@
+TABLE
+الْمُحْتَوِيَاتُ / ISI KANDUNGAN
+Warna|الْأَلْوَانُ|١
+Nombor|الْأَعْدَادُ|٢
+Anggota badan|أَعْضَاءُ الْجِسْمِ |٣
+Makanan & Minuman|الْمَأْكُولَات وَالْمَشْرُوبَاتُ|٤
+Buah-buahan & Sayur-sayuran|الْفَوَاكِهُ وَالْخُضْرَوَاتُ|٥
+Haiwan|الْحَيَوَانَاتُ|٦
+Di rumah|فِي الْبَيْتِ|٧
+Di sekolah|فِي الْمَدْرَسَةِ|٨
+Kenderaan & Pengangkutan|وَسَائِلُ النَّقْلِ|٩
+Tempat-tempat awam|الأَمَاكِنُ الْعَامَّةُ|١٠
+Pekerjaan|الْمِهَنُ|١١
+Sukan|الرِّيَاضَةُ|١٢
+Alam semula jadi|الطَّبِيعَةُ|١٣
+Perbuatan harian|الأَفْعَالُ الْيَوْمِيَّةُ|١٤
+Hari dalam Seminggu|أَيَّامُ الْأُسْبُوعِ|١٥
+Bulan Masihi & Hijrah|الشُّهُورُ الْمِيلَادِيَّةُ وَالْهِجْرِيَّةُ|١٦
+P: هَيَّا نَتَعَارَفْ !
+P: Jom Berkenalan!
+P: عَلِيّ :  السَّلَامُ عَلَيْكُمْ.Assalamualaikum.
+P: مَرْيَم : وَعَلَيْكُمُ السَّلَامُ.Waalaikumussalam.
+P: عَلِيّ : مَا اسْمُكِ؟Siapakah nama kamu?
+P: مَرْيَم : اسْمِي مَرْيَمُ. وَمَا اسْمُكَ؟Nama saya Maryam. Siapakah nama kamu?
+P: عَلِيّ : اسْمِي عَلِيٌّ.Nama saya Ali.
+P: مَرْيَم : كَمْ عُمْرُكَ؟Berapakah umur kamu?
+P: عَلِيّ : عُمْرِي عَشْرُ سَنَوَاتٍ. وَكَمْ عُمْرُكِ؟Umur saya sepuluh tahun. Berapakah umur kamu?
+P: مَرْيَم : عُمْرِي تِسْعُ سَنَوَاتٍ.Umur saya sembilan tahun.
+P: عَلِيّ : أَيْنَ تَسْكُنِينَ؟Di manakah kamu tinggal?
+P: مَرْيَم : أَسْكُنُ فِي شَاهْ عَلَم. وَأَنْتَ؟Saya tinggal di Shah Alam. Kamu pula?
+P: عَلِيّ : أَسْكُنُ فِي كُوالَالَمْبُور.Saya tinggal di Kuala Lumpur.
+P: مَرْيَم : يَا عَلِيّ، أُرِيدُ أَنْ أَتَعَلَّمَ اللُّغَةَ الْعَرَبِيَّةَ.Ali, saya mahu belajar Bahasa Arab.
+P: عَلِيّ : وَأَنَا أَيْضًا!Saya juga!
+P: مَرْيَم : مَاذَا سَنَتَعَلَّمُ؟Apakah yang kita akan belajar?
+P: عَلِيّ : سَنَتَعَلَّمُ الْأَلْوَانَ وَالْأَعْدَادَ وَالْفَوَاكِهَ وَالْحَيَوَانَاتِ وَأَشْيَاءَ كَثِيرَةً!Kita akan belajar warna, nombor, buah-buahan, haiwan dan banyak lagi!
+P: مَرْيَم : جَمِيلٌ! أَنَا مُسْتَعِدَّةٌ!Seronoknya! Saya sudah bersedia!
+P: عَلِيّ : وَأَنَا مُسْتَعِدٌّ أَيْضًا!Saya juga sudah bersedia!
+P: مَرْيَم : هَيَّا نَتَعَلَّمْ مَعًا!Mari kita belajar bersama-sama!
+P: عَلِيّ : هَيَّا بِنَا!Ayuh!
+TABLE
+الْأَلْوَانُ / Warna
+Merah|Ahmaru|أَحْمَرُ
+Biru|Azraqu|أَزْرَقُ
+Kuning|Asfaru|أَصْفَرُ
+Hijau|Akhdoru|أَخْضَرُ
+Putih|Abyadhu|أَبْيَضُ
+Hitam|Aswadu|أَسْوَدُ
+Jingga|Burtuqooliyyun|بُرْتُقَالِيٌّ
+Merah Jambu|Wardiyyun|وَرْدِيٌّ
+Ungu|Banafsajiyyun|بَنَفْسَجِيٌّ
+Coklat|Bunniyyun|بُنِّيٌّ
+Kelabu|Romaadiyyun|رَمَادِيٌّ
+P: هَيَّا نَتَحَدَّثْ! 
+P: عَلِيّ : مَا لَوْنُ هَذَا؟Apakah warna ini?
+P: مَرْيَم : هَذَا أَحْمَرُ.Ini warna merah.
+P: عَلِيّ : وَمَا لَوْنُ هَذَا؟Dan apakah warna ini?
+P: مَرْيَم : هَذَا أَزْرَقُ.Ini warna biru.
+P: مَرْيَم : وَمَا لَوْنُ هَذَا يَا عَلِيّ؟Dan apakah warna ini, Ali?
+P: عَلِيّ : هَذَا أَصْفَرُ.Ini warna kuning.
+P: مَرْيَم : نَعَمْ، أَصْفَرُ!Ya, kuning!
+P: عَلِيّ : مَا لَوْنُ هَذَا؟Apakah warna ini?
+P: مَرْيَم : هَذَا أَخْضَرُ.Ini warna hijau.
+P: عَلِيّ : أَنَا أُحِبُّ اللَّوْنَ الأَزْرَقَ.Saya suka warna biru.
+P: مَرْيَم : وَأَنَا أُحِبُّ اللَّوْنَ الْوَرْدِيَّ.Dan saya suka warna merah jambu.
+P: عَلِيّ : الأَزْرَقُ جَمِيلٌ!Warna biru cantik!
+P: مَرْيَم : وَالْوَرْدِيُّ جَمِيلٌ أَيْضًا!Warna merah jambu juga cantik!
+TABLE
+الْأَعْدَادُ  / Nombor
+Satu|١|Waahidun|وَاحِدٌ
+Dua|٢|Itsnaani|اِثْنَانِ
+Tiga|٣|Tsalaasatun|ثَلَاثَةٌ
+Empat|٤|Arba‘atun|أَرْبَعَةٌ
+Lima|٥|Khomsatun|خَمْسَةٌ
+Enam|٦|Sittatun|سِتَّةٌ
+Tujuh|٧|Sab‘atun|سَبْعَةٌ
+Lapan|٨|Tsamaaniyatun|ثَمَانِيَةٌ
+Sembilan|٩|Tis‘atun|تِسْعَةٌ
+Sepuluh|١٠|‘Asyaratun|عَشَرَةٌ
+TABLE
+أَعْضَاءُ الْجِسْمِ  / Anggota badan
+Kepala|Ra’sun|رَأْسٌ
+Rambut|Sya’run|شَعْرٌ
+Muka|Wajhun|وَجْهٌ
+Mata |‘Ainun|عَيْنٌ
+Telinga |Uzunun|أُذُنٌ
+Hidung |Anfun|أَنْفٌ
+Mulut |Famun|فَمٌ
+Gigi|Sinnun|سِنٌّ
+Lidah|Lisaanun |لِسَانٌ
+Dada|Shadrun|صَدْرٌ
+Perut|Bathnun|بَطْنٌ
+Tangan|Yadun|يَدٌ
+Siku|Mirfaqun|مِرْفَقٌ
+Jari|Ishba‘un|إِصْبَعٌ
+Kuku|Zhufrun|ظُفْرٌ
+Lutut |Rukbatun|رُكْبَةٌ
+Kaki|Qadamun|قَدَمٌ
+Tulang|‘Azhmun|عَظْمٌ
+Jantung|Qalbun|قَلْبٌ
+TABLE
+الْمَأْكُولَاتُ وَالْمَشْرُوبَاتُ  / Makanan & Minuman
+Nasi|Aruzzun|أَرُزٌّ
+Roti|Khubzun|خُبْزٌ
+Kek|Ka‘kun|كَعْكٌ
+Biskut|Baskawiitun|بَسْكَوِيتٌ
+Coklat|Syukuulaatatun|شُوكُولَاتَةٌ
+Aiskrim|Mutsallajaatun|مُثَلَّجَاتٌ
+Gula-gula|Halwaa|حَلْوَى
+Madu|‘Asalun|عَسَلٌ
+Susu|Haliibun|حَلِيبٌ
+Teh|Syaiiyun|شَايٌ
+Kopi|Qahwatun|قَهْوَةٌ
+Jus|‘Ashiirun|عَصِيرٌ
+TABLE
+الْفَوَاكِهُ وَالْخُضْرَوَاتُ  / Buah-buahan & Sayur-sayuran
+Epal|Tuffaahun|تُفَّاحٌ
+Oren|Burtuqaalun|بُرْتُقَالٌ
+Pisang|Mauzun|مَوْزٌ
+Anggur|‘Inabun|عِنَبٌ
+Tembikai |Bitthiikhun|بِطِّيخٌ
+Mangga|Manjuu|مَانْجُو
+Nanas|Anaanaasun|أَنَانَاسٌ
+Betik|Baabaayaa|بَابَايَا
+Strawberi|Faraawilatun|فَرَاوِلَةٌ
+Kurma|Tamrun|تَمْرٌ
+Delima|Rummaan|رُمَّانٌ
+Durian|Duuriyaanun|دُورِيَانٌ
+Tomato|Thamaathimun|طَمَاطِمٌ
+Kentang|Bathaathisun|بَطَاطِسٌ
+Brokoli|Buruukulii|بُرُوكُلِي
+Jagung|Dzuratun|ذُرَةٌ
+Bendi|Baamiyatun|بَامِيَةٌ
+Cili|Filfilun Haarrun|فِلْفِلٌ حَارٌّ
+TABLE
+الْحَيَوَانَاتُ  / Haiwan-haiwan
+Kucing|Qitthun|قِطٌّ
+Anjing|Kalbun|كَلْبٌ
+Ayam|Dajaajatun|دَجَاجَةٌ
+Arnab|Arnabun|أَرْنَبٌ
+Burung|Thaairun|طَائِرٌ
+Ikan |Samakatun|سَمَكَةٌ
+Lembu betina|Baqaratun|بَقَرَةٌ
+Unta|Jamalun|جَمَلٌ
+Monyet|Qirdun|قِرْدٌ
+Harimau|Namirun|نَمِرٌ
+Zirafah|Zaraafatun|زَرَافَةٌ
+Buaya|Timsaahun|تِمْسَاحٌ
+Ular|Tsu‘baanun|ثُعْبَانٌ
+Gajah|Fiilun|فِيلٌ
+Kuda|Hishaanun|حِصَانٌ
+Singa|Asadun|أَسَدٌ
+Tikus|Fa’run|فَأْرٌ
+Labah-labah|‘Ankabuutun|عَنْكَبُوتٌ
+Lebah|Nahlatun|نَحْلَةٌ
+Semut|Namlatun|نَمْلَةٌ
+TABLE
+فِي الْبَيْتِ  / Di Rumah
+Rumah|Baitun|بَيْتٌ
+Pintu|Baabun|بَابٌ
+Tingkap/Jendela|Naafizatun|نَافِذَةٌ
+Bilik tidur|Ghurfatun-naumi|غُرْفَةُ النَّوْمِ
+Ruang tamu|Ghurfatul-juluusi|غُرْفَةُ الْجُلُوسِ
+Dapur|Mathbakhun|مَطْبَخٌ
+Bilik mandi|Hammaamun|حَمَّامٌ
+Tandas|Mirhaadhun|مِرْحَاضٌ
+Tilam|Firaashun|فِرَاشٌ
+Kerusi|Kursiyyun|كُرْسِيٌّ
+Meja|Maktabun|مَكْتَبٌ
+Almari|Khizaanatun|خِزَانَةٌ
+Langsir|Sitaaratun|سِتَارَةٌ
+Cermin|Mir-aaatun|مِرْآةٌ
+Lampu|Mishbaahun|مِصْبَاحٌ
+Kipas|Mirwahatun|مِرْوَحَةٌ
+Televisyen|Tilfaazun|تِلْفَازٌ
+Penyapu|Miknasatun|مِكْنَسَةٌ
+Kunci|Miftahun|مِفْتَاحٌ
+Peti ais|Tsallaajatun|ثَلَّاجَةٌ
+TABLE
+فِي الْمَدْرَسَةِ  / Di Sekolah
+Sekolah|Madrasatun|مَدْرَسَةٌ
+Kelas|Fashlun|فَصْلٌ
+Guru lelaki|Mu‘allimmun|مُعَلِّمٌ
+Guru perempuan |Mu‘allimmatun|مُعَلِّمَةٌ
+Murid lelaki|Tilmiidzun|تِلْمِيذٌ
+Murid perempuan |Tilmiidzatun|تِلْمِيذَةٌ
+Kawan lelaki |Shadiiqun|صَدِيقٌ
+Kawan perempuan|Shadiiqatun|صَدِيقَةٌ
+Buku|Kitaabun|كِتَابٌ
+Buku tulis|Daftarun|دَفْتَرٌ
+Pen|Qalamun|قَلَمٌ
+Pemadam |Mimhaatun|مِمْحَاةٌ
+Pembaris|Mistharatun|مِسْطَرَةٌ
+Beg sekolah|Haqiibatun madrisiyyatun|حَقِيبَةٌ مَدْرَسِيَّةٌ
+Gunting|Miqasshun|مِقَصٌّ
+Perpustakaan|Maktabatun|مَكْتَبَةٌ
+Padang|Mal‘abun|مَلْعَبٌ
+Makmal komputer|Mukhtabarul-haasubi|مُخْتَبَرُ الْحَاسُوبِ
+Makmal sains|Mukhtabarul-‘uluumi|مُخْتَبَرُ الْعُلُومِ
+Kantin|Math‘amun|مَطْعَمٌ
+Surau|Mushallaa|مُصَلًّى
+Bilik guru|Ghurfatul-mu‘allimiina|غُرْفَةُ الْمُعَلِّمِينَ
+Dewan sekolah|Qaa‘atul-madrasati|قَاعَةُ الْمَدْرَسَةِ
+TABLE
+وَسَائِلُ النَّقْلِ  / Kenderaan & Pengangkutan
+Kereta|Sayyaaratun|سَيَّارَةٌ
+Motorsikal|Darraajatun naariyatun|دَرَّاجَةٌ نَارِيَّةٌ
+Basikal|Darraajatun|دَرَّاجَةٌ
+Bas|Haafilatun|حَافِلَةٌ
+Lori|Syaahinatun|شَاحِنَةٌ
+Kereta api|Qithaarun|قِطَارٌ
+Kapal terbang|Thaa-iratun|طَائِرَةٌ
+Helikopter|Mirwahiyyatun|مِرْوَحِيَّةٌ
+Kapal|Safiinatun|سَفِينَةٌ
+Bot|Qaaribun|قَارِبٌ
+Feri|‘Abbaaratun|عَبَّارَةٌ
+Ambulans|Sayyaaratun is‘aafin|	سَيَّارَةُ إِسْعَافٍ
+Kereta polis|Sayyaaratusy-syurthati|سَيَّارَةُ الشُّرْطَةِ
+Kereta bomba|Sayyaaratul-ithfaa’i|سَيَّارَةُ الْإِطْفَاءِ
+TABLE
+الأَمَاكِنُ الْعَامَّةُ  / Tempat-tempat awam
+Hospital |Mustasyfaa|مُسْتَشْفًى
+Klinik|‘Iyaadatun|عِيَادَةٌ
+Farmasi|Shaydaliyyatun|صَيْدَلِيَّةٌ
+Hotel|Funduqun|فُنْدُقٌ
+Balai polis|Markazusy-syurthati|مَرْكَزُ الشُّرْطَةِ
+Balai bomba|Markazul-ithfaa’i|مَرْكَزُ الْإِطْفَاءِ
+Pejabat pos|Maktabul-bariidi|مَكْتَبُ الْبَرِيدِ
+Bank|Bankun|بَنْكٌ
+Sekolah|Madrasatun|مَدْرَسَةٌ
+Universiti |Jaami‘atun|جَامِعَةٌ
+Masjid|Masjidun|مَسْجِدٌ
+Perpustakaan|Maktabatun|مَكْتَبَةٌ
+Restoran|Math‘amun|مَطْعَمٌ
+Pasar|Suuqun|سُوقٌ
+Stesen minyak|Mahatthatul-waquud|مَحَطَّةُ الْوَقُودِ
+Stesen bas|Mahatthatul-haafilaati|مَحَطَّةُ الْحَافِلَاتِ
+Stesen kereta api|Mahatthatul-qithaari|مَحَطَّةُ الْقِطَارِ
+Lapangan terbang|Mathaarun|مَطَارٌ
+Zoo|Hadiiqatul-hayawaanaati|حَدِيقَةُ الْحَيَوَانَاتِ
+Muzium|Mathafun|مَتْحَفٌ
+Mahkamah|Mahkamatun|مَحْكَمَةٌ
+Kilang|Mashna‘un|مَصْنَعٌ
+Tanah perkuburan|Maqbaratun|مَقْبَرَةٌ
+TABLE
+الْمِهَنُ  / Pekerjaan
+Doktor|Thabiibun|طَبِيبٌ
+Jururawat|Mumarridhun|مُمَرِّضٌ
+Doktor gigi|Thabiibu asnaanin|طَبِيبُ أَسْنَانٍ
+Pensyarah|Muhaadhirun|مُحَاضِرٌ
+Polis|Syurthiyyun|شُرْطِيٌّ
+Anggota bomba|Rajulu ithfaa’in|رَجُلُ إِطْفَاءٍ
+Tentera|Jundiyyun|جُنْدِيٌّ
+Pengawal keselamatan|Haarisu amnin|حَارِسُ أَمْنٍ
+Jurutera|Muhandisun|مُهَنْدِسٌ
+Juruterbang|Thayyaarun|طَيَّارٌ
+Pemandu|Saa’iqun|سَائِقٌ
+Nelayan|Shayyaadus-samaki|صَيَّادُ السَّمَكِ
+Petani|Fallaahun|فَلَّاحٌ
+Tukang kebun|Bustaaniyyun|بُسْتَانِيٌّ
+Tukang masak|Thabbaakhun|طَبَّاخٌ
+Tukang jahit|Khayyaathun|خَيَّاطٌ
+Mekanik|Miikaaniikiyyun|مِيكَانِيكِيٌّ
+Penjual|Baa’i‘un|بَائِعٌ
+Peniaga|Taajirun|تَاجِرٌ
+Peguam|Muhaamin|مُحَامٍ
+Hakim|Qaadhin|قَاضٍ
+Angkasawan|Raa’idu Fadhaa’in|رَائِدُ فَضَاءٍ
+Juruwang|Amiinus- shunduuqi|أَمِينُ الصُّنْدُوقِ
+TABLE
+الرِّيَاضَةُ  / Sukan
+Bola sepak |Kuratul-qadami|كُرَةُ الْقَدَمِ
+Bola keranjang|Kuratus-sallati|كُرَةُ السَّلَّةِ
+Bola tampar|Kuratut-Thaa’irati|كُرَةُ الطَّائِرَةِ
+Bola jaring|Kuratus-syabakati|كُرَةُ الشَّبَكَةِ
+Bola baling|Kuratul-yadi|كُرَةُ الْيَدِ
+Badminton|Kuratur-riisyati|كُرَةُ الرِّيشَةِ
+Tenis|At-tinisu|التِّنِسُ
+Ping pong|Tinisut-thaawilati|تِنِسُ الطَّاوِلَةِ
+Lompat tinggi|Al-watsbul ‘aalii|الْوَثْبُ الْعَالِي
+Lompat jauh|Al-watsbut thawiil|الْوَثْبُ الطَّوِيلُ
+Lumba lari|Sibaaqul jaryi|سِبَاقُ الْجَرْيِ
+Tarik tali|Syaddul habli|شَدُّ الْحَبْلِ
+Lumba basikal|Rukuubud-darraajati|رُكُوبُ الدَّرَّاجَةِ
+Memanah|Ar-rimaayatu bilqausi|الرِّمَايَةُ بِالْقَوْسِ
+Ragbi|Ar-raghbi|الرَّغْبِي
+Golf|Al-ghulfu|الْغُولْفُ
+Boling|Al-buulingh|الْبُولِينْغُ
+Berenang|As-sibaahatu|السِّبَاحَةُ
+TABLE
+الطَّبِيعَةُ  / Alam semula jadi
+Langit|Samaa’un|سَمَاءٌ
+Bumi|Ardhun|أَرْضٌ
+Matahari|Syamsun|شَمْسٌ
+Bulan|Qamarun|قَمَرٌ
+Bintang|Najmun|نَجْمٌ
+Awan|Sahaabatun|سَحَابَةٌ
+Hujan|Matharun|مَطَرٌ
+Angin|Riihun|رِيحٌ
+Ribut|‘Aashifatun|عَاصِفَةٌ
+Kilat|Barqun|بَرْقٌ
+Guruh|Ra‘dun|رَعْدٌ
+Salji|Tsaljun|ثَلْجٌ
+Pelangi|Qausu quzaha|قَوْسُ قُزَحَ
+Banjir|Fayadhaanun|فَيَضَانٌ
+Kemarau|Jafaafun|جَفَافٌ
+Sungai|Nahrun|نَهْرٌ
+Laut|Bahrun|بَحْرٌ
+Tasik|Buhairatun|بُحَيْرَةٌ
+Pantai|Syaathi’un|شَاطِئٌ
+Gunung|Jabalun|جَبَلٌ
+Bukit|Tallun|تَلٌّ
+Padang pasir|Shahraa’un|صَحْرَاءٌ
+Pokok|Syajaratun|شَجَرَةٌ
+Air|Maa’un|مَاءٌ
+Api|Naarun|نَارٌ
+Tanah|Turaabun|تُرَابٌ
+Batu|Hajarun|حَجَرٌ
+TABLE
+الأَفْعَالُ الْيَوْمِيَّةُ  / Perbuatan harian
+Bangun|Istayqazha|اِسْتَيْقَظَ
+Tidur|Naama|نَامَ
+Mandi|Istahamma|اِسْتَحَمَّ
+Membasuh muka|Ghasalal-wajha|غَسَلَ الْوَجْهَ
+Gosok gigi|Farrashal-asnaan|فَرَّشَ الْأَسْنَانَ
+Menyisir rambut|Massyathas-sya‘ri|مَشَّطَ الشَّعْرَ
+Memakai pakaian|Labisal-malaabisa|لَبِسَ الْمَلَابِسَ
+Makan|Akala|أَكَلَ
+Minum|Syariba|شَرِبَ
+Memasak|Thabakha|طَبَخَ
+Berjalan|Masyaa|مَشَى
+Berlari|Jaraa|جَرَى
+Melompat|Qafaza|قَفَزَ
+Duduk|Jalasa|جَلَسَ
+Berdiri|Qaama|قَامَ
+Pergi|Dzahaba|ذَهَبَ
+Pulang|‘Aada|عَادَ
+Masuk |Dakhala|دَخَلَ
+Keluar|Kharaja|خَرَجَ
+Membaca|Qara’a|قَرَأَ
+Menulis|Kataba|كَتَبَ
+Belajar|Darasa|دَرَسَ
+Mengajar|‘Allama|عَلَّمَ
+Menghafal|Hafizha|حَفِظَ
+Melukis|Rasama|رَسَمَ
+Bermain|La‘iba|لَعِبَ
+Bercakap|Takallama|تَكَلَّمَ
+Melihat|Nazhara|نَظَرَ
+Bertanya|Sa’ala|سَأَلَ
+Menjawab|Ajaba|أَجَابَ
+Ketawa|Dhahika|ضَحِكَ
+Menangis|Bakaa|بَكَى
+Senyum|Ibtasama|اِبْتَسَمَ
+Membawa|Hamala|حَمَلَ
+Membeli|Isytaraa|اِشْتَرَى
+Menjual|Baa‘a|بَاعَ
+Menyapu|Kanasa|كَنَسَ
+Membersihkan|Nazzhafa|نَظَّفَ
+Mencari|Bahatsa|بَحَثَ
+Berwudhuk|Tawaddha’a|تَوَضَّأَ
+Bersolat|Shallaa|صَلَّى
+Berdoa|Da‘aa|دَعَا
+Berpuasa|Shaama|صَامَ
+Berehat|Istaraaha|اِسْتَرَاحَ
+TABLE
+أَيَّامُ الْأُسْبُوعِ  / Hari dalam seminggu
+Ahad|Al-ahadu|الْأَحَدُ
+Isnin|Al-itsnaini|الِاثْنَيْنِ
+Selasa|Ats-tsulaatsaa’u|الثُّلَاثَاءُ
+Rabu|Al-arbi‘aa’u|الْأَرْبِعَاءُ
+Khamis|Al-khamiisu|الْخَمِيسُ
+Jumaat|Al-jumu‘atu|الْجُمُعَةُ
+Sabtu|As-sabtu|السَّبْتُ
+TABLE
+الشُّهُورُ الْمِيلَادِيَّةُ /  Bulan Masihi
+Januari|Yanaayiru|يَنَايِرُ
+Februari|Fibraayiru|فِبْرَايِرُ
+Mac|Maarisu|مَارِسُ
+April|Abriilu|أَبْرِيلُ
+Mei|Maayu|مَايُو
+Jun|Yuuniyuu|يُونِيُو
+Julai|Yuuliyuu|يُولِيُو
+Ogos|Aghusthusu|أَغُسْطُسُ
+September|Simtambaru|سِبْتَمْبَرُ
+Oktober|Uktuubaru|أُكْتُوبَرُ
+November|Nuufambaru|نُوفَمْبَرُ
+Disember|Diisambaru|دِيسَمْبَرُ
