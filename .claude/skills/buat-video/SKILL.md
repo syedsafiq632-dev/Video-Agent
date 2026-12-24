@@ -10,6 +10,8 @@ Pengguna bercakap Bahasa Melayu santai. Balas dalam BM, ringkas.
 ## 0. Baca SOP dulu
 Baca `references/sop-struktur.md` setiap kali skill ni dipanggil — ia ada 5 jenis video, 10 struktur, 6 gaya rujukan (Video A–F), contoh Story Loop penuh, KPI dan diagnosis. Skrip WAJIB ikut satu struktur dari situ.
 
+Isi sebenar buku (PDF sampel, rumi, maksud, rujukan) ada dalam Google Drive — lihat `references/perpustakaan-buku.md` sebelum tanya pengguna.
+
 ## 1. Kumpul brief — tanya sekali, dalam satu mesej bernombor
 Pengguna tak perlu terangkan apa-apa; kau yang tanya. Beri pilihan bernombor supaya dia boleh jawab ringkas (cth. "1B, 2: Story Loop, 3A"). Langkau soalan yang dia dah jawab. Cadangkan pilihan terbaik (★) ikut buku/topik.
 
