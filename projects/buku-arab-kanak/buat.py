@@ -82,7 +82,7 @@ def deco(es):
     pos=[(8,10),(78,6),(1,90),(86,89),(44,4),(84,44),(3,46)]
     return ''.join(f'<span class="deco" style="left:{x}%;top:{y}%;transform:rotate({(i*37)%40-20}deg)">{e}</span>' for i,(e,(x,y)) in enumerate(zip(es,pos)))
 
-page(deco('⭐🌙🎈🌈✨📚🦋')+f'<div class="cv"><h2>اللُّغَةُ الْعَرَبِيَّةُ لِلْأَطْفَالِ</h2><h1>Jom Belajar<br><span>Bahasa Arab!</span></h1><p>Jom kenal 300+ perkataan bersama Ali, Maryam &amp; Kiki!</p><div class="kids">{kid(False,42)}{kiki(34)}{kid(True,42)}</div><div class="pill">🙈 Buku Lipat &amp; Teka · 300+ perkataan</div></div>','cover',num=False)
+page(deco('⭐🌙🎈🌈✨📚🦋')+f'<div class="cv"><h2>اللُّغَةُ الْعَرَبِيَّةُ لِلْأَطْفَالِ</h2><h1>Jom Belajar<br><span>Bahasa Arab!</span></h1><p>Jom kenal 300+ perkataan bersama Ali, Maryam &amp; Kiki!</p><div class="kids">{kid(False,42)}{kiki(34)}{kid(True,42)}</div><div class="pill">🙈 Buku Tutup &amp; Teka · 300+ perkataan</div></div>','cover',num=False)
 page(deco('🌟🎨🚀🍉🐘✏️🌸')+'<div class="own"><h1>Buku Ini Milik</h1><h2>هٰذَا كِتَابِي</h2><div class="frame">Tampal gambar awak di sini 📸</div><p>Nama: <u></u></p><p>Kelas: <u></u></p><p>Sekolah: <u></u></p></div>','soft',num=False)
 tocpage=len(P); page('TOC','soft')
 
@@ -133,8 +133,7 @@ def opener(i):
 def lipat(i,items,title,arab):
     name,c=TH[i]; pick=items[::max(1,len(items)//6)][:6]
     rows_=''.join(f'<div class="lr"><div class="q"><s>☆</s><div class="pic">{icon(k)}</div><p class="ar" dir="rtl">{a}</p></div><div class="ans"><b>{ms}</b><small>{r}</small></div></div>' for ms,r,a,k in pick)
-    side='kanan' if (len(P)+1)%2 else 'kiri'
-    page(f'<div class="lipat {side}"><div class="main"><h1>🙈 Lipat &amp; Teka</h1><p class="how">Lipat tepi ikut garisan. Teka maksudnya, buka &amp; semak. Betul? Warnakan ☆!</p>{rows_}<div class="score">{title}: saya dapat ___ / 6 ⭐</div></div><div class="flap"><span>↩ LIPAT SINI</span>{kiki(30)}<p>Tutup jawapan<br>dengan saya!</p></div></div>','fold',c)
+    page(f'<div class="main"><h1>🙈 Tutup &amp; Teka</h1><p class="how">Tutup ruang kuning dengan kad Kiki. Teka maksudnya, alih &amp; semak. Betul? Warnakan ☆!</p>{rows_}<div class="score">{title}: saya dapat ___ / 6 ⭐</div></div>','fold',c)
 
 def chapter(i,items,title=None,arab=None):
     name,c=TH[i]; title=title or name; arab=arab or tables_h[i]
@@ -177,7 +176,9 @@ page(deco('🎉⭐🎈🏆✨🌟🎊')+f'<div class="cert"><b class="em">🏅</
 
 P[tocpage]=P[tocpage].replace('TOC','<header><div><h1>Jom Pilih!</h1><h2>الْمُحْتَوِيَاتُ</h2></div><b class="em">🗺️</b></header><div class="toc">'+''.join(f'<div style="--t:{c}"><b class="em">{e}</b><span>{t}</span><em dir="rtl">{a}</em><i>{n}</i></div>' for e,t,a,n,c in toc)+'</div>')
 
+KAD=f'<section class="kad" style="--c:#e64980">'+''.join(f'<div style="background:{c}"><b>Ssst…<br>teka dulu!</b>{kiki(36)}<span>🙈</span><p>Jom Belajar<br>Bahasa Arab!</p></div>' for c in ('#e64980','#1c7ed6','#2f9e44'))+'</section>'
 CSS='''
+.kad{display:flex;justify-content:center;align-items:center;background:#fff;padding:0}.kad>div{width:46mm;height:185mm;border:.3mm dashed #495057;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:space-around;text-align:center;font-size:14pt}.kad span{font-family:'Noto Color Emoji';font-size:44pt}.kad p{font-size:11pt;font-weight:700}
 @page{size:148mm 210mm;margin:0}*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font-family:B,A,'Noto Color Emoji';color:#2b2d42}h2,.ar,[dir=rtl]{font-family:A,B}
 .em{font-family:'Noto Color Emoji';font-style:normal;font-weight:400}
@@ -222,20 +223,19 @@ header>b{font-size:30pt;background:#fff;border-radius:50%;width:20mm;height:20mm
 .own p{font-weight:700;font-size:14pt;margin-top:5mm;width:110mm;text-align:left;display:flex}u{flex:1;border-bottom:.6mm dotted #495057;text-decoration:none;margin-left:2mm}
 .cert>b{font-size:64pt;margin-top:12mm}.cert h1{font-size:32pt;color:#e8590c;line-height:1.1}.cert p{font-size:12pt;margin-top:3mm}.cert u{flex:none;width:100mm;height:14mm}
 .cert .kids{display:flex;gap:10mm;margin-top:6mm}.sign{display:flex;gap:14mm;margin-top:13mm}.sign span{border-top:.5mm solid #495057;width:50mm;font-size:9pt;padding-top:1mm}
-.fold{padding:0}.lipat{display:flex;height:100%}.lipat.kiri{flex-direction:row-reverse}
-.flap{width:46mm;background:var(--c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4mm;text-align:center;font-weight:700;border-left:1mm dashed #fff}
-.kiri .flap{border-left:0;border-right:1mm dashed #fff}.flap span{font-size:9pt;background:#fff;color:var(--c);border-radius:4mm;padding:0 3mm}
-.main{width:102mm;padding:5mm 4mm 0}.main h1{color:var(--c);font-size:19pt;text-align:center}.how{font-size:8.5pt;font-weight:700;text-align:center;line-height:1.25;margin-bottom:2mm}
-.lr{display:flex;height:26mm;margin-bottom:1.6mm;background:#fff;border:.8mm solid var(--c);border-radius:5mm;overflow:hidden}.kiri .lr{flex-direction:row-reverse}
-.q{width:52mm;display:flex;align-items:center;position:relative;padding:0 1mm}.q s{text-decoration:none;color:#f59f00;font-size:17pt;width:6mm}
+.main{padding-top:5mm}.main h1{color:var(--c);font-size:19pt;text-align:center}.how{font-size:9pt;font-weight:700;text-align:center;line-height:1.25;margin-bottom:2mm}
+.lr{display:flex;height:26mm;margin-bottom:1.6mm;background:#fff;border:.8mm solid var(--c);border-radius:5mm;overflow:hidden}
+.q{width:92mm;display:flex;align-items:center;position:relative;padding:0 1mm}.q s{text-decoration:none;color:#f59f00;font-size:17pt;width:6mm}
 .q .pic{width:18mm;height:100%}.q .pic svg{width:16mm;height:16mm}.q .pic>b{font-size:28pt}.q .cnt{width:18mm}.q .cnt i{font-size:8pt;width:auto}.q .cnt.c1 i{font-size:28pt}.q .cnt.c2 i{font-size:17pt}
 .q .ar{flex:1;text-align:center;font-size:15pt;white-space:normal;line-height:1.5}
 .ans{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#fff3bf;line-height:1.2;padding:0 1mm}.ans b{font-size:11pt}.ans small{font-size:8pt;color:#6c757d}
-.score{text-align:center;font-weight:700;color:var(--c);margin-top:1mm;font-size:10.5pt}.fold .pn{display:none}
+.score{text-align:center;font-weight:700;color:var(--c);margin-top:1mm;font-size:10.5pt}
 .tip{text-align:center;font-weight:700;margin-top:3mm}.match{display:flex;justify-content:space-between;margin-top:4mm}.match>div{width:52mm}
 .m{height:23mm;margin-bottom:2.5mm;background:#fff;border:.9mm solid var(--c);border-radius:6mm;display:flex;align-items:center;justify-content:space-between;padding:0 4mm}
 .m b{font-size:34pt;margin:auto}.m i{width:4mm;height:4mm;border-radius:50%;background:var(--c)}.m span{font-family:A;font-weight:700;font-size:22pt;margin:auto}
 '''
 pathlib.Path('buku.html').write_text(f'<!doctype html><meta charset="utf-8"><style>{FONTS}{CSS}</style>{"".join(P)}')
-subprocess.run(['node','render.js'],check=True)
+subprocess.run(['node','render.js','buku.html','Buku-Bahasa-Arab-Kanak-kanak-A5.pdf'],check=True)
+pathlib.Path('kad.html').write_text(f'<!doctype html><meta charset="utf-8"><style>{FONTS}{CSS}</style>{KAD}')
+subprocess.run(['node','render.js','kad.html','Kad-Penutup-Kiki.pdf'],check=True)
 print(len(P),'muka')
