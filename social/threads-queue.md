@@ -277,7 +277,9 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Kalau dapat call macam ni : letak , kemudian call sendiri nombor rasmi bank (belakang kad) untuk semak .
 
 ## 24
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhWgJ6fkb1y
+- masa: 25/12/2026 08:35
 - tag: Kewangan
 - teks: |
     Pinjaman kereta RM80,000 , 9 tahun , 3% "flat rate" . Nampak murah ?
