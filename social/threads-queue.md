@@ -306,18 +306,18 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Mula dengan simpanan yang bagi pulangan lebih tinggi , dan belajar asas pelaburan sikit² .
 
 ## 26
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhXzpAWjfXM
+- masa: 25/12/2026 20:44
 - tag: Teknologi
 - teks: |
-    Kod OTP tu bukan nombor biasa . Tu KUNCI akaun bank kau .
+    Kod OTP = KUNCI akaun bank kau .
 
-    Bank , kurier , LHDN , polis , semua TAK AKAN minta OTP kau melalui call atau WhatsApp .
+    Bank , kurier , polis , LHDN TAK AKAN minta OTP melalui call atau WhatsApp .
 
-    Kenapa scammer nak sangat ? Sebab dengan OTP , dia boleh sahkan transaksi seolah-olah kau sendiri yang buat .
+    Sebab dengan OTP , scammer boleh sahkan transaksi macam kau sendiri yang buat .
 
-    Peraturan simple : sesiapa minta OTP = scam . Tak kira suara dia sopan macam mana .
-
-    Ajar parents korang ayat ni .
+    Sesiapa minta OTP = scam . Ajar parents korang .
 
 ## 27
 - status: belum
