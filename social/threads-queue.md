@@ -307,6 +307,33 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
 
 ## 26
 - status: belum
+- tag: Teknologi
+- teks: |
+    Kod OTP tu bukan nombor biasa . Tu KUNCI akaun bank kau .
+
+    Bank , kurier , LHDN , polis , semua TAK AKAN minta OTP kau melalui call atau WhatsApp .
+
+    Kenapa scammer nak sangat ? Sebab dengan OTP , dia boleh sahkan transaksi seolah-olah kau sendiri yang buat .
+
+    Peraturan simple : sesiapa minta OTP = scam . Tak kira suara dia sopan macam mana .
+
+    Ajar parents korang ayat ni .
+
+## 27
+- status: belum
+- tag: Kesihatan
+- teks: |
+    Kerja depan skrin seharian , mata rasa pedih & kepala berat ?
+
+    Cuba rule 20-20-20 :
+    Setiap 20 minit , pandang benda sejauh 20 kaki (lebih kurang 6 meter) , selama 20 saat .
+
+    Kenapa berkesan ? Bila pandang skrin dekat lama² , otot mata kerja tanpa rehat . 20 saat pandang jauh bagi otot tu relaks .
+
+    Tips : set peringatan kat phone , atau buat setiap kali habis satu tugasan .
+
+## 28
+- status: belum
 - tag: Kerjaya
 - teks: |
     Ramai kerja bertahun tapi tak faham slip gaji sendiri :
@@ -319,49 +346,33 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
 
     Tips : semak penyata KWSP setiap bulan , pastikan caruman majikan masuk betul .
 
-## 27
-- status: belum
-- tag: Kewangan
-- teks: |
-    Cara kira berapa lama duit kau jadi 2 kali ganda :
-
-    72 ÷ kadar pulangan setahun
-
-    4% → 18 tahun
-    6% → 12 tahun
-    8% → 9 tahun
-
-    Contoh : RM10k pada 6% , umur 25 mula → jadi RM20k umur 37 , RM40k umur 49 .
-
-    Kenapa penting ? Mula 10 tahun awal boleh bagi beza 2 kali ganda . Sebab tu mula AWAL lebih penting dari mula BANYAK .
-
-## 28
-- status: belum
-- tag: Kewangan
-- teks: |
-    Kalau hilang kerja esok , berapa bulan kau boleh survive ?
-
-    Dana kecemasan patutnya 3–6 bulan PERBELANJAAN , bukan gaji .
-    Contoh : belanja RM2,000 sebulan → target RM6,000 – RM12,000 .
-
-    Kenapa ? Supaya bila jadi apa² , kau tak perlu pinjam atau guna kad kredit .
-
-    Cara mula : asingkan akaun khas , auto-transfer RM50 seminggu . Setahun dah RM2,600 tanpa rasa .
-
 ## 29
 - status: belum
-- tag: Kewangan
+- tag: Hubungan
 - teks: |
-    Ansuran "sikit je sebulan" tu bahaya bila bertindan :
+    Nak tegur orang tanpa jadi gaduh ? Tukar satu perkataan je .
 
-    Phone RM167 + Perabot RM120 + Gadget RM90
-    = RM377 sebulan , selama 2 tahun .
+    ❌ "Kau SELALU lambat"
+    ✅ "Aku rasa susah bila kita mula lambat"
 
-    Kenapa bahaya ? Satu² nampak ringan , jadi kita tak kira jumlah . Bila campur , dah macam bayar kereta kedua , dan gaji habis sebelum hujung bulan .
+    Kenapa ? Ayat "kau selalu" buat orang rasa diserang , jadi dia terus pertahankan diri . Ayat "aku rasa" fokus pada masalah , bukan pada orang .
 
-    Tips : senaraikan semua ansuran . Jangan tambah baru selagi satu belum habis .
+    Tips tambahan : tegur berdua , jangan depan orang lain . Puji depan ramai , tegur secara peribadi .
 
 ## 30
+- status: belum
+- tag: Teknologi
+- teks: |
+    SMS macam ni , jangan tekan link dia :
+
+    "Parcel anda tertahan , bayar RM1.99 untuk hantar semula"
+    "Mata ganjaran anda akan luput hari ini"
+
+    Kenapa bahaya ? Link tu bawa ke laman palsu yang nampak sama macam asli . Bila kau masukkan maklumat kad / login bank , terus dicuri .
+
+    Cara semak : jangan tekan link . Buka sendiri app rasmi kurier atau bank untuk tengok betul ke tak .
+
+## 31
 - status: belum
 - tag: Kerjaya
 - teks: |
@@ -374,28 +385,93 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
 
     Cuba esok : setiap kali rasa nak "buat nanti" , tanya dulu , 2 minit siap tak ?
 
-## 31
-- status: belum
-- tag: Kewangan
-- teks: |
-    Gaji naik , tapi hujung bulan duit tetap habis ?
-
-    Kenapa ? Bila gaji naik , belanja pun naik senyap² . Kereta upgrade , makan luar lebih , langganan bertambah . Lama² gaji baru rasa sama macam gaji lama .
-
-    Cara elak : setiap kali gaji naik , terus set auto-simpan SEPARUH kenaikan tu , sebelum sempat "biasa" dengan gaji baru .
-
-    Contoh : naik RM400 → RM200 simpan , RM200 baru boleh guna .
-
 ## 32
 - status: belum
 - tag: Kewangan
 - teks: |
-    Aset vs liabiliti , paling simple :
+    Kalau hilang kerja esok , berapa bulan kau boleh survive ?
 
-    Aset → masukkan duit dalam poket kau (simpanan , pelaburan , bisnes yang untung)
-    Liabiliti → keluarkan duit dari poket kau
+    Dana kecemasan patutnya 3–6 bulan PERBELANJAAN , bukan gaji .
+    Contoh : belanja RM2,000 sebulan → target RM6,000 – RM12,000 .
 
-    Kenapa kereta biasanya liabiliti ? Setiap bulan ada minyak , servis , insurans , dan nilai dia jatuh setiap tahun .
+    Kenapa ? Supaya bila jadi apa² , kau tak perlu pinjam atau guna kad kredit .
 
-    Bukan tak boleh beli . Cuma pastikan "aset" kau tumbuh lebih laju dari "liabiliti" .
+    Cara mula : asingkan akaun khas , auto-transfer RM50 seminggu . Setahun dah RM2,600 tanpa rasa .
+
+## 33
+- status: belum
+- tag: Keibubapaan
+- teks: |
+    Anak menangis , kita refleks cakap "Dah , jangan nangis !"
+
+    Cuba tukar : "Adik sedih sebab mainan rosak kan ?"
+
+    Kenapa ? Budak kecik belum pandai urus perasaan sendiri . Bila kita namakan perasaan dia , dia rasa difahami , dan lebih cepat tenang .
+
+    Lama² , dia belajar cakap "saya marah" atau "saya sedih" , bukan menjerit atau baling barang .
+
+## 34
+- status: belum
+- tag: Kerjaya
+- teks: |
+    Hantar mesej kerja , jangan hantar "Salam Encik" je lepas tu tunggu .
+
+    Tulis terus dalam satu mesej :
+    "Salam Encik , nak tanya pasal invois Disember , dah boleh hantar ke ?"
+
+    Kenapa ? Orang yang terima kena tunggu kau taip , dan kerja dia tergendala . Mesej penuh nampak lebih profesional dan cepat dapat jawapan .
+
+    Benda kecik , tapi orang perasan .
+
+## 35
+- status: belum
+- tag: Kereta
+- teks: |
+    Tayar kurang angin bukan setakat bahaya , tapi makan minyak lebih .
+
+    Kenapa ? Tayar lembik lebih banyak bergesel dengan jalan , jadi enjin kena kerja lebih kuat . Bunga tayar pun cepat haus kat tepi .
+
+    Cara betul :
+    1. Semak angin sebulan sekali , masa tayar sejuk
+    2. Ikut tekanan yang tertulis kat pelekat tepi pintu pemandu , bukan agak² .
+
+## 36
+- status: belum
+- tag: Pendidikan
+- teks: |
+    Cara paling cepat nak betul² faham sesuatu : ajar balik kepada orang lain .
+
+    Kenapa ? Bila kau cuba terangkan dengan ayat sendiri , kau akan perasan bahagian mana yang kau sebenarnya belum faham .
+
+    Cara buat : lepas baca / belajar , cuba terangkan dalam 3 ayat simple macam nak ajar budak 12 tahun . Tersangkut ? Tu bahagian yang kena ulang .
+
+    Sesuai untuk student & orang kerja .
+
+## 37
+- status: belum
+- tag: Kewangan
+- teks: |
+    Ansuran "sikit je sebulan" tu bahaya bila bertindan :
+
+    Phone RM167 + Perabot RM120 + Gadget RM90
+    = RM377 sebulan , selama 2 tahun .
+
+    Kenapa bahaya ? Satu² nampak ringan , jadi kita tak kira jumlah . Bila campur , dah macam bayar kereta kedua , dan gaji habis sebelum hujung bulan .
+
+    Tips : senaraikan semua ansuran . Jangan tambah baru selagi satu belum habis .
+
+## 38
+- status: belum
+- tag: Keselamatan
+- teks: |
+    Simpan dalam kepala , manalah tahu satu hari perlu :
+
+    Kecemasan di Malaysia → 999
+    Dari telefon bimbit , 112 pun boleh
+
+    Bila call , yang paling penting sebut dulu : LOKASI . Nama jalan , landmark , atau share location .
+
+    Kenapa ? Kalau talian terputus atau kau panik , sekurang-kurangnya bantuan tahu nak pergi mana .
+
+    Ajar anak² nombor ni dari kecik .
 

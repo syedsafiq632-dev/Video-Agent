@@ -36,7 +36,7 @@ Token tamat ~60 hari (dijana 15/12/2026). Peringatan dijadualkan 2/2/2027. Ganti
 
 ## Arah baru (23/12/2026) — pengguna arahkan
 - Gaya A/B & soalan kosong DIHENTIKAN (dapat reply tapi 0 share → tak sampai audience baru).
-- Tulis post EDUKASI yang buat orang "sedar" & nak share: angka konkrit yang mengejutkan (kira betul², nyatakan andaian), checklist, mitos vs fakta, amaran scam.
+- Tulis post EDUKASI pelbagai topik (keselamatan digital, kesihatan, komunikasi, kerjaya, keibubapaan, kereta, belajar — kewangan sekadar sebahagian) yang buat orang "sedar" & nak share: angka konkrit yang mengejutkan (kira betul², nyatakan andaian), checklist, mitos vs fakta, amaran scam.
 - JANGAN sebut nama orang / tokoh, JANGAN sentuh isu viral pasal orang.
 - Ukur kejayaan ikut SHARE & REPOST, bukan reply sahaja.
 - Setiap post: hook → fakta/angka → KENAPA (penerangan) → APA NAK BUAT (tips). Jangan tamat tergantung.
