@@ -292,7 +292,9 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Tips : bayar deposit lebih besar atau pilih tempoh lebih pendek . Setiap tahun yang dipotong , jimat ribu² .
 
 ## 25
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhXCQi_IYqF
+- masa: 25/12/2026 13:33
 - tag: Kewangan
 - teks: |
     RM100 yang kau simpan hari ni , 10 tahun lagi nilai dia lebih kurang RM74 je .
