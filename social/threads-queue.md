@@ -349,6 +349,19 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Semak penyata KWSP tiap bulan , pastikan caruman majikan masuk .
 
 ## 29
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhaYcsJlpzY
+- masa: 26/12/2026 20:44
+- tag: Kewangan
+- teks: |
+    Kalau hilang kerja esok , berapa bulan kau boleh survive ?
+
+    Dana kecemasan = 3–6 bulan PERBELANJAAN , bukan gaji .
+    Belanja RM2,000 sebulan → target RM6,000 – RM12,000 .
+
+    Mula kecik : auto-transfer RM50 seminggu ke akaun asing . Setahun dah RM2,600 .
+
+## 30
 - status: belum
 - tag: Kesihatan
 - teks: |
@@ -361,7 +374,7 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
 
     Tips : set peringatan kat phone , atau buat setiap kali habis satu tugasan .
 
-## 30
+## 31
 - status: belum
 - tag: Hubungan
 - teks: |
@@ -374,7 +387,7 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
 
     Tips tambahan : tegur berdua , jangan depan orang lain . Puji depan ramai , tegur secara peribadi .
 
-## 31
+## 32
 - status: belum
 - tag: Kerjaya
 - teks: |
@@ -386,19 +399,6 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Kenapa berkesan ? Benda kecik yang ditangguh akan bertimbun dalam kepala , buat kau rasa penat walaupun belum buat kerja besar .
 
     Cuba esok : setiap kali rasa nak "buat nanti" , tanya dulu , 2 minit siap tak ?
-
-## 32
-- status: belum
-- tag: Kewangan
-- teks: |
-    Kalau hilang kerja esok , berapa bulan kau boleh survive ?
-
-    Dana kecemasan patutnya 3–6 bulan PERBELANJAAN , bukan gaji .
-    Contoh : belanja RM2,000 sebulan → target RM6,000 – RM12,000 .
-
-    Kenapa ? Supaya bila jadi apa² , kau tak perlu pinjam atau guna kad kredit .
-
-    Cara mula : asingkan akaun khas , auto-transfer RM50 seminggu . Setahun dah RM2,600 tanpa rasa .
 
 ## 33
 - status: belum
