@@ -320,6 +320,21 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Sesiapa minta OTP = scam . Ajar parents korang .
 
 ## 27
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhZE_FHGotP
+- masa: 26/12/2026 08:35
+- tag: Teknologi
+- teks: |
+    SMS macam ni , JANGAN tekan link :
+
+    "Parcel anda tertahan , bayar RM1.99"
+    "Mata ganjaran anda luput hari ini"
+
+    Link tu bawa ke laman palsu yang nampak macam asli , untuk curi maklumat kad & login bank .
+
+    Nak semak ? Buka sendiri app rasmi kurier / bank .
+
+## 28
 - status: belum
 - tag: Kesihatan
 - teks: |
@@ -332,7 +347,7 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
 
     Tips : set peringatan kat phone , atau buat setiap kali habis satu tugasan .
 
-## 28
+## 29
 - status: belum
 - tag: Kerjaya
 - teks: |
@@ -346,7 +361,7 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
 
     Tips : semak penyata KWSP setiap bulan , pastikan caruman majikan masuk betul .
 
-## 29
+## 30
 - status: belum
 - tag: Hubungan
 - teks: |
@@ -358,19 +373,6 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Kenapa ? Ayat "kau selalu" buat orang rasa diserang , jadi dia terus pertahankan diri . Ayat "aku rasa" fokus pada masalah , bukan pada orang .
 
     Tips tambahan : tegur berdua , jangan depan orang lain . Puji depan ramai , tegur secara peribadi .
-
-## 30
-- status: belum
-- tag: Teknologi
-- teks: |
-    SMS macam ni , jangan tekan link dia :
-
-    "Parcel anda tertahan , bayar RM1.99 untuk hantar semula"
-    "Mata ganjaran anda akan luput hari ini"
-
-    Kenapa bahaya ? Link tu bawa ke laman palsu yang nampak sama macam asli . Bila kau masukkan maklumat kad / login bank , terus dicuri .
-
-    Cara semak : jangan tekan link . Buka sendiri app rasmi kurier atau bank untuk tengok betul ke tak .
 
 ## 31
 - status: belum
