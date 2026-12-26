@@ -1,6 +1,6 @@
 # Barisan post Threads
 
-Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag topik Threads (pilihan) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
+Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilihan) ambil yang pertama berstatus `belum`. Ubah / buang / susun semula ikut suka.
 
 ## 1
 - status: dah post
@@ -363,117 +363,110 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
 
 ## 30
 - status: belum
-- tag: Kesihatan
+- tag: Keselamatan
 - teks: |
-    Kerja depan skrin seharian , mata rasa pedih & kepala berat ?
+    Kerja part-time "like video , dapat RM50" . Jangan masuk .
 
-    Cuba rule 20-20-20 :
-    Setiap 20 minit , pandang benda sejauh 20 kaki (lebih kurang 6 meter) , selama 20 saat .
+    Cara dia : mula² memang dibayar kecik , untuk bina percaya . Lepas tu kau disuruh "deposit" untuk task lebih besar dengan komisen lebih tinggi .
 
-    Kenapa berkesan ? Bila pandang skrin dekat lama² , otot mata kerja tanpa rehat . 20 saat pandang jauh bagi otot tu relaks .
+    Bila duit dah masuk banyak , akaun dibekukan , kononnya kena bayar lagi untuk keluarkan .
 
-    Tips : set peringatan kat phone , atau buat setiap kali habis satu tugasan .
+    Peraturan simple : kerja betul TAK PERNAH suruh kau bayar dulu .
 
 ## 31
 - status: belum
-- tag: Hubungan
+- tag: Keselamatan
 - teks: |
-    Nak tegur orang tanpa jadi gaduh ? Tukar satu perkataan je .
+    Dapat fail dalam WhatsApp nama "Kad Jemputan Kahwin.apk" ? JANGAN buka .
 
-    ❌ "Kau SELALU lambat"
-    ✅ "Aku rasa susah bila kita mula lambat"
+    Kenapa ? Fail .APK tu bukan gambar , tapi APLIKASI . Bila install , dia boleh baca SMS kau , termasuk OTP bank , dan kawal phone dari jauh .
 
-    Kenapa ? Ayat "kau selalu" buat orang rasa diserang , jadi dia terus pertahankan diri . Ayat "aku rasa" fokus pada masalah , bukan pada orang .
+    Kad jemputan sebenar biasanya gambar , PDF atau link , bukan aplikasi .
 
-    Tips tambahan : tegur berdua , jangan depan orang lain . Puji depan ramai , tegur secara peribadi .
+    Terus padam , dan bagitahu group family supaya jangan tekan .
 
 ## 32
 - status: belum
-- tag: Kerjaya
+- tag: Keselamatan
 - teks: |
-    Satu habit kecik yang ramai orang produktif amalkan :
+    Tiba² ada duit masuk akaun kau . Lepas tu ada orang call : "Saya tersilap transfer , tolong pulangkan ke akaun ni ."
 
-    Kalau kerja tu boleh siap bawah 2 minit , buat TERUS .
-    Balas mesej , hantar invoice , susun fail , buang sampah .
+    Jangan pindah sendiri .
 
-    Kenapa berkesan ? Benda kecik yang ditangguh akan bertimbun dalam kepala , buat kau rasa penat walaupun belum buat kerja besar .
+    Kenapa ? Duit tu mungkin duit scam , atau pinjaman along yang sengaja dimasukkan atas nama kau . Bila kau transfer , kau pula yang terlibat .
 
-    Cuba esok : setiap kali rasa nak "buat nanti" , tanya dulu , 2 minit siap tak ?
+    Cara betul : lapor kepada bank , biar BANK yang pulangkan ikut prosedur .
 
 ## 33
 - status: belum
-- tag: Keibubapaan
+- tag: Keselamatan
 - teks: |
-    Anak menangis , kita refleks cakap "Dah , jangan nangis !"
+    Ada orang tawar RM500 untuk "sewa" akaun bank kau ? Tolak .
 
-    Cuba tukar : "Adik sedih sebab mainan rosak kan ?"
+    Kenapa ? Akaun tu akan dipakai untuk terima duit mangsa scam . Ini yang dipanggil akaun keldai .
 
-    Kenapa ? Budak kecik belum pandai urus perasaan sendiri . Bila kita namakan perasaan dia , dia rasa difahami , dan lebih cepat tenang .
+    Bila mangsa buat laporan polis , nama yang keluar ialah nama KAU , bukan nama orang yang sewa . Kau boleh didakwa , dan akaun boleh dibekukan .
 
-    Lama² , dia belajar cakap "saya marah" atau "saya sedih" , bukan menjerit atau baling barang .
+    RM500 tak berbaloi dengan rekod jenayah .
 
 ## 34
 - status: belum
-- tag: Kerjaya
+- tag: Keselamatan
 - teks: |
-    Hantar mesej kerja , jangan hantar "Salam Encik" je lepas tu tunggu .
+    Scan QR untuk bayar ? Semak nama penerima dulu sebelum tekan "Bayar" .
 
-    Tulis terus dalam satu mesej :
-    "Salam Encik , nak tanya pasal invois Disember , dah boleh hantar ke ?"
+    Kenapa ? QR boleh ditampal atas QR asli . Nampak sama , tapi duit masuk akaun orang lain .
 
-    Kenapa ? Orang yang terima kena tunggu kau taip , dan kerja dia tergendala . Mesej penuh nampak lebih profesional dan cepat dapat jawapan .
+    Cara selamat :
+    1. Pastikan nama penerima sama dengan nama kedai
+    2. Kalau nama pelik atau nama individu lain , tanya peniaga dulu
 
-    Benda kecik , tapi orang perasan .
+    Ambil 3 saat je , tapi boleh selamatkan duit kau .
 
 ## 35
 - status: belum
-- tag: Kereta
+- tag: Kewangan
 - teks: |
-    Tayar kurang angin bukan setakat bahaya , tapi makan minyak lebih .
+    Pinjaman peribadi RM20,000 , "5% flat" , 5 tahun . Nampak rendah kan ?
 
-    Kenapa ? Tayar lembik lebih banyak bergesel dengan jalan , jadi enjin kena kerja lebih kuat . Bunga tayar pun cepat haus kat tepi .
+    Bulanan lebih kurang RM417 . Tapi kadar sebenar (efektif) lebih kurang 9% setahun .
 
-    Cara betul :
-    1. Semak angin sebulan sekali , masa tayar sejuk
-    2. Ikut tekanan yang tertulis kat pelekat tepi pintu pemandu , bukan agak² .
+    Kenapa beza ? Flat rate kira faedah atas jumlah ASAL sepanjang 5 tahun , walaupun hutang kau dah makin kurang setiap bulan .
+
+    Bila banding pinjaman , tanya kadar efektif (EIR) , bukan flat rate je .
 
 ## 36
 - status: belum
-- tag: Pendidikan
+- tag: Kewangan
 - teks: |
-    Cara paling cepat nak betul² faham sesuatu : ajar balik kepada orang lain .
+    Kereta RM80,000 , 3% flat . Ambil 9 tahun atau 5 tahun ?
 
-    Kenapa ? Bila kau cuba terangkan dengan ayat sendiri , kau akan perasan bahagian mana yang kau sebenarnya belum faham .
+    9 tahun : faedah RM21,600 , bulanan lebih kurang RM941
+    5 tahun : faedah RM12,000 , bulanan lebih kurang RM1,533
 
-    Cara buat : lepas baca / belajar , cuba terangkan dalam 3 ayat simple macam nak ajar budak 12 tahun . Tersangkut ? Tu bahagian yang kena ulang .
+    Kenapa beza besar ? Flat rate kira faedah setiap tahun . Makin lama tempoh , makin banyak tahun kau bayar faedah .
 
-    Sesuai untuk student & orang kerja .
+    Kalau bulanan mampu , tempoh pendek boleh jimat RM9,600 .
 
 ## 37
 - status: belum
 - tag: Kewangan
 - teks: |
-    Ansuran "sikit je sebulan" tu bahaya bila bertindan :
+    Cash advance kad kredit , antara cara paling mahal nak dapat duit tunai .
 
-    Phone RM167 + Perabot RM120 + Gadget RM90
-    = RM377 sebulan , selama 2 tahun .
+    Kenapa ? Biasanya ada caj pengeluaran , DAN faedah mula dikira hari tu juga . Tak ada tempoh tanpa faedah macam belanja biasa guna kad .
 
-    Kenapa bahaya ? Satu² nampak ringan , jadi kita tak kira jumlah . Bila campur , dah macam bayar kereta kedua , dan gaji habis sebelum hujung bulan .
-
-    Tips : senaraikan semua ansuran . Jangan tambah baru selagi satu belum habis .
+    Kalau terdesak , bandingkan dulu dengan pinjaman peribadi dari bank , dan semak caj dalam terma kad kau .
 
 ## 38
 - status: belum
-- tag: Keselamatan
+- tag: Kewangan
 - teks: |
-    Simpan dalam kepala , manalah tahu satu hari perlu :
+    Nak pinjam duit dengan pemberi pinjam wang ? Semak lesen dulu .
 
-    Kecemasan di Malaysia → 999
-    Dari telefon bimbit , 112 pun boleh
+    Pemberi pinjam wang yang sah ada dalam senarai berlesen KPKT . Kalau nama dia tak ada , itu along .
 
-    Bila call , yang paling penting sebut dulu : LOKASI . Nama jalan , landmark , atau share location .
+    Kenapa bahaya ? Faedah tak terkawal , dan cara kutip hutang boleh libatkan ugutan pada family & tempat kerja .
 
-    Kenapa ? Kalau talian terputus atau kau panik , sekurang-kurangnya bantuan tahu nak pergi mana .
-
-    Ajar anak² nombor ni dari kecik .
+    Semak dulu , walaupun dia nampak "baik" dan proses laju .
 
