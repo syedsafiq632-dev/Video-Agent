@@ -335,6 +335,20 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Nak semak ? Buka sendiri app rasmi kurier / bank .
 
 ## 28
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhZnEHkjtt6
+- masa: 26/12/2026 13:33
+- tag: Kerjaya
+- teks: |
+    Slip gaji kena potong , tapi bukan semua "hilang" :
+
+    KWSP 11% → simpanan KAU sendiri
+    KWSP majikan 12–13% → majikan tambah , bukan dari gaji kau
+    PERKESO & SIP → perlindungan kalau kemalangan / hilang kerja
+
+    Semak penyata KWSP tiap bulan , pastikan caruman majikan masuk .
+
+## 29
 - status: belum
 - tag: Kesihatan
 - teks: |
@@ -346,20 +360,6 @@ Autopost (3x sehari: 8:30 pagi, 1:30 tengah hari, 8:43 malam). `- tag:` = tag to
     Kenapa berkesan ? Bila pandang skrin dekat lama² , otot mata kerja tanpa rehat . 20 saat pandang jauh bagi otot tu relaks .
 
     Tips : set peringatan kat phone , atau buat setiap kali habis satu tugasan .
-
-## 29
-- status: belum
-- tag: Kerjaya
-- teks: |
-    Ramai kerja bertahun tapi tak faham slip gaji sendiri :
-
-    KWSP 11% → dipotong dari gaji , tapi masuk simpanan KAU
-    KWSP majikan 12–13% → majikan tambah , bukan dari gaji kau
-    PERKESO & SIP → perlindungan kalau kemalangan kerja atau hilang kerja
-
-    Jadi gaji bersih yang masuk bank tu bukan semua "hilang" .
-
-    Tips : semak penyata KWSP setiap bulan , pastikan caruman majikan masuk betul .
 
 ## 30
 - status: belum
