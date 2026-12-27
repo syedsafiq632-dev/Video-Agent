@@ -376,7 +376,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Peraturan simple : kerja betul TAK PERNAH suruh kau bayar dulu .
 
 ## 31
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/Dhc9MHmlKUJ
+- masa: 27/12/2026 20:44
 - tag: Keselamatan
 - teks: |
     Dapat fail dalam WhatsApp nama "Kad Jemputan Kahwin.apk" ? JANGAN buka .
