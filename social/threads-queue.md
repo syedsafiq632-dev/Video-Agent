@@ -362,7 +362,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Mula kecik : auto-transfer RM50 seminggu ke akaun asing . Setahun dah RM2,600 .
 
 ## 30
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhbpvlgIyb_
+- masa: 27/12/2026 08:35
 - tag: Keselamatan
 - teks: |
     Kerja part-time "like video , dapat RM50" . Jangan masuk .
