@@ -404,7 +404,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Cara betul : lapor kepada bank , biar BANK yang pulangkan ikut prosedur .
 
 ## 33
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhfiA97ll5l
+- masa: 28/12/2026 20:44
 - tag: Keselamatan
 - teks: |
     Ada orang tawar RM500 untuk "sewa" akaun bank kau ? Tolak .
