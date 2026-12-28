@@ -390,7 +390,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Terus padam , dan bagitahu group family supaya jangan tekan .
 
 ## 32
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DheOiQQkdr2
+- masa: 28/12/2026 08:35
 - tag: Keselamatan
 - teks: |
     Tiba² ada duit masuk akaun kau . Lepas tu ada orang call : "Saya tersilap transfer , tolong pulangkan ke akaun ni ."
