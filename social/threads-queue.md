@@ -435,48 +435,79 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
 
 ## 35
 - status: belum
-- tag: Kewangan
+- tag: Keselamatan
 - teks: |
-    Pinjaman peribadi RM20,000 , "5% flat" , 5 tahun . Nampak rendah kan ?
+    Mak kau dapat call : "Saya dari polis . Nama puan terlibat kes pengubahan wang haram ."
 
-    Bulanan lebih kurang RM417 . Tapi kadar sebenar (efektif) lebih kurang 9% setahun .
+    Lepas tu dia suruh pindahkan duit ke "akaun selamat" , kononnya untuk siasatan .
 
-    Kenapa beza ? Flat rate kira faedah atas jumlah ASAL sepanjang 5 tahun , walaupun hutang kau dah makin kurang setiap bulan .
+    Ini scam . Polis , mahkamah & bank TAK PERNAH suruh pindah duit ke akaun lain .
 
-    Bila banding pinjaman , tanya kadar efektif (EIR) , bukan flat rate je .
+    Apa nak buat : letak phone , call sendiri balai polis berdekatan atau NSRC 997 .
+
+    Share pada parents korang .
 
 ## 36
 - status: belum
-- tag: Kewangan
+- tag: Keselamatan
 - teks: |
-    Kereta RM80,000 , 3% flat . Ambil 9 tahun atau 5 tahun ?
+    Anak kau WhatsApp dari nombor baru : "Mak , phone rosak . Ni nombor kawan . Tolong bank in RM200 sekarang , urgent ."
 
-    9 tahun : faedah RM21,600 , bulanan lebih kurang RM941
-    5 tahun : faedah RM12,000 , bulanan lebih kurang RM1,533
+    Hati mak mana tak risau kan ?
 
-    Kenapa beza besar ? Flat rate kira faedah setiap tahun . Makin lama tempoh , makin banyak tahun kau bayar faedah .
+    Tapi scammer memang guna rasa panik tu . Nombor baru + minta duit + desak = tanda bahaya .
 
-    Kalau bulanan mampu , tempoh pendek boleh jimat RM9,600 .
+    Apa nak buat : call nombor LAMA anak tu , atau tanya soalan yang hanya dia tahu jawapan .
+
+    Ajar family korang buat check ni .
 
 ## 37
 - status: belum
-- tag: Kewangan
+- tag: Keselamatan
 - teks: |
-    Cash advance kad kredit , antara cara paling mahal nak dapat duit tunai .
+    Kau jual barang online . Pembeli kata : "Saya dah bayar . Tapi bank kata kena klik link ni untuk terima duit ."
 
-    Kenapa ? Biasanya ada caj pengeluaran , DAN faedah mula dikira hari tu juga . Tak ada tempoh tanpa faedah macam belanja biasa guna kad .
+    Jangan klik .
 
-    Kalau terdesak , bandingkan dulu dengan pinjaman peribadi dari bank , dan semak caj dalam terma kad kau .
+    Kenapa ? Penjual TAK PERNAH perlu klik apa² untuk terima duit . Link tu laman palsu , untuk curi login bank kau .
+
+    Apa nak buat : semak sendiri dalam app bank . Kalau duit tak masuk , barang jangan pos .
 
 ## 38
 - status: belum
-- tag: Kewangan
+- tag: Keselamatan
 - teks: |
-    Nak pinjam duit dengan pemberi pinjam wang ? Semak lesen dulu .
+    Kau nampak iPhone dijual RM800 . Penjual kata : "Stok tinggal 2 , transfer dulu baru boleh hold ."
 
-    Pemberi pinjam wang yang sah ada dalam senarai berlesen KPKT . Kalau nama dia tak ada , itu along .
+    Harga terlalu murah + desak + akaun bank individu = 3 tanda scam .
 
-    Kenapa bahaya ? Faedah tak terkawal , dan cara kutip hutang boleh libatkan ugutan pada family & tempat kerja .
+    Sebelum transfer , semak nombor akaun atau nombor phone penjual dekat Semak Mule PDRM . Kalau ada laporan , jangan teruskan .
 
-    Semak dulu , walaupun dia nampak "baik" dan proses laju .
+    Ambil 1 minit je , tapi boleh selamatkan duit kau .
+
+## 39
+- status: belum
+- tag: Keselamatan
+- teks: |
+    Ada orang call : "Tahniah , puan menang cabutan bertuah RM10,000 . Bayar cukai RM500 dulu untuk tuntut hadiah ."
+
+    Fikir balik : kau tak pernah masuk pun cabutan tu .
+
+    Hadiah sebenar TAK AKAN suruh kau bayar dulu untuk terima . Bila kau bayar RM500 , nanti ada pula "caj guaman" , "caj pos" , sampai duit habis .
+
+    Peraturan simple : kena bayar untuk terima hadiah = scam .
+
+## 40
+- status: belum
+- tag: Keselamatan
+- teks: |
+    Kawan ajak masuk pelaburan : "Untung 30% sebulan . Dah ramai dapat , tengok screenshot ni ."
+
+    Sebab apa bahaya ?
+
+    30% sebulan tu lebih 20 kali ganda pulangan simpanan tetap setahun . Pelaburan betul tak boleh janji untung tetap macam tu .
+
+    Biasanya duit orang baru dipakai untuk bayar "untung" orang lama , sampai satu hari semua hilang .
+
+    Semak dulu syarikat tu dalam senarai Suruhanjaya Sekuriti .
 
