@@ -418,7 +418,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     RM500 tak berbaloi dengan rekod jenayah .
 
 ## 34
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhgzUYOoA-s
+- masa: 29/12/2026 08:35
 - tag: Keselamatan
 - teks: |
     Scan QR untuk bayar ? Semak nama penerima dulu sebelum tekan "Bayar" .
