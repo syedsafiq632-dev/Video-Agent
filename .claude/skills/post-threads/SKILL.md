@@ -18,7 +18,7 @@ tools/threads-post.sh "teks"     # maks 500 aksara
 - SENTIASA tunjuk caption akhir dan minta pengguna setuju sebelum post (post adalah awam).
 
 ## Autopost berjadual (sudah aktif)
-Scheduled task "Autopost Threads" berjalan 2 kali sehari (8:30 pagi & 8:43 malam — scheduled task "Autopost Threads pagi" & "Autopost Threads"; "tengah hari" dimatikan) (Asia/Kuala_Lumpur) dalam sesi ini. Setiap kali:
+Scheduled task "Autopost Threads" berjalan 1 kali sehari pada 8:43 malam (scheduled task "Autopost Threads"; "pagi" & "tengah hari" dimatikan — data: post malam median views & engagement paling tinggi) (Asia/Kuala_Lumpur) dalam sesi ini. Setiap kali:
 1. `git pull`, ambil post pertama `status: belum` dalam `social/threads-queue.md`. Tiada → berhenti senyap (tiada notifikasi).
 2. Jalankan `tools/threads-autopost.py` (ambil, post, tanda status — cetak TIADA / OK / GAGAL).
 3. Berjaya → tukar kepada `status: dah post`, tambah `- link:` dan `- masa:`, commit & push, kemudian `PushNotification`: "✅ Threads dah post: <ayat pertama> <link>".

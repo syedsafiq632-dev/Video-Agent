@@ -467,6 +467,18 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
 - status: belum
 - tag: TahunBaru
 - teks: |
+    Malam ni timeline penuh dengan orang share pencapaian 2026 . Kereta baru , rumah baru , kahwin , naik pangkat .
+
+    Kalau kau rasa tertinggal , ingat : kau tengok highlight orang , tapi kau banding dengan behind the scene kau sendiri .
+
+    Tak adil kan ?
+
+    Banding diri kau dengan diri kau tahun lepas je . Kalau ada satu benda kau lebih baik dari tahun lepas , itu dah cukup untuk start 2027 .
+
+## 38
+- status: belum
+- tag: TahunBaru
+- teks: |
     Setiap 1 Januari kau tulis 10 azam . 15 Januari , satu pun tak jalan .
 
     Masalahnya bukan kau malas . Masalahnya azam terlalu besar , terlalu banyak , dan bergantung pada semangat .
@@ -475,7 +487,7 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
 
     Tahun ni cuba lain : pilih SATU azam je . Kecikkan sampai boleh buat walaupun pada hari paling penat .
 
-## 38
+## 39
 - status: belum
 - tag: TahunBaru
 - teks: |
@@ -489,23 +501,11 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
 
     Konsisten yang kecik , kalahkan semangat yang besar .
 
-## 39
-- status: belum
-- tag: TahunBaru
-- teks: |
-    Malam ni timeline penuh dengan orang share pencapaian 2026 . Kereta baru , rumah baru , kahwin , naik pangkat .
-
-    Kalau kau rasa tertinggal , ingat : kau tengok highlight orang , tapi kau banding dengan behind the scene kau sendiri .
-
-    Tak adil kan ?
-
-    Banding diri kau dengan diri kau tahun lepas je . Kalau ada satu benda kau lebih baik dari tahun lepas , itu dah cukup untuk start 2027 .
-
 ## 40
 - status: belum
 - tag: TahunBaru
 - teks: |
-    Hari pertama 2027 . Nak azam kau tak mati minggu depan ?
+    Minggu pertama 2027 . Nak azam kau tak mati minggu depan ?
 
     Sambungkan dengan benda yang kau dah buat setiap hari :
 
