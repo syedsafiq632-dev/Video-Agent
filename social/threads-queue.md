@@ -434,7 +434,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Ambil 3 saat je , tapi boleh selamatkan duit kau .
 
 ## 35
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhiG0StlpGz
+- masa: 29/12/2026 20:44
 - tag: Keselamatan
 - teks: |
     Mak kau dapat call : "Saya dari polis . Nama puan terlibat kes pengubahan wang haram ."
