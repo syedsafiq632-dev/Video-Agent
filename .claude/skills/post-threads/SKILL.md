@@ -43,3 +43,4 @@ Token tamat ~60 hari (dijana 15/12/2026). Peringatan dijadualkan 2/2/2027. Ganti
 - Niche (26/12): fokus 2 topik sahaja — SCAM/keselamatan duit & HUTANG/pinjaman dengan angka.
 - Hook (29/12): buka dengan SITUASI ("Mak kau dapat call : ...", "Ada orang tawar RM500 ...") — menang. Buka dengan ARAHAN ("Jangan ...", "Semak ...") — lemah. Siri hutang ditutup.
 - 29/12: pengguna tak mahu topik scam lagi. Tukar topik lain (bukan scam, bukan motivasi).
+- 29/12: siri Tahun Baru (6 post, 30/12–1/1): penat 2026, azam gagal, kecikkan azam, jangan banding, sambung rutin, jangan terlepas 2 hari. Pengguna sendiri minta tema azam/konsisten.

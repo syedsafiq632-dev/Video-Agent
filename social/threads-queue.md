@@ -449,3 +449,83 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
 
     Share pada parents korang .
 
+## 36
+- status: belum
+- tag: TahunBaru
+- teks: |
+    Kalau 2026 buat kau penat , kau tak seorang .
+
+    Kerja , duit , family , semua nak kena fikir serentak . Ada hari kau senyum depan orang , tapi balik rumah terus diam .
+
+    Penat tu bukan tanda kau lemah . Itu tanda kau dah bawa banyak benda sepanjang tahun .
+
+    Sebelum tulis azam baru , ambil 10 minit malam ni . Tulis 3 benda yang kau berjaya lalui tahun ni , walaupun kecik .
+
+    Kau dah survive 2026 . Itu pun satu pencapaian .
+
+## 37
+- status: belum
+- tag: TahunBaru
+- teks: |
+    Setiap 1 Januari kau tulis 10 azam . 15 Januari , satu pun tak jalan .
+
+    Masalahnya bukan kau malas . Masalahnya azam terlalu besar , terlalu banyak , dan bergantung pada semangat .
+
+    Semangat tu macam bateri phone . Pagi penuh , petang dah habis .
+
+    Tahun ni cuba lain : pilih SATU azam je . Kecikkan sampai boleh buat walaupun pada hari paling penat .
+
+## 38
+- status: belum
+- tag: TahunBaru
+- teks: |
+    Azam besar : "Nak kurus 10kg tahun ni ."
+    Azam kecik : "Jalan kaki 10 minit lepas makan malam ."
+
+    Azam besar : "Nak baca 50 buku ."
+    Azam kecik : "Baca 2 muka surat sebelum tidur ."
+
+    Kenapa yang kecik lagi berkesan ? Sebab otak tak rasa terbeban , jadi kau tak tangguh . Bila dah jadi kebiasaan , baru tambah sikit² .
+
+    Konsisten yang kecik , kalahkan semangat yang besar .
+
+## 39
+- status: belum
+- tag: TahunBaru
+- teks: |
+    Malam ni timeline penuh dengan orang share pencapaian 2026 . Kereta baru , rumah baru , kahwin , naik pangkat .
+
+    Kalau kau rasa tertinggal , ingat : kau tengok highlight orang , tapi kau banding dengan behind the scene kau sendiri .
+
+    Tak adil kan ?
+
+    Banding diri kau dengan diri kau tahun lepas je . Kalau ada satu benda kau lebih baik dari tahun lepas , itu dah cukup untuk start 2027 .
+
+## 40
+- status: belum
+- tag: TahunBaru
+- teks: |
+    Hari pertama 2027 . Nak azam kau tak mati minggu depan ?
+
+    Sambungkan dengan benda yang kau dah buat setiap hari :
+
+    Lepas gosok gigi pagi → minum segelas air
+    Lepas solat Subuh → baca 1 muka surat
+    Lepas parking kereta → tulis 1 benda nak siap hari ni
+
+    Kenapa jalan ? Sebab kau tak perlu ingat . Rutin lama jadi "alarm" untuk habit baru .
+
+## 41
+- status: belum
+- tag: TahunBaru
+- teks: |
+    Satu hari nanti kau akan terlepas azam kau . Itu normal .
+
+    Yang bahaya bukan terlepas sehari . Yang bahaya ialah fikir : "Dah rosak , start balik bulan depan je ."
+
+    Peraturan simple : jangan terlepas 2 hari berturut² .
+
+    Terlepas sekali tu kemalangan . Terlepas dua kali , itu dah mula jadi habit baru .
+
+    Konsisten bukan maksudnya sempurna . Konsisten maksudnya kau balik semula .
+
