@@ -450,7 +450,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Share pada parents korang .
 
 ## 36
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhkrkZjGxMB
+- masa: 30/12/2026 20:44
 - tag: TahunBaru
 - teks: |
     Kalau 2026 buat kau penat , kau tak seorang .
