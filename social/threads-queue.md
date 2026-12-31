@@ -466,7 +466,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Kau dah survive 2026 . Itu pun satu pencapaian .
 
 ## 37
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhnQX1AoF3H
+- masa: 31/12/2026 20:44
 - tag: TahunBaru
 - teks: |
     Malam ni timeline penuh dengan orang share pencapaian 2026 . Kereta baru , rumah baru , kahwin , naik pangkat .
