@@ -480,7 +480,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Banding diri kau dengan diri kau tahun lepas je . Kalau ada satu benda kau lebih baik dari tahun lepas , itu dah cukup untuk start 2027 .
 
 ## 38
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/Dhp1LcblVxA
+- masa: 01/01/2027 20:44
 - tag: TahunBaru
 - teks: |
     Setiap 1 Januari kau tulis 10 azam . 15 Januari , satu pun tak jalan .
