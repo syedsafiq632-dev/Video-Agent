@@ -494,7 +494,9 @@ Autopost (2x sehari: 8:30 pagi, 8:43 malam). `- tag:` = tag topik Threads (pilih
     Tahun ni cuba lain : pilih SATU azam je . Kecikkan sampai boleh buat walaupun pada hari paling penat .
 
 ## 39
-- status: belum
+- status: dah post
+- link: https://www.threads.com/@yedxidruse/post/DhsZ-ryoM7i
+- masa: 02/01/2027 20:44
 - tag: TahunBaru
 - teks: |
     Azam besar : "Nak kurus 10kg tahun ni ."
